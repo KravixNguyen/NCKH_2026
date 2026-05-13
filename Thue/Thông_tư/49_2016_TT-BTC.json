@@ -1,0 +1,194 @@
+{
+  "document_info": {
+    "title": "Thông tư 49/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 do Bộ trưởng Bộ Tài chính ban hành",
+    "so_hieu": "49/2016/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-49-2016-TT-BTC-phi-su-dung-duong-bo-tram-thu-phi-Tan-Phu-quoc-lo-20-307548.aspx",
+    "ngay_ban_hanh": "18/03/2016",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "01/07/2016",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "18/03/2016",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "49/2016/TT-BTC",
+        "source_item_id": 110982,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=110982",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/07/2016",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "49/2016/TT-BTC",
+        "source_item_id": 110982,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=110982",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/07/2016",
+        "action_raw": "Được bổ sung",
+        "action_type": "supplemented",
+        "source_doc": "104/2016/TT-BTC",
+        "source_item_id": 112308,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=112308",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2017",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "49/2016/TT-BTC",
+        "source_item_id": 110982,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=110982",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 110982,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=110982",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=110982"
+    ],
+    "enriched_at": "2026-02-08T18:44:49.881390"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 49/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 do Bộ trưởng Bộ Tài chính ban hành",
+      "content": "BỘ TÀI CHÍNH ---------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 49/2016/TT-BTC Hà Nội, ngày 18 tháng 03 năm 2016 THÔNG TƯ QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TÂN PHÚ QUỐC LỘ 20 Căn cứ Pháp lệnh phí và l ệ phí s ố 38/2001/PL-UBTVQH11 ngày 28/8/2001; Căn cứ Nghị định s ố 57/2002/NĐ-CP ngày 03/6/2002; Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Ch í nh phủ quy định chi tiết thi hành Pháp l ệnh phí và lệ phí; Căn cứ Nghị định s ố 215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quy ề n hạn và cơ cấu t ổ chức của Bộ Tài ch í nh; Theo đề nghị của Vụ trưởng Vụ Chính sách Thuế, Bộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 như sau: Điều 1. Đối tượng áp dụng Đối tượng áp dụng thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 3, Điều 4 và Điều 5 Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ (sau đây gọi tắt là Thông tư số 159/2013/TT-BTC). Điều 2. Biểu mức thu Ban hành kèm theo Thông tư này Bi ể u mức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 (mức thu đã bao gồm thuế giá trị gia tăng). Điều 3. Chứng từ thu phí Chứng từ thu phí sử dụng đường bộ sử dụng tại trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 9 Thông tư số 159/2013/TT-BTC . Điều 4. Quản lý và sử dụng tiền phí thu được 1. Phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 được thu, nộp, quản lý và sử dụng theo quy định tại Điều 8 Thông tư số 159/2013/TT-BTC . Tổng số tiền thu phí hàng năm sau khi trừ các Khoản thuế theo quy định được xác định là Khoản tiền hoàn vốn theo phương án tài chính của Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20. 2. Đơn vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 có trách nhiệm: a) Tổ chức các Điểm bán vé tại trạm thu phí thuận tiện cho người Điều khiển phương tiện giao thông, tránh ùn tắc giao thông, bán kịp thời đầy đủ các loại vé theo yêu cầu của người mua, không hạn chế thời gian bán vé tháng, vé quý; b) Thực hiện đ ă ng ký, kê khai, thu, nộp, sử dụng chứng từ thu, công khai chế độ thu phí sử dụng đường bộ theo quy định; c) Báo cáo kết quả thu phí định kỳ tháng, quý, năm về Tổng cục Đường bộ Việt Nam theo quy định. Điều 5. Tổ chức thực hiện 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016. 2. Bãi bỏ Thông tư số 130/2010/TT-BTC ngày 01/9/2010 của Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Định Quán và trạm thu phí Bảo Lộc, Quốc lộ 20. 3. Các bên tham gia ký kết Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20 thực hiện Điều chỉnh Hợp đồng BOT dự án phù h ợ p với mức thu phí quy định tại Thông tư này. 4. Các nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 không quy định tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 45/2006/TT-BTC ngà y 25/5/2006 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ; Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số Điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số Điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ; Thông tư số 39/2014/TT-BTC ngày 31/3/2014 của Bộ Tài chính hướng dẫn thi hành Nghị định số 51/2010/NĐ-CP ngày 14/5/2010 và Nghị định số 04/2014/NĐ-CP ngày 17/01/2014 của Chính phủ quy định về h óa đơn bán hàng h óa , cung ứng dịch vụ và các văn bản sửa đổi, bổ sung (nếu có). 5. Tổ chức, cá nhân thuộc đối tượng nộp phí, đơ n vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 và các cơ quan liên quan chịu trách nhiệm thi hành Thông tư này. 6. Trong quá trình thực hiện n ế u phát sinh vướng m ắ c, đ ề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung ./. Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - T òa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Ủy ban nhân dân các t ỉ nh, thành phố trực thuộc Trung ương; - Sở Tài chính, Cục Thuế tỉnh Đồng Nai; - Công báo; - Website chính phủ; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Công ty cổ phần BOT Quốc lộ 20; - Các đ ơ n vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, CST (CST5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TẠI TRẠM THU PHÍ TÂN PHÚ, QUỐC LỘ 20 (Kèm theo Thông tư số 49/2016/TT-BTC ngày 18/3/2016 của Bộ Tài ch í nh) S ố TT Phương tiện chịu phí đường bộ Mệnh giá (đ ồ ng/vé) Vé lư ợ t Vé tháng Vé quý 1 Xe dưới 12 gh ế ng ồ i, xe tải có tải trọng dưới 2 tấn và các loại xe buýt vận tải khách công cộng 35.000 1.050.000 2.835.000 2 Xe từ 12 ghế ngồi đến 30 ghế ngồi, xe tải có tải trọng từ 2 tấn đến dưới 4 tấn 50.000 1.500.000 4.050.000 3 Xe từ 31 ghế ngồi tr ở lên, xe tải có tải trọng từ 4 tấn đến dưới 10 tấn 75.000 2.250.000 6.075.000 4 Xe tải có tải trọng từ 10 t ấ n đ ế n dưới 18 tấn và xe chở hàng bằng Container 20 fit 140.000 4.200.000 11.340.000 5 Xe tải có tải trọng từ 18 t ấ n trở lên và xe chở hàng bằng Container 40 fit 200.000 6.000.000 16.200.000 Ghi chú: - Tải trọng của từng loại phương tiện áp dụng mệnh giá trên là tải trọng theo thiết kế (trọng tải hàng h óa ), căn cứ vào Giấy chứng nhận đăng ký xe do cơ quan có thẩm quyền cấp. - Đối với việc áp dụng mức thu phí đối với xe chở hàng bằng Container (bao gồm cả đầu kéo moóc chuyên dùng): Áp dụng mức thu theo trọng lượng toàn bộ của xe, không phân biệt có chở hàng hay không chở hàng./ .\nBỘ TÀI CHÍNH ---------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 49/2016/TT-BTC Hà Nội, ngày 18 tháng 03 năm 2016 THÔNG TƯ QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TÂN PHÚ QUỐC LỘ 20 Căn cứ Pháp lệnh phí và l ệ phí s ố 38/2001/PL-UBTVQH11 ngày 28/8/2001; Căn cứ Nghị định s ố 57/2002/NĐ-CP ngày 03/6/2002; Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Ch í nh phủ quy định chi tiết thi hành Pháp l ệnh phí và lệ phí; Căn cứ Nghị định s ố 215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quy ề n hạn và cơ cấu t ổ chức của Bộ Tài ch í nh; Theo đề nghị của Vụ trưởng Vụ Chính sách Thuế, Bộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 như sau: Điều 1. Đối tượng áp dụng Đối tượng áp dụng thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 3, Điều 4 và Điều 5 Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ (sau đây gọi tắt là Thông tư số 159/2013/TT-BTC). Điều 2. Biểu mức thu Ban hành kèm theo Thông tư này Bi ể u mức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 (mức thu đã bao gồm thuế giá trị gia tăng). Điều 3. Chứng từ thu phí Chứng từ thu phí sử dụng đường bộ sử dụng tại trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 9 Thông tư số 159/2013/TT-BTC . Điều 4. Quản lý và sử dụng tiền phí thu được 1. Phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 được thu, nộp, quản lý và sử dụng theo quy định tại Điều 8 Thông tư số 159/2013/TT-BTC . Tổng số tiền thu phí hàng năm sau khi trừ các Khoản thuế theo quy định được xác định là Khoản tiền hoàn vốn theo phương án tài chính của Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20. 2. Đơn vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 có trách nhiệm: a) Tổ chức các Điểm bán vé tại trạm thu phí thuận tiện cho người Điều khiển phương tiện giao thông, tránh ùn tắc giao thông, bán kịp thời đầy đủ các loại vé theo yêu cầu của người mua, không hạn chế thời gian bán vé tháng, vé quý; b) Thực hiện đ ă ng ký, kê khai, thu, nộp, sử dụng chứng từ thu, công khai chế độ thu phí sử dụng đường bộ theo quy định; c) Báo cáo kết quả thu phí định kỳ tháng, quý, năm về Tổng cục Đường bộ Việt Nam theo quy định. Điều 5. Tổ chức thực hiện 1. Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016. 2. Bãi bỏ Thông tư số 130/2010/TT-BTC ngày 01/9/2010 của Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Định Quán và trạm thu phí Bảo Lộc, Quốc lộ 20. 3. Các bên tham gia ký kết Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20 thực hiện Điều chỉnh Hợp đồng BOT dự án phù h ợ p với mức thu phí quy định tại Thông tư này. 4. Các nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 không quy định tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 45/2006/TT-BTC ngà y 25/5/2006 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ; Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số Điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số Điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ; Thông tư số 39/2014/TT-BTC ngày 31/3/2014 của Bộ Tài chính hướng dẫn thi hành Nghị định số 51/2010/NĐ-CP ngày 14/5/2010 và Nghị định số 04/2014/NĐ-CP ngày 17/01/2014 của Chính phủ quy định về h óa đơn bán hàng h óa , cung ứng dịch vụ và các văn bản sửa đổi, bổ sung (nếu có). 5. Tổ chức, cá nhân thuộc đối tượng nộp phí, đơ n vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 và các cơ quan liên quan chịu trách nhiệm thi hành Thông tư này. 6. Trong quá trình thực hiện n ế u phát sinh vướng m ắ c, đ ề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung ./. Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - T òa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Ủy ban nhân dân các t ỉ nh, thành phố trực thuộc Trung ương; - Sở Tài chính, Cục Thuế tỉnh Đồng Nai; - Công báo; - Website chính phủ; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Công ty cổ phần BOT Quốc lộ 20; - Các đ ơ n vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, CST (CST5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai BIỂU MỨC THU PHÍ SỬ DỤNG ĐƯỜNG BỘ TẠI TRẠM THU PHÍ TÂN PHÚ, QUỐC LỘ 20 (Kèm theo Thông tư số 49/2016/TT-BTC ngày 18/3/2016 của Bộ Tài ch í nh) S ố TT Phương tiện chịu phí đường bộ Mệnh giá (đ ồ ng/vé) Vé lư ợ t Vé tháng Vé quý 1 Xe dưới 12 gh ế ng ồ i, xe tải có tải trọng dưới 2 tấn và các loại xe buýt vận tải khách công cộng 35.000 1.050.000 2.835.000 2 Xe từ 12 ghế ngồi đến 30 ghế ngồi, xe tải có tải trọng từ 2 tấn đến dưới 4 tấn 50.000 1.500.000 4.050.000 3 Xe từ 31 ghế ngồi tr ở lên, xe tải có tải trọng từ 4 tấn đến dưới 10 tấn 75.000 2.250.000 6.075.000 4 Xe tải có tải trọng từ 10 t ấ n đ ế n dưới 18 tấn và xe chở hàng bằng Container 20 fit 140.000 4.200.000 11.340.000 5 Xe tải có tải trọng từ 18 t ấ n trở lên và xe chở hàng bằng Container 40 fit 200.000 6.000.000 16.200.000 Ghi chú: - Tải trọng của từng loại phương tiện áp dụng mệnh giá trên là tải trọng theo thiết kế (trọng tải hàng h óa ), căn cứ vào Giấy chứng nhận đăng ký xe do cơ quan có thẩm quyền cấp. - Đối với việc áp dụng mức thu phí đối với xe chở hàng bằng Container (bao gồm cả đầu kéo moóc chuyên dùng): Áp dụng mức thu theo trọng lượng toàn bộ của xe, không phân biệt có chở hàng hay không chở hàng./ .\nBỘ TÀI CHÍNH ---------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 49/2016/TT-BTC Hà Nội, ngày 18 tháng 03 năm 2016\nBỘ TÀI CHÍNH ----------\n----------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nSố: 49/2016/TT-BTC\nSố: 49/2016/TT-BTC\nHà Nội, ngày 18 tháng 03 năm 2016\nHà Nội, ngày\ntháng\nnăm 2016\nTHÔNG TƯ\nTHÔNG TƯ\nQUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TÂN PHÚ QUỐC LỘ 20\nQUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ SỬ DỤNG ĐƯỜNG BỘ TRẠM THU PHÍ TÂN PHÚ QUỐC LỘ 20\nCăn cứ Pháp lệnh phí và l ệ phí s ố 38/2001/PL-UBTVQH11 ngày 28/8/2001;\nCăn cứ Pháp lệnh phí và\nệ phí s\n38/2001/PL-UBTVQH11 ngày 28/8/2001;\nCăn cứ Nghị định s ố 57/2002/NĐ-CP ngày 03/6/2002; Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Ch í nh phủ quy định chi tiết thi hành Pháp l ệnh phí và lệ phí;\nCăn cứ Nghị định s\n57/2002/NĐ-CP ngày 03/6/2002; Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Ch\nnh phủ quy định chi tiết thi hành Pháp\nệnh phí và lệ phí;\nCăn cứ Nghị định s ố 215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quy ề n hạn và cơ cấu t ổ chức của Bộ Tài ch í nh;\nCăn cứ Nghị định s\n215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quy\nn hạn và cơ cấu t\nchức của Bộ Tài ch\nnh;\nTheo đề nghị của Vụ trưởng Vụ Chính sách Thuế,\nTheo đề nghị của Vụ trưởng Vụ Chính sách Thuế,\nBộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 như sau:\nBộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 như sau:",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Đối tượng áp dụng",
+          "html_id": "dieu_1",
+          "content": "Đối tượng áp dụng thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 3, Điều 4 và Điều 5 Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ (sau đây gọi tắt là Thông tư số 159/2013/TT-BTC).\nĐối tượng áp dụng thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 3, Điều 4 và Điều 5 Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ (sau đây gọi tắt là Thông tư số 159/2013/TT-BTC)."
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Biểu mức thu",
+          "html_id": "dieu_2",
+          "content": "Ban hành kèm theo Thông tư này Bi ể u mức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 (mức thu đã bao gồm thuế giá trị gia tăng).\nBan hành kèm theo Thông tư này Bi\nu mức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 (mức thu đã bao gồm thuế giá trị gia tăng)."
+        },
+        {
+          "type": "article",
+          "title": "Điều 3. Chứng từ thu phí",
+          "html_id": "dieu_3",
+          "content": "Chứng từ thu phí sử dụng đường bộ sử dụng tại trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 9 Thông tư số 159/2013/TT-BTC .\nChứng từ thu phí sử dụng đường bộ sử dụng tại trạm thu phí Tân Phú quốc lộ 20 thực hiện theo quy định tại Điều 9 Thông tư số 159/2013/TT-BTC ."
+        },
+        {
+          "type": "article",
+          "title": "Điều 4. Quản lý và sử dụng tiền phí thu được",
+          "html_id": "dieu_4",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 được thu, nộp, quản lý và sử dụng theo quy định tại Điều 8 Thông tư số 159/2013/TT-BTC . Tổng số tiền thu phí hàng năm sau khi trừ các Khoản thuế theo quy định được xác định là Khoản tiền hoàn vốn theo phương án tài chính của Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20.\nPhí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 được thu, nộp, quản lý và sử dụng theo quy định tại Điều 8 Thông tư số 159/2013/TT-BTC . Tổng số tiền thu phí hàng năm sau khi trừ các Khoản thuế theo quy định được xác định là Khoản tiền hoàn vốn theo phương án tài chính của Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đơn vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 có trách nhiệm:\nĐơn vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ trạm thu phí Tân Phú quốc lộ 20 có trách nhiệm:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Tổ chức các Điểm bán vé tại trạm thu phí thuận tiện cho người Điều khiển phương tiện giao thông, tránh ùn tắc giao thông, bán kịp thời đầy đủ các loại vé theo yêu cầu của người mua, không hạn chế thời gian bán vé tháng, vé quý;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Thực hiện đ ă ng ký, kê khai, thu, nộp, sử dụng chứng từ thu, công khai chế độ thu phí sử dụng đường bộ theo quy định;",
+                  "content": "ng ký, kê khai, thu, nộp, sử dụng chứng từ thu, công khai chế độ thu phí sử dụng đường bộ theo quy định;"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Báo cáo kết quả thu phí định kỳ tháng, quý, năm về Tổng cục Đường bộ Việt Nam theo quy định."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 5. Tổ chức thực hiện",
+          "html_id": "dieu_5",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016.\nThông tư này có hiệu lực thi hành kể từ ngày 01 tháng 7 năm 2016."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Bãi bỏ Thông tư số 130/2010/TT-BTC ngày 01/9/2010 của Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Định Quán và trạm thu phí Bảo Lộc, Quốc lộ 20.\nBãi bỏ Thông tư số 130/2010/TT-BTC ngày 01/9/2010 của Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ trạm thu phí Định Quán và trạm thu phí Bảo Lộc, Quốc lộ 20."
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Các bên tham gia ký kết Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20 thực hiện Điều chỉnh Hợp đồng BOT dự án phù h ợ p với mức thu phí quy định tại Thông tư này.\nCác bên tham gia ký kết Hợp đồng BOT Dự án sửa chữa và nâng cấp mở rộng một số đoạn qua thị trấn quốc lộ 20 thực hiện Điều chỉnh Hợp đồng BOT dự án phù h\np với mức thu phí quy định tại Thông tư này."
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Các nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 không quy định tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 45/2006/TT-BTC ngà y 25/5/2006 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ; Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số Điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số Điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ; Thông tư số 39/2014/TT-BTC ngày 31/3/2014 của Bộ Tài chính hướng dẫn thi hành Nghị định số 51/2010/NĐ-CP ngày 14/5/2010 và Nghị định số 04/2014/NĐ-CP ngày 17/01/2014 của Chính phủ quy định về h óa đơn bán hàng h óa , cung ứng dịch vụ và các văn bản sửa đổi, bổ sung (nếu có).\nCác nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 không quy định tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 45/2006/TT-BTC ngà\n25/5/2006 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 159/2013/TT-BTC ngày 14/11/2013 của Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí sử dụng đường bộ để hoàn vốn đầu tư xây dựng đường bộ; Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số Điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số Điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ; Thông tư số 39/2014/TT-BTC ngày 31/3/2014 của Bộ Tài chính hướng dẫn thi hành Nghị định số 51/2010/NĐ-CP ngày 14/5/2010 và Nghị định số 04/2014/NĐ-CP ngày 17/01/2014 của Chính phủ quy định về h\nđơn bán hàng h\n, cung ứng dịch vụ và các văn bản sửa đổi, bổ sung (nếu có)."
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Tổ chức, cá nhân thuộc đối tượng nộp phí, đơ n vị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 và các cơ quan liên quan chịu trách nhiệm thi hành Thông tư này.\nTổ chức, cá nhân thuộc đối tượng nộp phí, đơ\nvị được giao nhiệm vụ tổ chức thu phí sử dụng đường bộ tại trạm thu phí Tân Phú quốc lộ 20 và các cơ quan liên quan chịu trách nhiệm thi hành Thông tư này."
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "Trong quá trình thực hiện n ế u phát sinh vướng m ắ c, đ ề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung ./.\nTrong quá trình thực hiện n\nu phát sinh vướng m\nc, đ\nnghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung"
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - T òa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Ủy ban nhân dân các t ỉ nh, thành phố trực thuộc Trung ương; - Sở Tài chính, Cục Thuế tỉnh Đồng Nai; - Công báo; - Website chính phủ; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Công ty cổ phần BOT Quốc lộ 20; - Các đ ơ n vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, CST (CST5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - T òa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Ủy ban nhân dân các t ỉ nh, thành phố trực thuộc Trung ương; - Sở Tài chính, Cục Thuế tỉnh Đồng Nai; - Công báo; - Website chính phủ; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Công ty cổ phần BOT Quốc lộ 20; - Các đ ơ n vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, CST (CST5).",
+        "Nơi nhận:",
+        "- Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - T",
+        "- Tải trọng của từng loại phương tiện áp dụng mệnh giá trên là tải trọng theo thiết kế (trọng tải hàng h óa ), căn cứ vào Giấy chứng nhận đăng ký xe do cơ quan có thẩm quyền cấp.",
+        "- Tải trọng của từng loại phương tiện áp dụng mệnh giá trên là tải trọng theo thiết kế (trọng tải hàng h",
+        "- Đối với việc áp dụng mức thu phí đối với xe chở hàng bằng Container (bao gồm cả đầu kéo moóc chuyên dùng): Áp dụng mức thu theo trọng lượng toàn bộ của xe, không phân biệt có chở hàng hay không chở hàng./ .",
+        "- Đối với việc áp dụng mức thu phí đối với xe chở hàng bằng Container (bao gồm cả đầu kéo moóc chuyên dùng): Áp dụng mức thu theo trọng lượng toàn bộ của xe, không phân biệt có chở hàng hay không chở hàng./"
+      ],
+      "signers": [
+        "Ủy",
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "S ố TT",
+        "S",
+        "TT",
+        "Phương tiện chịu phí đường bộ",
+        "Phương tiện chịu phí đường bộ",
+        "Mệnh giá (đ ồ ng/vé)",
+        "Mệnh giá",
+        "Vé lư ợ t",
+        "Vé lư",
+        "Vé tháng",
+        "Vé tháng",
+        "Vé quý",
+        "Vé quý",
+        "Xe dưới 12 gh",
+        "Xe từ 31 ghế ngồi",
+        "Xe tải có tải trọng từ 10 t",
+        "Xe tải có tải trọng từ 18 t",
+        "Ghi chú:",
+        "Ghi chú:"
+      ]
+    },
+    "attachments": []
+  }
+}

@@ -1,0 +1,340 @@
+BỘ TÀI
+  CHÍNH
+
+-------
+
+CỘNG HÒA XÃ
+  HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
+
+---------------
+
+Số:
+  2715/QĐ-BTC
+
+Hà Nội,
+  ngày
+
+29
+
+tháng
+
+12
+
+năm
+
+2017
+
+QUYẾT ĐỊNH
+
+VỀ
+VIỆC TRIỂN KHAI TIẾP NHẬN VÀ XỬ LÝ HỒ SƠ KHAI THUẾ GIÁ TRỊ GIA TĂNG, THU NHẬP CÁ
+NHÂN ĐIỆN TỬ ĐỐI VỚI CÁ NHÂN CHO THUÊ TÀI SẢN
+
+BỘ TRƯỞNG BỘ TÀI CHÍNH
+
+Căn cứ Luật Quản lý thuế số
+78/2006/QH11 ngày 29/11/2006 của Quốc hội; Luật sửa đổi, bổ sung một số điều của
+Luật Quản lý thuế s
+
+ố
+
+21/2012/QH
+
+1
+
+3 ngày
+20/11/2012 của Quốc hội và các văn bản hướng dẫn thi hành Luật Quản lý thuế;
+
+Căn cứ Luật Giao dịch điện tử s
+
+ố
+
+51/2005/QH11
+ngày 29/11/2005;
+
+Căn cứ Luật sửa đổi, bổ sung một số điều
+của các Luật về thuế s
+
+ố
+
+7
+
+1
+
+/2014/QH
+
+1
+
+3 ngày
+26/11/2014;
+
+Că
+
+n
+
+c
+
+ứ
+
+Nghị định số
+
+12/2015/NĐ-CP
+
+ngày 12/02/2015 của Chính phủ về sửa đổi, bổ sung một số điều của
+các Luật về thuế và sửa đổi, bổ sung một số điều của các Nghị định về thuế;
+
+Căn cứ Nghị định số
+
+26/2007/NĐ-CP
+
+ngày
+15/2/2007 của Chính phủ quy định ch
+
+i
+
+ti
+
+ế
+
+t thi hành Luật
+Giao dịch điện tử về chữ ký s
+
+ố
+
+và dịch vụ chứng thực
+chữ ký số; Nghị định số
+
+106/2011/NĐ-CP
+
+ngày 23/11/2011 của Chính phủ sửa đổi, bổ
+sung một số điều Nghị định số
+
+26/2007/NĐ-CP
+
+của Chính phủ ngày 15/02/2007; Nghị
+định số
+
+170/2013/NĐ-CP
+
+ngày 13/11/2013 của Chính phủ sửa đổi, bổ sung một số điều
+của Nghị định số
+
+26/2007/NĐ-CP
+
+ngày 15/02/2007 của Chính phủ và Nghị định số
+
+106/2011/NĐ-CP
+
+ngày 23/11/2011 của Chính phủ;
+
+Căn cứ Nghị định số
+
+87/2017/NĐ-CP
+
+ngày
+26/07/2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ
+chức của Bộ Tài chính;
+
+Thực hiện Nghị Quyết số 36a/NQ-CP ngày
+14/10/2015 của Chính phủ về Chính phủ điện tử;
+
+Căn cứ Thông tư số
+
+110/2015/TT-BTC
+
+ngày 28/07/2015 của Bộ Tài chính hướng dẫn giao dịch điện tử trong lĩnh vực thu
+
+ế
+
+;
+
+Căn cứ Thông tư số
+
+92/2015/TT-BTC
+
+ngày
+15/06/2015 của Bộ Tài chính hướng dẫn thực hiện thuế gi
+
+á
+
+trị gia tăng
+và thuế thu nhập cá nhân đối với cá nhân cư trú c
+
+ó
+
+hoạt động
+kinh doanh; hướng dẫn thực hiện một số nội dung sửa đổi, bổ sung về thuế thu nhập
+cá nhân quy định tại Luật sửa đổi, bổ sung một số điều của các Luật về Thuế s
+
+ố
+
+71/2014/QH13
+và Nghị định số
+
+12/2015/NĐ-CP
+
+ngày 12/02/2015 của Chính phủ quy định chi tiết
+thi hành Luật sửa đổi, bổ sung một số điều của các Luật về thuế và sửa đổi bổ
+sung một số điều các Nghị định về thuế;
+
+Theo đề nghị của Tổng cục trưởng Tổng
+cục Thuế,
+
+QUYẾT ĐỊNH:
+
+Điều 1.
+
+Triển khai việc tiếp nhận và xử lý hồ sơ khai thuế giá trị
+gia tăng, thu nhập cá nhân bằng phương thức điện tử đối với cá nhân có tài sản
+cho thuê và thuộc quản lý của cơ quan Thuế tại 63 tỉnh, thành phố trực thuộc
+trung ương theo Quy trình ban hành kèm theo Quyết định số
+
+2128/QĐ-BTC
+
+ngày
+04/10/2016 của Bộ trưởng Bộ Tài chính về việc áp dụng thí điểm khai thuế giá trị
+gia tăng, thu nhập cá nhân điện tử đối với cá nhân cho thuê nhà.
+
+Điều 2.
+
+Phạm vi, đối tượng và thời gian áp dụng:
+
+a) Thời gian áp dụng: Từ ngày
+01/01/2018 theo lộ trình như sau:
+
++ Giai đoạn 1 (từ tháng 1/2018): Tiếp
+tục và mở rộng triển khai trên địa bàn 32 tỉnh, thành phố: Hà Nội, Hồ Chí Minh,
+Quảng Trị, Thừa Thiên Huế, Đà N
+
+ẵ
+
+ng, Phú Thọ, Bắc Ninh, Lào Cai, Điện Biên, Hòa Bình, Lai
+Châu, Thái Nguyên, Bắc Giang, Hà Giang, Bắc Cạn, Cao Bằng, Lạng Sơn, Hải Dương,
+Hưng Yên, Yên Bái, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh H
+
+òa
+
+, Ninh Thuận,
+Bình Thuận, Lâm Đồng, Kon Tu
+
+m
+
+, Gia Lai, Đắc Lắc, Đắc Nông.
+
++ Giai đoạn 2 (từ tháng 5/2018): Triển
+khai mở rộng trên địa bàn 31 tỉnh, thành phố: Tuyên Quang, Hà Nam, Hải Phòng,
+Nam Định, Ninh Bình, Thái Bình, Vĩnh Phúc, Quảng Ninh, Sơn La, Thanh Hóa, Nghệ
+An, Hà Tĩnh, Quảng Bình, Đồng Nai, Bình Phước, Bình Dương, Cần Thơ, Tây Ninh,
+Bà Rịa - Vũng Tàu, Long An, Đồng Tháp, Tiền Giang, An Giang, B
+
+ế
+
+n Tre, Vĩnh
+Long, Trà Vinh, Hậu Giang, Kiên Giang, Sóc Trăng, Bạc Liêu, Cà Mau.
+
+b) Cơ quan thuế, người nộp thuế là cá
+nhân có tài sản cho thuê có nhu cầu được khai thuế giá trị gia tăng, thu nhập
+cá nhân điện tử đối với hoạt động cho thuê tài sản thực hiện theo quy trình ban
+hành kèm theo Quyết định
+
+2128/QĐ-BTC
+
+ngày 04/10/2016. Các nội dung khác được thực
+hiện theo quy định của pháp luật thuế hiện hành.
+
+Cá nhân thực hiện khai thuế điện tử đảm
+bảo các điều kiện thực hiện giao dịch thuế điện tử theo quy định tại Thông tư số
+
+110/2015/TT-BTC
+
+ngày 28/07/2015 của Bộ Tài chính hướng dẫn giao dịch điện tử
+trong lĩnh vực thuế
+
+Điều 3.
+
+Giao cho Tổng cục Thuế có trách nhiệm:
+
+- Chuẩn bị đầy đủ các điều kiện kỹ thuật
+để triển khai khai thuế điện tử.
+
+- Hướng dẫn, chỉ đạo cơ quan Thuế, người
+nộp thuế thực hiện đăng ký tài khoản giao dị
+
+c
+
+h thuế điện tử đảm bảo an toàn, bảo mật thông
+tin theo quy định tại Quy trình ban hành kèm theo Quyết định số
+
+2128/QĐ-BTC
+
+ngày 04/10/2016 của
+
+Bộ
+Tài chính v
+
+à
+quy định của Luật quản lý thuế.
+
+- Hướng dẫn, chỉ đạo cơ quan Thuế, người nộp
+thuế thực hiện khai thuế điện tử theo quy định tại Quy trình ban hành kèm theo
+Quyết định số
+
+2128/QĐ-BTC
+
+ngày 04/10/2016 của Bộ Tài chính.
+
+- Hỗ trợ
+
+,
+
+giải quyết vướng mắc
+của người nộp thuế, cơ quan Thuế trong quá trình thực hiện khai thuế điện tử.
+
+- Tổng kết, đánh giá kết quả thực hiện
+khai thuế điện tử; đề xuất giải pháp hoàn thiện quy trình khai thuế điện tử.
+
+Điều 4.
+
+Quyết định này có hiệu lực thi hành kể từ ngày ký. Tổng cục
+trưởng Tổng cục Thuế; Thủ trưởng các Vụ và đơn vị tương đương thuộc và trực thuộc
+Tổng cục Thuế; Cục trưởng Cục Thuế các tỉnh, thành phố trực thuộc Trung ương chịu
+trách nhiệm thi hành Quyết định này./.
+
+Nơi nhận:
+
+-
+  Nh
+
+ư
+
+Điều 4;
+
+- Kiểm toán nhà nước;
+
+- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;
+
+- Hội đồng nhân dân, Ủy ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước
+  các tỉnh, thành phố tr
+
+ự
+
+c thuộc
+  Trung ương;
+
+- Website Chính phủ;
+
+- Website Bộ Tài chính; Website Tổng cục thuế;
+
+- Các đơn vị thuộc Bộ Tài chính, Tổng cục Thuế;
+
+- Lưu: VT, TCT (VT, TNCN).
+
+KT. BỘ TRƯỞNG
+
+THỨ
+  TRƯỞNG
+
+Đỗ
+  Hoàng Anh Tuấn

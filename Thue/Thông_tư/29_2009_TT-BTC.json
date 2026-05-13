@@ -1,0 +1,226 @@
+{
+  "document_info": {
+    "title": "Thông tư 29/2009/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy chứng nhận quyền tác giả, quyền liên quan do Bộ Tài chính ban hành",
+    "so_hieu": "29/2009/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-29-2009-TT-BTC-muc-che-do-thu-nop-quan-ly-su-dung-le-phi-cap-giay-chung-nhan-quyen-tac-gia-quyen-lien-quan-84831.aspx",
+    "ngay_ban_hanh": "10/02/2009",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "27/03/2009",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "10/02/2009",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "29/2009/TT-BTC",
+        "source_item_id": 12244,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12244",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "27/03/2009",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "29/2009/TT-BTC",
+        "source_item_id": 12244,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12244",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2017",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "29/2009/TT-BTC",
+        "source_item_id": 12244,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12244",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2017",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "211/2016/TT-BTC",
+        "source_item_id": 119147,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=119147",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 12244,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=12244",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=12244"
+    ],
+    "enriched_at": "2026-02-08T18:32:55.363624"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 29/2009/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng lệ phí cấp giấy chứng nhận quyền tác giả, quyền liên quan do Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "BỘ TÀI CHÍNH -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------------- Số: 29/2009/TT-BTC Hà Nội, ngày 10 tháng 02 năm 2009 THÔNG TƯ QUY ĐỊNH VỀ MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ CẤP GIẤY CHỨNG NHẬN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN Căn cứ Luật Sở hữu trí tuệ và Nghị định số 100/2006/NĐ-CP ngày 21/9/2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số Điều của Bộ luật dân sự, Luật sở hữu trí tuệ về quyền tác giả và quyền liên quan; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 và Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 sửa đổi, bổ sung một số Điều của Nghị định số 57/2002/NĐ-CP ngày 3/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Căn cứ Nghị định số 118/2008/NĐ-CP ngày 27/11/2008 của Chính phủ quy định chức năng, nhiệm vụ quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Sau khi có ý kiến của Bộ Văn hóa, Thể thao và Du lịch, Bộ Tài chính quy định mức thu, chế độ thu, nộp và quản lý sử dụng lệ phí cấp giấy chứng nhận quyền tác giả như sau: I. QUY ĐỊNH CHUNG Tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài khi được cơ quan quản lý nhà nước về bảo hộ quyền tác giả cấp giấy chứng nhận đăng ký quyền tác giả và giấy chứng nhận đăng ký quyền liên quan đều phải nộp lệ phí theo quy định tại Thông tư này. II. QUY ĐỊNH CỤ THỂ 1. Mức thu lệ phí cấp giấy chứng nhận quyền tác giả, quyền liên quan quy định như sau: Stt Loại hình tác phẩm Mức thu (đồng/Giấy chứng nhận) I Đăng ký quyền tác giả 1 a) Tác phẩm văn học, khoa học, sách giáo khoa, giáo trình và tác phẩm khác được thể hiện dưới dạng chữ viết hoặc ký tự khác (gọi chung là loại hình tác phẩm viết); b) Bài giảng, bài phát biểu và bài nói khác; c) Tác phẩm báo chí; d) Tác phẩm âm nhạc; đ) Tác phẩm nhiếp ảnh. 100.000 2 a) Tác phẩm kiến trúc; b) Bản họa đồ, sơ đồ, bản đồ, bản vẽ liên quan đến địa hình, công trình khoa học. 300.000 3 a) Tác phẩm tạo hình; b) Tác phẩm mỹ thuật ứng dụng. 400.000 4 a) Tác phẩm điện ảnh; b) Tác phẩm sân khấu được định hình trên băng, đĩa. 500.000 5 Chương trình máy tính, sưu tập dữ liệu hoặc các chương trình chạy trên máy tính 600.000 II Đăng ký quyền liên quan 1 Cuộc biểu diễn được định hình trên: a) Bản ghi âm; b) Bản ghi hình; c) Chương trình phát sóng. 200.000 300.000 500.000 2 Bản ghi âm 200.000 3 Bản ghi hình 300.000 4 Chương trình phát sóng 500.000 2. Mức thu quy định tại khoản 1 mục này áp dụng đối với việc cấp giấy chứng nhận đăng ký quyền tác giả, quyền liên quan lần đầu. Trường hợp xin cấp lại thì phải nộp 50% mức thu lần đầu đối với từng loại tác phẩm tương ứng. 3. Cơ quan thu không phải hoàn trả lệ phí đối với những giấy chứng nhận đăng ký quyền tác giả, quyền liên quan bị thu hồi, hủy bỏ hiệu lực. 4. Cơ quan quản lý nhà nước về bảo hộ quyền tác giả, quyền liên quan (Cục bản quyền tác giả) theo quy định tại Luật Sở hữu trí tuệ thực hiện tổ chức thu lệ phí cấp giấy chứng nhận quyền tác giả theo quy định tại Thông tư này (dưới đây gọi chung là cơ quan thu lệ phí) có trách nhiệm thực hiện đăng ký, kê khai, nộp lệ phí vào ngân sách nhà nước theo qui định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002; Thông tư số 45/2006/TT-BTC ngày ngày 25/5/2006 sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí, lệ phí và Thông tư số 60/2007/TT-BTC ngày 14/06/2007 hướng dẫn thi hành một số Điều của Luật Quản lý thuế và hướng dẫn thi hành Nghị định số 85/2007 ngày 25/5/2007 của Chính phủ quy định chi tiết thi hành một số Điều của Luật Quản lý thuế. 5. Cơ quan thu lệ phí được sử dụng số tiền trích để lại 70% trên tổng số tiền lệ phí thu được trước khi nộp vào ngân sách nhà nước để chi cho việc thực hiện công tác thu lệ phí theo các nội dung sau đây: 5.1. Chi thường xuyên phục vụ cho công tác tổ chức thu lệ phí cấp giấy chứng nhận quyền tác giả và chi trích quỹ khen thưởng, quỹ phúc lợi cho cán bộ, nhân viên thực hiện thu lệ phí theo quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 45/2006/TT-BTC ngày ngày 25/5/2006 sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí, lệ phí. 5.2. Chi đặc thù: a) In (hoặc mua) mẫu đơn, tờ khai, giấy chứng nhận và các hồ sơ liên quan trực tiếp đến việc thu lệ phí; in niêm giám đăng ký quyền tác giả và quyền liên quan; b) Chi mua hồ sơ đăng ký quyền tác giả, quyền liên quan; c) Chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ công tác thu lệ phí; d) Chi thuê trụ sở làm việc (nếu có); đ) Chi lưu giữ, số hóa các dữ liệu đăng ký bản quyền tác giả, quyền liên quan; e) Chi cho việc thiết lập, quản lý và tổ chức khai thác mạng lưới các cơ sở dữ liệu thông tin về quyền tác giả và quyền liên quan. 6. Tổng số tiền lệ phí thực thu được sau khi trừ số tiền được trích để lại theo tỷ lệ nêu tại khoản 5 mục này, số còn lại (30%) cơ quan thu lệ phí nộp vào ngân sách nhà nước (theo chương, loại, khoản, mục, tiểu mục tương ứng của Mục lục ngân sách nhà nước hiện hành). Toàn bộ số tiền được để lại (70%) cơ quan thu phải sử dụng đúng mục đích theo định mức chi và có chứng từ theo quy định. Hàng năm, cơ quan thu lệ phí thực hiện quyết toán việc sử dụng biên lai thu lệ phí; số tiền lệ phí thu được; số tiền lệ phí để lại cho đơn vị; số tiền lệ phí phải nộp ngân sách; số tiền lệ phí đã nộp và còn phải nộp ngân sách nhà nước với cơ quan thuế. Quyết toán việc sử dụng số tiền được trích để lại với cơ quan tài chính cùng cấp theo đúng quy định hiện hành. III. TỔ CHỨC THỰC HIỆN 1. Thông tư này có hiệu lực thi hành sau 45 ngày, kể từ ngày ký. Thông tư này thay thế Thông tư số 166/1998/TT-BTC ngày 19/12/1998 của Bộ Tài chính hướng dẫn chế độ thu lệ phí đăng ký bản quyền tác giả. 2. Tổ chức, cá nhân thuộc đối tượng phải nộp lệ phí cấp giấy chứng nhận quyền tác giả và các cơ quan liên quan có trách nhiệm thực hiện đúng quy định tại Thông tư này. 3. Trong quá trình thực hiện, nếu có vướng mắc đề nghị cơ quan, tổ chức, cá nhân phản ảnh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung./. Nơi nhận: - Văn phòng Trung ương Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Website Chính phủ; - Website Bộ Tài chính; - Lưu VT, CST (CST 3). KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------------- Số: 29/2009/TT-BTC Hà Nội, ngày 10 tháng 02 năm 2009\nBỘ TÀI CHÍNH --------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------------\nSố: 29/2009/TT-BTC\nHà Nội, ngày 10 tháng 02 năm 2009\nTHÔNG TƯ\nTHÔNG TƯ\nQUY ĐỊNH VỀ MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ CẤP GIẤY CHỨNG NHẬN QUYỀN TÁC GIẢ, QUYỀN LIÊN QUAN\nCăn cứ Luật Sở hữu trí tuệ và Nghị định số 100/2006/NĐ-CP ngày 21/9/2006 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số Điều của Bộ luật dân sự, Luật sở hữu trí tuệ về quyền tác giả và quyền liên quan; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 và Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 sửa đổi, bổ sung một số Điều của Nghị định số 57/2002/NĐ-CP ngày 3/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Căn cứ Nghị định số 118/2008/NĐ-CP ngày 27/11/2008 của Chính phủ quy định chức năng, nhiệm vụ quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Sau khi có ý kiến của Bộ Văn hóa, Thể thao và Du lịch, Bộ Tài chính quy định mức thu, chế độ thu, nộp và quản lý sử dụng lệ phí cấp giấy chứng nhận quyền tác giả như sau:",
+          "children": [
+            {
+              "type": "section",
+              "title": "I. QUY ĐỊNH CHUNG",
+              "html_id": "muc_1",
+              "content": "Tổ chức, cá nhân trong nước và tổ chức, cá nhân nước ngoài khi được cơ quan quản lý nhà nước về bảo hộ quyền tác giả cấp giấy chứng nhận đăng ký quyền tác giả và giấy chứng nhận đăng ký quyền liên quan đều phải nộp lệ phí theo quy định tại Thông tư này."
+            },
+            {
+              "type": "section",
+              "title": "II. QUY ĐỊNH CỤ THỂ",
+              "html_id": "muc_2",
+              "content": "1. Mức thu lệ phí cấp giấy chứng nhận quyền tác giả, quyền liên quan quy định như sau:\n1. Mức thu lệ phí cấp giấy chứng nhận quyền tác giả, quyền liên quan quy định như sau:\nStt Loại hình tác phẩm Mức thu (đồng/Giấy chứng nhận) I Đăng ký quyền tác giả 1 a) Tác phẩm văn học, khoa học, sách giáo khoa, giáo trình và tác phẩm khác được thể hiện dưới dạng chữ viết hoặc ký tự khác (gọi chung là loại hình tác phẩm viết); b) Bài giảng, bài phát biểu và bài nói khác; c) Tác phẩm báo chí; d) Tác phẩm âm nhạc; đ) Tác phẩm nhiếp ảnh. 100.000 2 a) Tác phẩm kiến trúc; b) Bản họa đồ, sơ đồ, bản đồ, bản vẽ liên quan đến địa hình, công trình khoa học. 300.000 3 a) Tác phẩm tạo hình; b) Tác phẩm mỹ thuật ứng dụng. 400.000 4 a) Tác phẩm điện ảnh; b) Tác phẩm sân khấu được định hình trên băng, đĩa. 500.000 5 Chương trình máy tính, sưu tập dữ liệu hoặc các chương trình chạy trên máy tính 600.000 II Đăng ký quyền liên quan 1 Cuộc biểu diễn được định hình trên: a) Bản ghi âm; b) Bản ghi hình; c) Chương trình phát sóng. 200.000 300.000 500.000 2 Bản ghi âm 200.000 3 Bản ghi hình 300.000 4 Chương trình phát sóng 500.000\nStt\nLoại hình tác phẩm\nMức thu (đồng/Giấy chứng nhận)\nI\nĐăng ký quyền tác giả\n1",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Tác phẩm văn học, khoa học, sách giáo khoa, giáo trình và tác phẩm khác được thể hiện dưới dạng chữ viết hoặc ký tự khác (gọi chung là loại hình tác phẩm viết);"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Bài giảng, bài phát biểu và bài nói khác;"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Tác phẩm báo chí;"
+                },
+                {
+                  "type": "point",
+                  "title": "d) Tác phẩm âm nhạc;"
+                },
+                {
+                  "type": "point",
+                  "title": "đ) Tác phẩm nhiếp ảnh.",
+                  "content": "100.000\n2"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Tác phẩm kiến trúc;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Bản họa đồ, sơ đồ, bản đồ, bản vẽ liên quan đến địa hình, công trình khoa học.",
+                  "content": "300.000\n3"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Tác phẩm tạo hình;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Tác phẩm mỹ thuật ứng dụng.",
+                  "content": "400.000\n4"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Tác phẩm điện ảnh;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Tác phẩm sân khấu được định hình trên băng, đĩa.",
+                  "content": "500.000\n5\nChương trình máy tính, sưu tập dữ liệu hoặc các chương trình chạy trên máy tính\n600.000\nII\nĐăng ký quyền liên quan\n1\nCuộc biểu diễn được định hình trên:"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Bản ghi âm;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Bản ghi hình;"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Chương trình phát sóng.",
+                  "content": "200.000\n300.000\n500.000\n2\nBản ghi âm\n200.000\n3\nBản ghi hình\n300.000\n4\nChương trình phát sóng\n500.000"
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Mức thu quy định tại khoản 1 mục này áp dụng đối với việc cấp giấy chứng nhận đăng ký quyền tác giả, quyền liên quan lần đầu. Trường hợp xin cấp lại thì phải nộp 50% mức thu lần đầu đối với từng loại tác phẩm tương ứng."
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Cơ quan thu không phải hoàn trả lệ phí đối với những giấy chứng nhận đăng ký quyền tác giả, quyền liên quan bị thu hồi, hủy bỏ hiệu lực."
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Cơ quan quản lý nhà nước về bảo hộ quyền tác giả, quyền liên quan (Cục bản quyền tác giả) theo quy định tại Luật Sở hữu trí tuệ thực hiện tổ chức thu lệ phí cấp giấy chứng nhận quyền tác giả theo quy định tại Thông tư này (dưới đây gọi chung là cơ quan thu lệ phí) có trách nhiệm thực hiện đăng ký, kê khai, nộp lệ phí vào ngân sách nhà nước theo qui định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002; Thông tư số 45/2006/TT-BTC ngày ngày 25/5/2006 sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí, lệ phí và Thông tư số 60/2007/TT-BTC ngày 14/06/2007 hướng dẫn thi hành một số Điều của Luật Quản lý thuế và hướng dẫn thi hành Nghị định số 85/2007 ngày 25/5/2007 của Chính phủ quy định chi tiết thi hành một số Điều của Luật Quản lý thuế."
+                },
+                {
+                  "type": "clause",
+                  "title": "5.1",
+                  "content": "Cơ quan thu lệ phí được sử dụng số tiền trích để lại 70% trên tổng số tiền lệ phí thu được trước khi nộp vào ngân sách nhà nước để chi cho việc thực hiện công tác thu lệ phí theo các nội dung sau đây:\nChi thường xuyên phục vụ cho công tác tổ chức thu lệ phí cấp giấy chứng nhận quyền tác giả và chi trích quỹ khen thưởng, quỹ phúc lợi cho cán bộ, nhân viên thực hiện thu lệ phí theo quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 45/2006/TT-BTC ngày ngày 25/5/2006 sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí, lệ phí."
+                },
+                {
+                  "type": "clause",
+                  "title": "5.2",
+                  "content": "Chi đặc thù:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) In (hoặc mua) mẫu đơn, tờ khai, giấy chứng nhận và các hồ sơ liên quan trực tiếp đến việc thu lệ phí; in niêm giám đăng ký quyền tác giả và quyền liên quan;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Chi mua hồ sơ đăng ký quyền tác giả, quyền liên quan;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ công tác thu lệ phí;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "d) Chi thuê trụ sở làm việc (nếu có);"
+                    },
+                    {
+                      "type": "point",
+                      "title": "đ) Chi lưu giữ, số hóa các dữ liệu đăng ký bản quyền tác giả, quyền liên quan;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "e) Chi cho việc thiết lập, quản lý và tổ chức khai thác mạng lưới các cơ sở dữ liệu thông tin về quyền tác giả và quyền liên quan."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "6",
+                  "content": "Tổng số tiền lệ phí thực thu được sau khi trừ số tiền được trích để lại theo tỷ lệ nêu tại khoản 5 mục này, số còn lại (30%) cơ quan thu lệ phí nộp vào ngân sách nhà nước (theo chương, loại, khoản, mục, tiểu mục tương ứng của Mục lục ngân sách nhà nước hiện hành). Toàn bộ số tiền được để lại (70%) cơ quan thu phải sử dụng đúng mục đích theo định mức chi và có chứng từ theo quy định. Hàng năm, cơ quan thu lệ phí thực hiện quyết toán việc sử dụng biên lai thu lệ phí; số tiền lệ phí thu được; số tiền lệ phí để lại cho đơn vị; số tiền lệ phí phải nộp ngân sách; số tiền lệ phí đã nộp và còn phải nộp ngân sách nhà nước với cơ quan thuế. Quyết toán việc sử dụng số tiền được trích để lại với cơ quan tài chính cùng cấp theo đúng quy định hiện hành."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "III. TỔ CHỨC THỰC HIỆN",
+              "html_id": "muc_3",
+              "content": "1. Thông tư này có hiệu lực thi hành sau 45 ngày, kể từ ngày ký. Thông tư này thay thế Thông tư số 166/1998/TT-BTC ngày 19/12/1998 của Bộ Tài chính hướng dẫn chế độ thu lệ phí đăng ký bản quyền tác giả.\n1. Thông tư này có hiệu lực thi hành sau 45 ngày, kể từ ngày ký. Thông tư này thay thế Thông tư số 166/1998/TT-BTC ngày 19/12/1998 của Bộ Tài chính hướng dẫn chế độ thu lệ phí đăng ký bản quyền tác giả.\n2. Tổ chức, cá nhân thuộc đối tượng phải nộp lệ phí cấp giấy chứng nhận quyền tác giả và các cơ quan liên quan có trách nhiệm thực hiện đúng quy định tại Thông tư này.\n2. Tổ chức, cá nhân thuộc đối tượng phải nộp lệ phí cấp giấy chứng nhận quyền tác giả và các cơ quan liên quan có trách nhiệm thực hiện đúng quy định tại Thông tư này.\n3. Trong quá trình thực hiện, nếu có vướng mắc đề nghị cơ quan, tổ chức, cá nhân phản ảnh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung./.\n3. Trong quá trình thực hiện, nếu có vướng mắc đề nghị cơ quan, tổ chức, cá nhân phản ảnh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung./."
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Trung ương Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Website Chính phủ; - Website Bộ Tài chính; - Lưu VT, CST (CST 3). KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn",
+        "Nơi nhận: - Văn phòng Trung ương Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Website Chính phủ; - Website Bộ Tài chính; - Lưu VT, CST (CST 3).",
+        "- Văn phòng Trung ương Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Website Chính phủ; - Website Bộ Tài chính; - Lưu VT, CST (CST 3)."
+      ],
+      "signers": [
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn"
+      ]
+    },
+    "attachments": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "document_info": {
+    "title": "Thông tư 127/2004/TT-BTC sửa đổi Thông tư 127/2003/TT-BTC và Thông tư 84/2004/TT-BTC về mẫu tờ khai và hướng dẫn lập tờ khai thuế giá trị gia tăng do Bộ Tài chính ban hành",
+    "so_hieu": "127/2004/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-127-2004-TT-BTC-mau-to-khai-huong-dan-lap-to-khai-thue-gia-tri-gia-tang-sua-doi-127-2003-TT-BTC-84-2004-TT-BTC-52701.aspx",
+    "ngay_ban_hanh": "27/12/2004",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "22/01/2005",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "27/12/2004",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "127/2004/TT-BTC",
+        "source_item_id": 15786,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=15786",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "22/01/2005",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "127/2004/TT-BTC",
+        "source_item_id": 15786,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=15786",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "05/06/2007",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "127/2004/TT-BTC",
+        "source_item_id": 15786,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=15786",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "05/06/2007",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "32/2007/TT-BTC",
+        "source_item_id": 13722,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=13722",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 15786,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=15786",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=15786"
+    ],
+    "enriched_at": "2026-02-08T18:00:04.275689"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 127/2004/TT-BTC sửa đổi Thông tư 127/2003/TT-BTC và Thông tư 84/2004/TT-BTC về mẫu tờ khai và hướng dẫn lập tờ khai thuế giá trị gia tăng do Bộ Tài chính ban hành",
+      "content": "BỘ TÀI CHÍNH ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------- Số: 127/2004/TT-BTC Hà Nội, ngày 27 tháng 12 năm 2004 THÔNG TƯ SỬA ĐỔI THÔNG TƯ SỐ 127/2003/TT-BTC NGÀY 22/12/2003 VÀ THÔNG TƯ SỐ 84/2004/TT-BTC NGÀY 18/8/2004 CỦA BỘ TÀI CHÍNH VỀ MẪU TỜ KHAI VÀ HƯỚNG DẪN LẬP TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG Căn cứ Luật thuế giá trị gia tăng (GTGT) số 02/1997/QH9 ngày 10 tháng 5 năm 1997; Căn cứ Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT số 07/2003/QH11 ngày 17 tháng 6 năm 2003; Căn cứ Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT và Nghị định số 148/2004/NĐ-CP ngày 23/7/2004 của Chính phủ sửa đổi, bổ sung Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; Căn cứ Nghị định số 77/2003/NĐ-CP ngày 1/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Bộ Tài chính; Bộ Tài chính hướng dẫn mẫu tờ khai thuế GTGT và việc lập tờ khai thuế GTGT (ban hành kèm theo Thông tư này) thay cho mẫu tờ khai thuế GTGT (mẫu số 01/GTGT), bản giải trình tờ khai thuế GTGT tháng (mẫu số 01B/GTGT), mẫu tờ khai điều chỉnh thuế GTGT năm (mẫu số 11/GTGT) ban hành kèm theo Thông tư số 84/2004/TT-BTC ngày 18/8/2004 sửa đổi, bổ sung Thông tư số 120/2003/TT-BTC ngày 12/12/2003 hướng dẫn thi hành Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; thay cho mẫu tờ khai thuế GTGT (mẫu số 01- GTGT- TKTN), bản giải trình kê khai điều chỉnh thuế GTGT (mẫu số 02-GTGT-TKTN) ban hành kèm theo Thông tư số 127/2003/TT-BTC ngày 22/12/2003 của Bộ Tài chính hướng dẫn thi hành Quyết định số 197/2003/QĐ-TTg ngày 23/9/2003 của Thủ tướng Chính phủ về việc thí điểm thực hiện cơ chế cơ sở sản xuất kinh doanh tự kê khai, tự nộp thuế. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng công báo. Trong quá trình thực hiện nếu có vướng mắc đề nghị các cơ sở kinh doanh phản ánh kịp thời về Bộ Tài chính để được giải thích hoặc hướng dẫn bổ sung. Nơi nhận - VP TW Đảng. -VP Quốc hội, VP Chủ tịch nước. -Viện Kiểm sát NDTC,Toà án NDTC. - Các Bộ, CQ ngang Bộ, cơ quan thuộc CP. - Cơ quan TW của các Đoàn thể. - UBND, Sở TC, Cục Hải quan, Cục thuế các tỉnh, TP trực thuộc TW - Cục kiểm tra văn bản (Bộ Tư pháp) - Các Tổng cục, Cục, Vụ, Viện, đơn vị trực thuộc Bộ Tài chính. - Công báo. - Lưu: VP (HC, TH) TCT {VP (HC), PCCS} KT/ BỘ TRƯỞNG BỘ TÀI CHÍNH Thứ trưởng Trương Chí Trung FILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN\nBỘ TÀI CHÍNH ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------- Số: 127/2004/TT-BTC Hà Nội, ngày 27 tháng 12 năm 2004 THÔNG TƯ SỬA ĐỔI THÔNG TƯ SỐ 127/2003/TT-BTC NGÀY 22/12/2003 VÀ THÔNG TƯ SỐ 84/2004/TT-BTC NGÀY 18/8/2004 CỦA BỘ TÀI CHÍNH VỀ MẪU TỜ KHAI VÀ HƯỚNG DẪN LẬP TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG Căn cứ Luật thuế giá trị gia tăng (GTGT) số 02/1997/QH9 ngày 10 tháng 5 năm 1997; Căn cứ Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT số 07/2003/QH11 ngày 17 tháng 6 năm 2003; Căn cứ Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT và Nghị định số 148/2004/NĐ-CP ngày 23/7/2004 của Chính phủ sửa đổi, bổ sung Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; Căn cứ Nghị định số 77/2003/NĐ-CP ngày 1/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Bộ Tài chính; Bộ Tài chính hướng dẫn mẫu tờ khai thuế GTGT và việc lập tờ khai thuế GTGT (ban hành kèm theo Thông tư này) thay cho mẫu tờ khai thuế GTGT (mẫu số 01/GTGT), bản giải trình tờ khai thuế GTGT tháng (mẫu số 01B/GTGT), mẫu tờ khai điều chỉnh thuế GTGT năm (mẫu số 11/GTGT) ban hành kèm theo Thông tư số 84/2004/TT-BTC ngày 18/8/2004 sửa đổi, bổ sung Thông tư số 120/2003/TT-BTC ngày 12/12/2003 hướng dẫn thi hành Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; thay cho mẫu tờ khai thuế GTGT (mẫu số 01- GTGT- TKTN), bản giải trình kê khai điều chỉnh thuế GTGT (mẫu số 02-GTGT-TKTN) ban hành kèm theo Thông tư số 127/2003/TT-BTC ngày 22/12/2003 của Bộ Tài chính hướng dẫn thi hành Quyết định số 197/2003/QĐ-TTg ngày 23/9/2003 của Thủ tướng Chính phủ về việc thí điểm thực hiện cơ chế cơ sở sản xuất kinh doanh tự kê khai, tự nộp thuế. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng công báo. Trong quá trình thực hiện nếu có vướng mắc đề nghị các cơ sở kinh doanh phản ánh kịp thời về Bộ Tài chính để được giải thích hoặc hướng dẫn bổ sung. Nơi nhận - VP TW Đảng. -VP Quốc hội, VP Chủ tịch nước. -Viện Kiểm sát NDTC,Toà án NDTC. - Các Bộ, CQ ngang Bộ, cơ quan thuộc CP. - Cơ quan TW của các Đoàn thể. - UBND, Sở TC, Cục Hải quan, Cục thuế các tỉnh, TP trực thuộc TW - Cục kiểm tra văn bản (Bộ Tư pháp) - Các Tổng cục, Cục, Vụ, Viện, đơn vị trực thuộc Bộ Tài chính. - Công báo. - Lưu: VP (HC, TH) TCT {VP (HC), PCCS} KT/ BỘ TRƯỞNG BỘ TÀI CHÍNH Thứ trưởng Trương Chí Trung FILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN\nBỘ TÀI CHÍNH ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc --------- Số: 127/2004/TT-BTC Hà Nội, ngày 27 tháng 12 năm 2004\nBỘ TÀI CHÍNH -------\nBỘ TÀI CHÍNH -------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc ---------\nSố: 127/2004/TT-BTC\nSố: 127/2004/TT-BTC\nHà Nội, ngày 27 tháng 12 năm 2004\nHà Nội, ngày 27 tháng 12 năm 2004\nTHÔNG TƯ\nTHÔNG TƯ\nSỬA ĐỔI THÔNG TƯ SỐ 127/2003/TT-BTC NGÀY 22/12/2003 VÀ THÔNG TƯ SỐ 84/2004/TT-BTC NGÀY 18/8/2004 CỦA BỘ TÀI CHÍNH VỀ MẪU TỜ KHAI VÀ HƯỚNG DẪN LẬP TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG\nSỬA ĐỔI THÔNG TƯ SỐ 127/2003/TT-BTC NGÀY 22/12/2003 VÀ THÔNG TƯ SỐ 84/2004/TT-BTC NGÀY 18/8/2004 CỦA BỘ TÀI CHÍNH VỀ MẪU TỜ KHAI VÀ HƯỚNG DẪN LẬP TỜ KHAI THUẾ GIÁ TRỊ GIA TĂNG\nCăn cứ Luật thuế giá trị gia tăng (GTGT) số 02/1997/QH9 ngày 10 tháng 5 năm 1997; Căn cứ Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT số 07/2003/QH11 ngày 17 tháng 6 năm 2003; Căn cứ Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT và Nghị định số 148/2004/NĐ-CP ngày 23/7/2004 của Chính phủ sửa đổi, bổ sung Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; Căn cứ Nghị định số 77/2003/NĐ-CP ngày 1/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Bộ Tài chính;\nCăn cứ Luật thuế giá trị gia tăng (GTGT) số 02/1997/QH9 ngày 10 tháng 5 năm 1997; Căn cứ Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT số 07/2003/QH11 ngày 17 tháng 6 năm 2003; Căn cứ Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT và Nghị định số 148/2004/NĐ-CP ngày 23/7/2004 của Chính phủ sửa đổi, bổ sung Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; Căn cứ Nghị định số 77/2003/NĐ-CP ngày 1/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn, cơ cấu tổ chức của Bộ Tài chính;\nBộ Tài chính hướng dẫn mẫu tờ khai thuế GTGT và việc lập tờ khai thuế GTGT (ban hành kèm theo Thông tư này) thay cho mẫu tờ khai thuế GTGT (mẫu số 01/GTGT), bản giải trình tờ khai thuế GTGT tháng (mẫu số 01B/GTGT), mẫu tờ khai điều chỉnh thuế GTGT năm (mẫu số 11/GTGT) ban hành kèm theo Thông tư số 84/2004/TT-BTC ngày 18/8/2004 sửa đổi, bổ sung Thông tư số 120/2003/TT-BTC ngày 12/12/2003 hướng dẫn thi hành Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; thay cho mẫu tờ khai thuế GTGT (mẫu số 01- GTGT- TKTN), bản giải trình kê khai điều chỉnh thuế GTGT (mẫu số 02-GTGT-TKTN) ban hành kèm theo Thông tư số 127/2003/TT-BTC ngày 22/12/2003 của Bộ Tài chính hướng dẫn thi hành Quyết định số 197/2003/QĐ-TTg ngày 23/9/2003 của Thủ tướng Chính phủ về việc thí điểm thực hiện cơ chế cơ sở sản xuất kinh doanh tự kê khai, tự nộp thuế.\nBộ Tài chính hướng dẫn mẫu tờ khai thuế GTGT và việc lập tờ khai thuế GTGT (ban hành kèm theo Thông tư này) thay cho mẫu tờ khai thuế GTGT (mẫu số 01/GTGT), bản giải trình tờ khai thuế GTGT tháng (mẫu số 01B/GTGT), mẫu tờ khai điều chỉnh thuế GTGT năm (mẫu số 11/GTGT) ban hành kèm theo Thông tư số 84/2004/TT-BTC ngày 18/8/2004 sửa đổi, bổ sung Thông tư số 120/2003/TT-BTC ngày 12/12/2003 hướng dẫn thi hành Nghị định số 158/2003/NĐ-CP ngày 10/12/2003 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT và Luật sửa đổi, bổ sung một số điều của Luật thuế GTGT; thay cho mẫu tờ khai thuế GTGT (mẫu số 01- GTGT- TKTN), bản giải trình kê khai điều chỉnh thuế GTGT (mẫu số 02-GTGT-TKTN) ban hành kèm theo Thông tư số 127/2003/TT-BTC ngày 22/12/2003 của Bộ Tài chính hướng dẫn thi hành Quyết định số 197/2003/QĐ-TTg ngày 23/9/2003 của Thủ tướng Chính phủ về việc thí điểm thực hiện cơ chế cơ sở sản xuất kinh doanh tự kê khai, tự nộp thuế.\nThông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng công báo.\nThông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng công báo.\nTrong quá trình thực hiện nếu có vướng mắc đề nghị các cơ sở kinh doanh phản ánh kịp thời về Bộ Tài chính để được giải thích hoặc hướng dẫn bổ sung.\nTrong quá trình thực hiện nếu có vướng mắc đề nghị các cơ sở kinh doanh phản ánh kịp thời về Bộ Tài chính để được giải thích hoặc hướng dẫn bổ sung.\nNơi nhận - VP TW Đảng. -VP Quốc hội, VP Chủ tịch nước. -Viện Kiểm sát NDTC,Toà án NDTC. - Các Bộ, CQ ngang Bộ, cơ quan thuộc CP. - Cơ quan TW của các Đoàn thể. - UBND, Sở TC, Cục Hải quan, Cục thuế các tỉnh, TP trực thuộc TW - Cục kiểm tra văn bản (Bộ Tư pháp) - Các Tổng cục, Cục, Vụ, Viện, đơn vị trực thuộc Bộ Tài chính. - Công báo. - Lưu: VP (HC, TH) TCT {VP (HC), PCCS} KT/ BỘ TRƯỞNG BỘ TÀI CHÍNH Thứ trưởng Trương Chí Trung\nNơi nhận - VP TW Đảng. -VP Quốc hội, VP Chủ tịch nước. -Viện Kiểm sát NDTC,Toà án NDTC. - Các Bộ, CQ ngang Bộ, cơ quan thuộc CP. - Cơ quan TW của các Đoàn thể. - UBND, Sở TC, Cục Hải quan, Cục thuế các tỉnh, TP trực thuộc TW - Cục kiểm tra văn bản (Bộ Tư pháp) - Các Tổng cục, Cục, Vụ, Viện, đơn vị trực thuộc Bộ Tài chính. - Công báo. - Lưu: VP (HC, TH) TCT {VP (HC), PCCS}\nNơi nhận\n- VP TW Đảng. -VP Quốc hội, VP Chủ tịch nước. -Viện Kiểm sát NDTC,Toà án NDTC. - Các Bộ, CQ ngang Bộ, cơ quan thuộc CP. - Cơ quan TW của các Đoàn thể. - UBND, Sở TC, Cục Hải quan, Cục thuế các tỉnh, TP trực thuộc TW - Cục kiểm tra văn bản (Bộ Tư pháp) - Các Tổng cục, Cục, Vụ, Viện, đơn vị trực thuộc Bộ Tài chính. - Công báo. - Lưu: VP (HC, TH) TCT {VP (HC), PCCS}\nKT/ BỘ TRƯỞNG BỘ TÀI CHÍNH Thứ trưởng Trương Chí Trung\nKT/ BỘ TRƯỞNG BỘ TÀI CHÍNH Thứ trưởng Trương Chí Trung\nFILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN\nFILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN\nFILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN\nFILE ĐƯỢC ĐÍNH KÈM THEO VĂN BẢN"
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

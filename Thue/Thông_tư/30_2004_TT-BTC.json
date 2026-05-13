@@ -1,0 +1,189 @@
+{
+  "document_info": {
+    "title": "Thông tư 30/2004/TT-BTC hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí khai thác và sử dụng tài liệu lưu trữ do Bộ Tài chính ban hành",
+    "so_hieu": "30/2004/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-30-2004-TT-BTC-huong-dan-che-do-thu-nop-quan-ly-su-dung-phi-khai-thac-su-dung-tai-lieu-luu-tru-52006.aspx",
+    "ngay_ban_hanh": "07/04/2004",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "04/05/2004",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "07/04/2004",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "30/2004/TT-BTC",
+        "source_item_id": 19701,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=19701",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "04/05/2004",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "30/2004/TT-BTC",
+        "source_item_id": 19701,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=19701",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2017",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "30/2004/TT-BTC",
+        "source_item_id": 19701,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=19701",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 19701,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=19701",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=19701"
+    ],
+    "enriched_at": "2026-02-08T18:33:26.747454"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 30/2004/TT-BTC hướng dẫn chế độ thu, nộp, quản lý và sử dụng phí khai thác và sử dụng tài liệu lưu trữ do Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 30/2004/TT-BTC Hà Nội, ngày 07 tháng 4 năm 2004 THÔNG TƯ CỦA BỘ TÀI CHÍNH SỐ 30/2004/TT-BTC NGÀY 07 THÁNG 4 NĂM 2004 HƯỚNG DẪN CHẾ ĐỘ THU, NỘP, QUẢN LÝ, SỬ DỤNG PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ Căn cứ Pháp lệnh phí và lệ phí ngày 28 tháng 8 năm 2001 của Uỷ ban thường vụ Quốc hội; Căn cứ Pháp lệnh lưu trữ quốc gia ngày 04 tháng 4 năm 2001 của Uỷ ban thường vụ Quốc hội; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Bộ Tài chính hướng dẫn thực hiện về phí khai thác và sử dụng tài liệu lưu trữ như sau: I. PHẠM VI, ĐỐI TƯỢNG ÁP DỤNG: 1. Thông tư này áp dụng đối với việc thu, nộp, quản lý, sử dụng phí khai thác và sử dụng tài liệu lưu trữ do Nhà nước quản lý tại các Trung tâm Lưu trữ Quốc gia thuộc Cục Văn thư và Lưu trữ nhà nước, các Trung tâm Lưu trữ của tỉnh, thành phố trực thuộc Trung ương do cơ quan Nhà nước có thẩm quyền thành lập. 2. Đối tượng nộp phí: Tổ chức, cá nhân có khai thác, sử dụng tài liệu lưu trữ tại các trung tâm lưu trữ nêu tại điểm 1, mục I Thông tư này. 3. Không thu phí khai thác và sử dụng tài liệu lưu trữ đối với: a) Các cá nhân, gia đình, giòng họ khai thác và sử dụng tài liệu lưu trữ do chính mình đã tặng, cho, ký gửi vào lưu trữ lịch sử. b) Thân nhân (cha, mẹ đẻ; cha, mẹ nuôi; vợ, chồng; con đẻ, con nuôi) liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng khai thác và sử dụng tài liệu lưu trữ phục vụ cho việc giải quyết chế độ chính sách của chính mình; c) Người hưởng chế độ hưu trí, mất sức lao động, tai nạn lao động hoặc người bị mắc bệnh nghề nghiệp hàng tháng khai thác, sử dụng tài liệu lưu trữ phục vụ cho việc giải quyết chế độ chính sách của chính mình theo quy định của Nhà nước. 4. Áp dụng mức thu 50% phí khai thác và sử dụng tài liệu lưu trữ đối với: Học sinh, sinh viên các trường trung học, cao đẳng, đại học; học viên cao học và nghiên cứu sinh khai thác và sử dụng tài liệu lưu trữ phục vụ cho việc học tập, nghiên cứu. II. MỨC THU, CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ 1. Mức thu phí khai thác và sử dụng tài liệu lưu trữ được quy định cụ thể tại Biểu mức thu phí khai thác và sử dụng tài liệu lưu trữ ban hành kèm theo Thông tư này. 2. Phí khai thác và sử dụng tài liệu lưu trữ là khoản thu thuộc ngân sách nhà nước. 3. Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ có trách nhiệm: a) Tổ chức thu, nộp phí theo đúng quy định tại Thông tư này. Niêm yết hoặc thông báo công khai mức thu phí tại địa điểm thu phí. Khi thu tiền phí phải lập và cấp biên lai thu cho đối tượng nộp phí theo quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế; b) Mở tài khoản \"tạm giữ tiền phí\" tại Kho bạc nhà nước nơi cơ quan thu đóng trụ sở để theo dõi, quản lý tiền phí thu được. Định kỳ hàng ngày hoặc hàng tuần phải gửi số tiền phí đã thu được vào tài khoản tạm giữ tiền phí và phải tổ chức hạch toán riêng khoản thu này theo chế độ kế toán đơn vị hành chính sự nghiệp; c) Mở sổ sách kế toán để theo dõi, phản ánh việc thu, nộp và quản lý, sử dụng số tiền phí thu được theo chế độ kế toán hiện hành của nhà nước; d) Đăng ký, kê khai, thu, nộp phí với cơ quan thuế trực tiếp quản lý theo đúng quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí. Nộp phí khai thác và sử dụng tài liệu lưu trữ vào ngân sách nhà nước theo chương, loại, khoản tương ứng, mục 037 mục lục ngân sách nhà nước hiện hành (cơ quan thu thuộc Trung ương quản lý thì nộp vào ngân sách trung ương, cơ quan thu thuộc địa phương quản lý thì nộp vào ngân sách địa phương). đ) Thực hiện chế độ công khai tài chính theo quy định của pháp luật. 4. Tiền thu phí khai thác và sử dụng tài liệu lưu trữ được quản lý, sử dụng như sau: a) Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ được trích để lại 90% trên tổng số tiền phí thu được trước khi nộp vào ngân sách nhà nước. Số tiền còn lại 10% nộp ngân sách nhà nước. b) Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ được sử dụng số tiền phí khai thác và sử dụng tài liệu lưu trữ để lại theo tỷ lệ (%) quy định tại tiết a, điểm này để chi dùng cho các nội dung sau: - Chi trả các khoản thù lao, làm đêm, thêm giờ cho lao động trực tiếp thu phí, tiền công thuê ngoài (nếu có); - Chi phí trực tiếp phục vụ cho việc thu phí như: văn phòng phẩm, vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí; in (mua) tờ khai, giấy phép, các loại ấn chỉ khác theo tiêu chuẩn, định mức hiện hành; - Bổ sung kinh phí mua nguyên, nhiên, vật liệu phục vụ công tác bảo quản, sử dụng tài liệu lưu trữ (thiết bị bảo quản, vật tư, hoá chất,...); chi phí trực tiếp cho việc sưu tầm, thu thập, chỉnh lý, xác định giá trị; bảo quản; xây dựng công cụ tra cứu; lập phông bảo hiểm các tài liệu quý hiếm và tổ chức sử dụng tài liệu phục vụ cho việc thu phí; - Hỗ trợ chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ trực tiếp cho công tác thu phí; 5. Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ phải quản lý, sử dụng số tiền phí được để lại nêu trên đúng mục đích, có chứng từ hợp pháp theo đúng quy định. 6. Hàng năm, đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ phải lập dự toán thu - chi số tiền phí để lại gửi cơ quan quản lý ngành cấp trên, cơ quan tài chính, cơ quan thuế cùng cấp, kho bạc nhà nước nơi mở tài khoản tạm giữ tiền phí. Đồng thời phải quyết toán thu, chi theo thực tế, nếu chưa chi hết trong năm thì được chuyển sang năm sau để tiếp tục chi theo chế độ quy định. 7. Việc quyết toán phí khai thác và sử dụng tài liệu lưu trữ thực hiện cùng thời gian với việc quyết toán ngân sách nhà nước. Cơ quan thuế thực hiện quyết toán số thu theo biên lai. Cơ quan tài chính quyết toán số chi từ nguồn thu phí để lại cho đơn vị theo quy định tại điểm 4 mục II Thông tư này. III. TỔ CHỨC THỰC HIỆN Thông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các quy định về phí khai thác và sử dụng tài liệu lưu trữ trước đây trái với quy định tại Thông tư này đều bị bãi bỏ. Trong quá trình thực hiện, nếu có vướng mắc đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu hướng dẫn bổ sung. Trương Chí Trung (Đã ký) BIỂU MỨC THU PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ (Ban hành kèm theo Thông tư số 30/2004/TT-BTC ngày 07/4/2004 của Bộ Tài chính) STT Công việc thực hiện Đơn vị tính Mức thu (đồng) Tài liệu từ năm 1954 trở về trước Tài liệu từ sau năm 1954 đến năm 1975 Tài liệu từ sau năm 1975 đến nay I Làm thẻ đọc (bao gồm cả làm ảnh kỹ thuật số, đọc trong 1 năm) Thẻ 15.000 15.000 15.000 II Nghiên cứu tài liệu 1 Tài liệu hành chính Đơn vị bảo quản 2.000 1.500 1.000 2 Tài liệu nghiên cứu khoa học Đơn vị bảo quản 2.000 1.500 1.200 3 Tài liệu xây dựng cơ bản Đơn vị bảo quản 2.000 1.500 1.200 4 Tài liệu phim điện ảnh Phút chiếu 1.000 700 500 5 Tài liệu ảnh Tấm ảnh 400 300 200 6 Tài liệu ghi âm Phút nghe 1.000 700 500 7 Micrôphim, kỹ thuật số Tấm phim, ảnh 600 500 300 8 Tài liệu trên mạng tin học Giờ truy cập 2.000 1.500 1.000 III Cung cấp bản sao tài liệu 1 Phô tô đen trắng 1.1 Tài liệu hành chính Trang A4 1.500 1.200 1.000 1.2 Tài liệu nghiên cứu khoa học Trang A4 2.000 1.500 1.200 1.3 Tài liệu xây dựng cơ bản 1.3.1 Bản vẽ kỹ thuật phần nổi Trang A4 15.000 12.000 10.000 1.3.2 Bản vẽ kỹ thuật phần che khuất (phần chìm) Trang A4 50.000 40.000 30.000 1.3.3 Tài liệu XDCB khác Trang A4 2.000 1.500 1.200 2 Phô tô màu Trang A4 15.000 12.000 10.000 3 In sao phim điện ảnh (không kể vật tư) Phút chiếu 30.000 25.000 20.000 4 In ảnh đen trắng từ phim gốc (không kể vật tư) Cỡ 10x15cm 25.000 22.000 20.000 5 Chụp, in ảnh đen trắng từ ảnh gốc (không kể vật tư) Cỡ 10x15cm 45.000 35.000 30.000 6 In sao tài liệu ghi âm (không kể vật tư) Phút nghe 15.000 12.000 10.000 7 In từ micrôphim (giấy thường) 7.1 Tài liệu hành chính Trang A4 5.500 5.200 5.000 7.2 Tài liệu nghiên cứu khoa học Trang A4 6.500 6.000 5.500 7.3 Tài liệu xây dựng cơ bản 7.3.1 Bản vẽ kỹ thuật phần nổi Trang A4 45.000 35.000 30.000 7.3.2 Bản vẽ kỹ thuật phần che khuất (phần chìm) Trang A4 70.000 60.000 50.000 7.3.3 Tài liệu XDCB khác Trang A4 7.000 6.500 6.000 8 Sao từ kỹ thuật số 8.1 In đen trắng Trang A4 10.000 7.000 5.000 8.2 In màu 8.2.1 In trên giấy thường Trang A4 30.000 25.000 20.000 8.2.2 In trên giấy ảnh Trang A4 60.000 50.000 40.000 IV Chứng thực tài liệu lưu trữ Văn bản 15.000 12.000 10.000",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 30/2004/TT-BTC Hà Nội, ngày 07 tháng 4 năm 2004\nBỘ TÀI CHÍNH ********\nBỘ TÀI CHÍNH ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 30/2004/TT-BTC\nSố: 30/2004/TT-BTC\nHà Nội, ngày 07 tháng 4 năm 2004\nHà Nội, ngày 07 tháng 4 năm 2004\nTHÔNG TƯ\nTHÔNG TƯ\nCỦA BỘ TÀI CHÍNH SỐ 30/2004/TT-BTC NGÀY 07 THÁNG 4 NĂM 2004 HƯỚNG DẪN CHẾ ĐỘ THU, NỘP, QUẢN LÝ, SỬ DỤNG PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ\nCỦA BỘ TÀI CHÍNH SỐ 30/2004/TT-BTC NGÀY 07 THÁNG 4 NĂM 2004 HƯỚNG DẪN CHẾ ĐỘ THU, NỘP, QUẢN LÝ, SỬ DỤNG PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ\nCăn cứ Pháp lệnh phí và lệ phí ngày 28 tháng 8 năm 2001 của Uỷ ban thường vụ Quốc hội; Căn cứ Pháp lệnh lưu trữ quốc gia ngày 04 tháng 4 năm 2001 của Uỷ ban thường vụ Quốc hội; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Bộ Tài chính hướng dẫn thực hiện về phí khai thác và sử dụng tài liệu lưu trữ như sau:\nCăn cứ Pháp lệnh phí và lệ phí ngày 28 tháng 8 năm 2001 của Uỷ ban thường vụ Quốc hội;\nCăn cứ Pháp lệnh lưu trữ quốc gia ngày 04 tháng 4 năm 2001 của Uỷ ban thường vụ Quốc hội;\nCăn cứ Nghị định số 57/2002/NĐ-CP ngày 03 tháng 6 năm 2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí;\nBộ Tài chính hướng dẫn thực hiện về phí khai thác và sử dụng tài liệu lưu trữ như sau:",
+          "children": [
+            {
+              "type": "section",
+              "title": "I. PHẠM VI, ĐỐI TƯỢNG ÁP DỤNG:",
+              "html_id": "muc_1",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "I. PHẠM VI, ĐỐI TƯỢNG ÁP DỤNG:"
+                },
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Thông tư này áp dụng đối với việc thu, nộp, quản lý, sử dụng phí khai thác và sử dụng tài liệu lưu trữ do Nhà nước quản lý tại các Trung tâm Lưu trữ Quốc gia thuộc Cục Văn thư và Lưu trữ nhà nước, các Trung tâm Lưu trữ của tỉnh, thành phố trực thuộc Trung ương do cơ quan Nhà nước có thẩm quyền thành lập.\nThông tư này áp dụng đối với việc thu, nộp, quản lý, sử dụng phí khai thác và sử dụng tài liệu lưu trữ do Nhà nước quản lý tại các Trung tâm Lưu trữ Quốc gia thuộc Cục Văn thư và Lưu trữ nhà nước, các Trung tâm Lưu trữ của tỉnh, thành phố trực thuộc Trung ương do cơ quan Nhà nước có thẩm quyền thành lập."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Đối tượng nộp phí: Tổ chức, cá nhân có khai thác, sử dụng tài liệu lưu trữ tại các trung tâm lưu trữ nêu tại điểm 1, mục I Thông tư này.\nĐối tượng nộp phí: Tổ chức, cá nhân có khai thác, sử dụng tài liệu lưu trữ tại các trung tâm lưu trữ nêu tại điểm 1, mục I Thông tư này."
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Không thu phí khai thác và sử dụng tài liệu lưu trữ đối với:\nKhông thu phí khai thác và sử dụng tài liệu lưu trữ đối với:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Các cá nhân, gia đình, giòng họ khai thác và sử dụng tài liệu lưu trữ do chính mình đã tặng, cho, ký gửi vào lưu trữ lịch sử."
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Thân nhân (cha, mẹ đẻ; cha, mẹ nuôi; vợ, chồng; con đẻ, con nuôi) liệt sĩ, thương binh, bệnh binh, người hoạt động kháng chiến, người có công giúp đỡ cách mạng khai thác và sử dụng tài liệu lưu trữ phục vụ cho việc giải quyết chế độ chính sách của chính mình;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Người hưởng chế độ hưu trí, mất sức lao động, tai nạn lao động hoặc người bị mắc bệnh nghề nghiệp hàng tháng khai thác, sử dụng tài liệu lưu trữ phục vụ cho việc giải quyết chế độ chính sách của chính mình theo quy định của Nhà nước."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Áp dụng mức thu 50% phí khai thác và sử dụng tài liệu lưu trữ đối với: Học sinh, sinh viên các trường trung học, cao đẳng, đại học; học viên cao học và nghiên cứu sinh khai thác và sử dụng tài liệu lưu trữ phục vụ cho việc học tập, nghiên cứu.\nÁp dụng mức thu 50% phí khai thác và sử dụng tài liệu lưu trữ đối với: Học sinh, sinh viên các trường trung học, cao đẳng, đại học; học viên cao học và nghiên cứu sinh khai thác và sử dụng tài liệu lưu trữ phục vụ cho việc học tập, nghiên cứu."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "II. MỨC THU, CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ",
+              "html_id": "muc_2",
+              "content": "II. MỨC THU, CHẾ ĐỘ QUẢN LÝ, SỬ DỤNG PHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ\n1. Mức thu phí khai thác và sử dụng tài liệu lưu trữ được quy định cụ thể tại Biểu mức thu phí khai thác và sử dụng tài liệu lưu trữ ban hành kèm theo Thông tư này.\n1. Mức thu phí khai thác và sử dụng tài liệu lưu trữ được quy định cụ thể tại Biểu mức thu phí khai thác và sử dụng tài liệu lưu trữ ban hành kèm theo Thông tư này.\n1. Mức thu phí khai thác và sử dụng tài liệu lưu trữ được quy định cụ thể tại Biểu mức thu phí khai thác và sử dụng tài liệu lưu trữ ban hành kèm theo Thông tư này.\n1. Mức thu phí khai thác và sử dụng tài liệu lưu trữ được quy định cụ thể tại Biểu mức thu phí khai thác và sử dụng tài liệu lưu trữ ban hành kèm theo Thông tư này.\n2. Phí khai thác và sử dụng tài liệu lưu trữ là khoản thu thuộc ngân sách nhà nước.\n2. Phí khai thác và sử dụng tài liệu lưu trữ là khoản thu thuộc ngân sách nhà nước.\n2. Phí khai thác và sử dụng tài liệu lưu trữ là khoản thu thuộc ngân sách nhà nước.\n2. Phí khai thác và sử dụng tài liệu lưu trữ là khoản thu thuộc ngân sách nhà nước.\n3. Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ có trách nhiệm:\n3. Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ có trách nhiệm:\n3. Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ có trách nhiệm:\n3. Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ có trách nhiệm:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Tổ chức thu, nộp phí theo đúng quy định tại Thông tư này. Niêm yết hoặc thông báo công khai mức thu phí tại địa điểm thu phí. Khi thu tiền phí phải lập và cấp biên lai thu cho đối tượng nộp phí theo quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Mở tài khoản \"tạm giữ tiền phí\" tại Kho bạc nhà nước nơi cơ quan thu đóng trụ sở để theo dõi, quản lý tiền phí thu được. Định kỳ hàng ngày hoặc hàng tuần phải gửi số tiền phí đã thu được vào tài khoản tạm giữ tiền phí và phải tổ chức hạch toán riêng khoản thu này theo chế độ kế toán đơn vị hành chính sự nghiệp;"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Mở sổ sách kế toán để theo dõi, phản ánh việc thu, nộp và quản lý, sử dụng số tiền phí thu được theo chế độ kế toán hiện hành của nhà nước;"
+                },
+                {
+                  "type": "point",
+                  "title": "d) Đăng ký, kê khai, thu, nộp phí với cơ quan thuế trực tiếp quản lý theo đúng quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí. Nộp phí khai thác và sử dụng tài liệu lưu trữ vào ngân sách nhà nước theo chương, loại, khoản tương ứng, mục 037 mục lục ngân sách nhà nước hiện hành (cơ quan thu thuộc Trung ương quản lý thì nộp vào ngân sách trung ương, cơ quan thu thuộc địa phương quản lý thì nộp vào ngân sách địa phương)."
+                },
+                {
+                  "type": "point",
+                  "title": "đ) Thực hiện chế độ công khai tài chính theo quy định của pháp luật."
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Tiền thu phí khai thác và sử dụng tài liệu lưu trữ được quản lý, sử dụng như sau:\nTiền thu phí khai thác và sử dụng tài liệu lưu trữ được quản lý, sử dụng như sau:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ được trích để lại 90% trên tổng số tiền phí thu được trước khi nộp vào ngân sách nhà nước. Số tiền còn lại 10% nộp ngân sách nhà nước."
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ được sử dụng số tiền phí khai thác và sử dụng tài liệu lưu trữ để lại theo tỷ lệ (%) quy định tại tiết a, điểm này để chi dùng cho các nội dung sau:",
+                      "content": "- Chi trả các khoản thù lao, làm đêm, thêm giờ cho lao động trực tiếp thu phí, tiền công thuê ngoài (nếu có);\n- Chi trả các khoản thù lao, làm đêm, thêm giờ cho lao động trực tiếp thu phí, tiền công thuê ngoài (nếu có);\n- Chi phí trực tiếp phục vụ cho việc thu phí như: văn phòng phẩm, vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí; in (mua) tờ khai, giấy phép, các loại ấn chỉ khác theo tiêu chuẩn, định mức hiện hành;\n- Chi phí trực tiếp phục vụ cho việc thu phí như: văn phòng phẩm, vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí; in (mua) tờ khai, giấy phép, các loại ấn chỉ khác theo tiêu chuẩn, định mức hiện hành;\n- Bổ sung kinh phí mua nguyên, nhiên, vật liệu phục vụ công tác bảo quản, sử dụng tài liệu lưu trữ (thiết bị bảo quản, vật tư, hoá chất,...); chi phí trực tiếp cho việc sưu tầm, thu thập, chỉnh lý, xác định giá trị; bảo quản; xây dựng công cụ tra cứu; lập phông bảo hiểm các tài liệu quý hiếm và tổ chức sử dụng tài liệu phục vụ cho việc thu phí;\n- Bổ sung kinh phí mua nguyên, nhiên, vật liệu phục vụ công tác bảo quản, sử dụng tài liệu lưu trữ (thiết bị bảo quản, vật tư, hoá chất,...); chi phí trực tiếp cho việc sưu tầm, thu thập, chỉnh lý, xác định giá trị; bảo quản; xây dựng công cụ tra cứu; lập phông bảo hiểm các tài liệu quý hiếm và tổ chức sử dụng tài liệu phục vụ cho việc thu phí;\n- Hỗ trợ chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ trực tiếp cho công tác thu phí;\n- Hỗ trợ chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ trực tiếp cho công tác thu phí;"
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "5",
+                  "content": "Đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ phải quản lý, sử dụng số tiền phí được để lại nêu trên đúng mục đích, có chứng từ hợp pháp theo đúng quy định.\nĐơn vị thu phí khai thác và sử dụng tài liệu lưu trữ phải quản lý, sử dụng số tiền phí được để lại nêu trên đúng mục đích, có chứng từ hợp pháp theo đúng quy định."
+                },
+                {
+                  "type": "clause",
+                  "title": "6",
+                  "content": "Hàng năm, đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ phải lập dự toán thu - chi số tiền phí để lại gửi cơ quan quản lý ngành cấp trên, cơ quan tài chính, cơ quan thuế cùng cấp, kho bạc nhà nước nơi mở tài khoản tạm giữ tiền phí. Đồng thời phải quyết toán thu, chi theo thực tế, nếu chưa chi hết trong năm thì được chuyển sang năm sau để tiếp tục chi theo chế độ quy định.\nHàng năm, đơn vị thu phí khai thác và sử dụng tài liệu lưu trữ phải lập dự toán thu - chi số tiền phí để lại gửi cơ quan quản lý ngành cấp trên, cơ quan tài chính, cơ quan thuế cùng cấp, kho bạc nhà nước nơi mở tài khoản tạm giữ tiền phí. Đồng thời phải quyết toán thu, chi theo thực tế, nếu chưa chi hết trong năm thì được chuyển sang năm sau để tiếp tục chi theo chế độ quy định."
+                },
+                {
+                  "type": "clause",
+                  "title": "7",
+                  "content": "Việc quyết toán phí khai thác và sử dụng tài liệu lưu trữ thực hiện cùng thời gian với việc quyết toán ngân sách nhà nước. Cơ quan thuế thực hiện quyết toán số thu theo biên lai. Cơ quan tài chính quyết toán số chi từ nguồn thu phí để lại cho đơn vị theo quy định tại điểm 4 mục II Thông tư này.\nViệc quyết toán phí khai thác và sử dụng tài liệu lưu trữ thực hiện cùng thời gian với việc quyết toán ngân sách nhà nước. Cơ quan thuế thực hiện quyết toán số thu theo biên lai. Cơ quan tài chính quyết toán số chi từ nguồn thu phí để lại cho đơn vị theo quy định tại điểm 4 mục II Thông tư này."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "III. TỔ CHỨC THỰC HIỆN",
+              "html_id": "muc_3",
+              "content": "III. TỔ CHỨC THỰC HIỆN\nThông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các quy định về phí khai thác và sử dụng tài liệu lưu trữ trước đây trái với quy định tại Thông tư này đều bị bãi bỏ.\nThông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các quy định về phí khai thác và sử dụng tài liệu lưu trữ trước đây trái với quy định tại Thông tư này đều bị bãi bỏ.\nTrong quá trình thực hiện, nếu có vướng mắc đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu hướng dẫn bổ sung.\nTrong quá trình thực hiện, nếu có vướng mắc đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu hướng dẫn bổ sung.\nTrương Chí Trung (Đã ký)\nTrương Chí Trung\n(Đã ký)"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "BIỂU MỨC THU",
+          "html_id": "chuong_pl_1",
+          "content": "BIỂU MỨC THU\nPHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ (Ban hành kèm theo Thông tư số 30/2004/TT-BTC ngày 07/4/2004 của Bộ Tài chính)\nPHÍ KHAI THÁC VÀ SỬ DỤNG TÀI LIỆU LƯU TRỮ\n(Ban hành kèm theo Thông tư số 30/2004/TT-BTC ngày 07/4/2004 của Bộ Tài chính)\nSTT Công việc thực hiện Đơn vị tính Mức thu (đồng) Tài liệu từ năm 1954 trở về trước Tài liệu từ sau năm 1954 đến năm 1975 Tài liệu từ sau năm 1975 đến nay I Làm thẻ đọc (bao gồm cả làm ảnh kỹ thuật số, đọc trong 1 năm) Thẻ 15.000 15.000 15.000 II Nghiên cứu tài liệu 1 Tài liệu hành chính Đơn vị bảo quản 2.000 1.500 1.000 2 Tài liệu nghiên cứu khoa học Đơn vị bảo quản 2.000 1.500 1.200 3 Tài liệu xây dựng cơ bản Đơn vị bảo quản 2.000 1.500 1.200 4 Tài liệu phim điện ảnh Phút chiếu 1.000 700 500 5 Tài liệu ảnh Tấm ảnh 400 300 200 6 Tài liệu ghi âm Phút nghe 1.000 700 500 7 Micrôphim, kỹ thuật số Tấm phim, ảnh 600 500 300 8 Tài liệu trên mạng tin học Giờ truy cập 2.000 1.500 1.000 III Cung cấp bản sao tài liệu 1 Phô tô đen trắng 1.1 Tài liệu hành chính Trang A4 1.500 1.200 1.000 1.2 Tài liệu nghiên cứu khoa học Trang A4 2.000 1.500 1.200 1.3 Tài liệu xây dựng cơ bản 1.3.1 Bản vẽ kỹ thuật phần nổi Trang A4 15.000 12.000 10.000 1.3.2 Bản vẽ kỹ thuật phần che khuất (phần chìm) Trang A4 50.000 40.000 30.000 1.3.3 Tài liệu XDCB khác Trang A4 2.000 1.500 1.200 2 Phô tô màu Trang A4 15.000 12.000 10.000 3 In sao phim điện ảnh (không kể vật tư) Phút chiếu 30.000 25.000 20.000 4 In ảnh đen trắng từ phim gốc (không kể vật tư) Cỡ 10x15cm 25.000 22.000 20.000 5 Chụp, in ảnh đen trắng từ ảnh gốc (không kể vật tư) Cỡ 10x15cm 45.000 35.000 30.000 6 In sao tài liệu ghi âm (không kể vật tư) Phút nghe 15.000 12.000 10.000 7 In từ micrôphim (giấy thường) 7.1 Tài liệu hành chính Trang A4 5.500 5.200 5.000 7.2 Tài liệu nghiên cứu khoa học Trang A4 6.500 6.000 5.500 7.3 Tài liệu xây dựng cơ bản 7.3.1 Bản vẽ kỹ thuật phần nổi Trang A4 45.000 35.000 30.000 7.3.2 Bản vẽ kỹ thuật phần che khuất (phần chìm) Trang A4 70.000 60.000 50.000 7.3.3 Tài liệu XDCB khác Trang A4 7.000 6.500 6.000 8 Sao từ kỹ thuật số 8.1 In đen trắng Trang A4 10.000 7.000 5.000 8.2 In màu 8.2.1 In trên giấy thường Trang A4 30.000 25.000 20.000 8.2.2 In trên giấy ảnh Trang A4 60.000 50.000 40.000 IV Chứng thực tài liệu lưu trữ Văn bản 15.000 12.000 10.000\nSTT Công việc thực hiện Đơn vị tính Mức thu (đồng) Tài liệu từ năm 1954 trở về trước Tài liệu từ sau năm 1954 đến năm 1975 Tài liệu từ sau năm 1975 đến nay I Làm thẻ đọc (bao gồm cả làm ảnh kỹ thuật số, đọc trong 1 năm) Thẻ 15.000 15.000 15.000 II Nghiên cứu tài liệu 1 Tài liệu hành chính Đơn vị bảo quản 2.000 1.500 1.000 2 Tài liệu nghiên cứu khoa học Đơn vị bảo quản 2.000 1.500 1.200 3 Tài liệu xây dựng cơ bản Đơn vị bảo quản 2.000 1.500 1.200 4 Tài liệu phim điện ảnh Phút chiếu 1.000 700 500 5 Tài liệu ảnh Tấm ảnh 400 300 200 6 Tài liệu ghi âm Phút nghe 1.000 700 500 7 Micrôphim, kỹ thuật số Tấm phim, ảnh 600 500 300 8 Tài liệu trên mạng tin học Giờ truy cập 2.000 1.500 1.000 III Cung cấp bản sao tài liệu 1 Phô tô đen trắng 1.1 Tài liệu hành chính Trang A4 1.500 1.200 1.000 1.2 Tài liệu nghiên cứu khoa học Trang A4 2.000 1.500 1.200 1.3 Tài liệu xây dựng cơ bản 1.3.1 Bản vẽ kỹ thuật phần nổi Trang A4 15.000 12.000 10.000 1.3.2 Bản vẽ kỹ thuật phần che khuất (phần chìm) Trang A4 50.000 40.000 30.000 1.3.3 Tài liệu XDCB khác Trang A4 2.000 1.500 1.200 2 Phô tô màu Trang A4 15.000 12.000 10.000 3 In sao phim điện ảnh (không kể vật tư) Phút chiếu 30.000 25.000 20.000 4 In ảnh đen trắng từ phim gốc (không kể vật tư) Cỡ 10x15cm 25.000 22.000 20.000 5 Chụp, in ảnh đen trắng từ ảnh gốc (không kể vật tư) Cỡ 10x15cm 45.000 35.000 30.000 6 In sao tài liệu ghi âm (không kể vật tư) Phút nghe 15.000 12.000 10.000 7 In từ micrôphim (giấy thường) 7.1 Tài liệu hành chính Trang A4 5.500 5.200 5.000 7.2 Tài liệu nghiên cứu khoa học Trang A4 6.500 6.000 5.500 7.3 Tài liệu xây dựng cơ bản 7.3.1 Bản vẽ kỹ thuật phần nổi Trang A4 45.000 35.000 30.000 7.3.2 Bản vẽ kỹ thuật phần che khuất (phần chìm) Trang A4 70.000 60.000 50.000 7.3.3 Tài liệu XDCB khác Trang A4 7.000 6.500 6.000 8 Sao từ kỹ thuật số 8.1 In đen trắng Trang A4 10.000 7.000 5.000 8.2 In màu 8.2.1 In trên giấy thường Trang A4 30.000 25.000 20.000 8.2.2 In trên giấy ảnh Trang A4 60.000 50.000 40.000 IV Chứng thực tài liệu lưu trữ Văn bản 15.000 12.000 10.000\nSTT\nSTT\nCông việc thực hiện\nCông việc thực hiện\nĐơn vị tính\nĐơn vị tính\nMức thu (đồng)\nMức thu (đồng)\nTài liệu từ năm 1954 trở về trước\nTài liệu từ năm 1954 trở về trước\nTài liệu từ sau năm 1954 đến năm 1975\nTài liệu từ sau năm 1954 đến năm 1975\nTài liệu từ sau năm 1975 đến nay\nTài liệu từ sau năm 1975 đến nay\nI\nI\nLàm thẻ đọc (bao gồm cả làm ảnh kỹ thuật số, đọc trong 1 năm)\nLàm thẻ đọc (bao gồm cả làm ảnh kỹ thuật số, đọc trong 1 năm)\nThẻ\nThẻ\n15.000\n15.000\n15.000\n15.000\n15.000\n15.000\nII\nII\nNghiên cứu tài liệu\nNghiên cứu tài liệu\n1\n1\nTài liệu hành chính\nTài liệu hành chính\nĐơn vị bảo quản\nĐơn vị bảo quản\n2.000\n2.000\n1.500\n1.500\n1.000\n1.000\n2\n2\nTài liệu nghiên cứu khoa học\nTài liệu nghiên cứu khoa học\nĐơn vị bảo quản\nĐơn vị bảo quản\n2.000\n2.000\n1.500\n1.500\n1.200\n1.200\n3\n3\nTài liệu xây dựng cơ bản\nTài liệu xây dựng cơ bản\nĐơn vị bảo quản\nĐơn vị bảo quản\n2.000\n2.000\n1.500\n1.500\n1.200\n1.200\n4\n4\nTài liệu phim điện ảnh\nTài liệu phim điện ảnh\nPhút chiếu\nPhút chiếu\n1.000\n1.000\n700\n700\n500\n500\n5\n5\nTài liệu ảnh\nTài liệu ảnh\nTấm ảnh\nTấm ảnh\n400\n400\n300\n300\n200\n200\n6\n6\nTài liệu ghi âm\nTài liệu ghi âm\nPhút nghe\nPhút nghe\n1.000\n1.000\n700\n700\n500\n500\n7\n7\nMicrôphim, kỹ thuật số\nMicrôphim, kỹ thuật số\nTấm phim, ảnh\nTấm phim, ảnh\n600\n600\n500\n500\n300\n300\n8\n8\nTài liệu trên mạng tin học\nTài liệu trên mạng tin học\nGiờ truy cập\nGiờ truy cập\n2.000\n2.000\n1.500\n1.500\n1.000\n1.000\nIII\nIII\nCung cấp bản sao tài liệu\nCung cấp bản sao tài liệu\n1\n1\nPhô tô đen trắng\nPhô tô đen trắng\n1.1\n1.1\nTài liệu hành chính\nTài liệu hành chính\nTrang A4\nTrang A4\n1.500\n1.500\n1.200\n1.200\n1.000\n1.000\n1.2\n1.2\nTài liệu nghiên cứu khoa học\nTài liệu nghiên cứu khoa học\nTrang A4\nTrang A4\n2.000\n2.000\n1.500\n1.500\n1.200\n1.200\n1.3\n1.3\nTài liệu xây dựng cơ bản\nTài liệu xây dựng cơ bản\n1.3.1\n1.3.1\nBản vẽ kỹ thuật phần nổi\nBản vẽ kỹ thuật phần nổi\nTrang A4\nTrang A4\n15.000\n15.000\n12.000\n12.000\n10.000\n10.000\n1.3.2\n1.3.2\nBản vẽ kỹ thuật phần che khuất (phần chìm)\nBản vẽ kỹ thuật phần che khuất (phần chìm)\nTrang A4\nTrang A4\n50.000\n50.000\n40.000\n40.000\n30.000\n30.000\n1.3.3\n1.3.3\nTài liệu XDCB khác\nTài liệu XDCB khác\nTrang A4\nTrang A4\n2.000\n2.000\n1.500\n1.500\n1.200\n1.200\n2\n2\nPhô tô màu\nPhô tô màu\nTrang A4\nTrang A4\n15.000\n15.000\n12.000\n12.000\n10.000\n10.000\n3\n3\nIn sao phim điện ảnh (không kể vật tư)\nIn sao phim điện ảnh (không kể vật tư)\nPhút chiếu\nPhút chiếu\n30.000\n30.000\n25.000\n25.000\n20.000\n20.000\n4\n4\nIn ảnh đen trắng từ phim gốc (không kể vật tư)\nIn ảnh đen trắng từ phim gốc (không kể vật tư)\nCỡ 10x15cm\nCỡ 10x15cm\n25.000\n25.000\n22.000\n22.000\n20.000\n20.000\n5\n5\nChụp, in ảnh đen trắng từ ảnh gốc (không kể vật tư)\nChụp, in ảnh đen trắng từ ảnh gốc (không kể vật tư)\nCỡ 10x15cm\nCỡ 10x15cm\n45.000\n45.000\n35.000\n35.000\n30.000\n30.000\n6\n6\nIn sao tài liệu ghi âm (không kể vật tư)\nIn sao tài liệu ghi âm (không kể vật tư)\nPhút nghe\nPhút nghe\n15.000\n15.000\n12.000\n12.000\n10.000\n10.000\n7\n7\nIn từ micrôphim (giấy thường)\nIn từ micrôphim (giấy thường)\n7.1\n7.1\nTài liệu hành chính\nTài liệu hành chính\nTrang A4\nTrang A4\n5.500\n5.500\n5.200\n5.200\n5.000\n5.000\n7.2\n7.2\nTài liệu nghiên cứu khoa học\nTài liệu nghiên cứu khoa học\nTrang A4\nTrang A4\n6.500\n6.500\n6.000\n6.000\n5.500\n5.500\n7.3\n7.3\nTài liệu xây dựng cơ bản\nTài liệu xây dựng cơ bản\n7.3.1\n7.3.1\nBản vẽ kỹ thuật phần nổi\nBản vẽ kỹ thuật phần nổi\nTrang A4\nTrang A4\n45.000\n45.000\n35.000\n35.000\n30.000\n30.000\n7.3.2\n7.3.2\nBản vẽ kỹ thuật phần che khuất (phần chìm)\nBản vẽ kỹ thuật phần che khuất (phần chìm)\nTrang A4\nTrang A4\n70.000\n70.000\n60.000\n60.000\n50.000\n50.000\n7.3.3\n7.3.3\nTài liệu XDCB khác\nTài liệu XDCB khác\nTrang A4\nTrang A4\n7.000\n7.000\n6.500\n6.500\n6.000\n6.000\n8\n8\nSao từ kỹ thuật số\nSao từ kỹ thuật số\n8.1\n8.1\nIn đen trắng\nIn đen trắng\nTrang A4\nTrang A4\n10.000\n10.000\n7.000\n7.000\n5.000\n5.000\n8.2\n8.2\nIn màu\nIn màu\n8.2.1\n8.2.1\nIn trên giấy thường\nIn trên giấy thường\nTrang A4\nTrang A4\n30.000\n30.000\n25.000\n25.000\n20.000\n20.000\n8.2.2\n8.2.2\nIn trên giấy ảnh\nIn trên giấy ảnh\nTrang A4\nTrang A4\n60.000\n60.000\n50.000\n50.000\n40.000\n40.000\nIV\nIV\nChứng thực tài liệu lưu trữ\nChứng thực tài liệu lưu trữ\nVăn bản\nVăn bản\n15.000\n15.000\n12.000\n12.000\n10.000\n10.000"
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

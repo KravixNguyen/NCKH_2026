@@ -1,0 +1,111 @@
+{
+  "document_info": {
+    "title": "Thông tư 14/2018/TT-BTC về sửa đổi Thông tư 207/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp do Bộ trưởng Bộ Tài chính ban hành",
+    "so_hieu": "14/2018/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-14-2018-TT-BTC-sua-doi-Thong-tu-207-2016-TT-BTC-le-phi-trong-linh-vuc-trong-trot-375121.aspx",
+    "ngay_ban_hanh": "07/02/2018",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Còn hiệu lực",
+    "ngay_hieu_luc": "26/03/2018",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "07/02/2018",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "14/2018/TT-BTC",
+        "source_item_id": 128211,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=128211",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "26/03/2018",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "14/2018/TT-BTC",
+        "source_item_id": 128211,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=128211",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 128211,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=128211",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=128211"
+    ],
+    "enriched_at": "2026-02-08T18:07:25.833810"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 14/2018/TT-BTC về sửa đổi Thông tư 207/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp do Bộ trưởng Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "article",
+          "title": "BỘ TÀI CHÍNH -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 14/2018/TT-BTC Hà Nội, ngày 07 tháng 02 năm 2018 THÔNG TƯ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 207/2016/TT-BTC NGÀY 09 THÁNG 11 NĂM 2016 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ, LỆ PHÍ TRONG LĨNH VỰC TRỒNG TRỌT VÀ GIỐNG CÂY LÂM NGHIỆP Căn cứ Luật phí và lệ phí ngày 25 tháng 11 năm 2015; Căn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí; Căn cứ Nghị định số 108/2017/NĐ-CP ngày 20 tháng 9 năm 2017 của Chính phủ về quản lý phân bón; Căn cứ Nghị định số 87/2017/NĐ-CP ngày 26 tháng 6 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Thực hiện Nghị quyết số 75/NQ-CP ngày 09 tháng 8 năm 2017 của Chính phủ về phiên họp Chính phủ thường kỳ tháng 7 năm 2017; Theo đề nghị của Vụ trưởng Vụ Chính sách thuế; Bộ trưởng Bộ Tài chính ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp. Điều 1. Sửa đổi, bổ sung Điều 3 Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau: “Điều 3. Tổ chức thu phí, lệ phí Tổng cục Lâm nghiệp, Cục Trồng trọt, Cục Bảo vệ thực vật (Bộ Nông nghiệp và Phát triển nông thôn), Chi cục Trồng trọt và Bảo vệ thực vật, Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc trung ương là tổ chức thu phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp”. Điều 2. Sửa đổi, bổ sung điểm 2, 3, 4 phần II; phần V Biểu phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp ban hành kèm theo Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau: Stt Nội dung Đơn vị tính Mức thu (đồng) II Phí bảo hộ giống cây lâm nghiệp 2 Công nhận lâm phần tuyển chọn 01 giống 600.000 3 Công nhận vườn giống 01 vườn giống 2.400.000 4 Công nhận nguồn gốc lô giống, lô con giống 01 lô giống 600.000 V Phí thẩm định kinh doanh có điều kiện thuộc lĩnh vực nông nghiệp 1 Cấp giấy chứng nhận đủ điều kiện sản xuất phân bón (trừ cơ sở chỉ hoạt động đóng gói phân bón) Cấp mới 01 cơ sở/lần 6.000.000 Cấp lại 01 cơ sở/lần 2.500.000 2 Cấp giấy chứng nhận đủ điều kiện sản xuất phân bón, đối với cơ sở chỉ hoạt động đóng gói phân bón Cấp mới: 01cơ sơ/lần 3.000.000 Cấp lại 01cơ sơ/lần 1.200.000 3 Cấp giấy chứng nhận đủ điều kiện buôn bán phân bón Cấp mới 01cơ sơ/lần 500.000 Cấp lại 01cơ sơ/lần 200.000 Điều 3. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 26 tháng 3 năm 2018 . 2. Trong quá trình triển khai thực hiện, nếu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, giải quyết./. Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+          "html_id": "dieu_1",
+          "content": "BỘ TÀI CHÍNH -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 14/2018/TT-BTC Hà Nội, ngày 07 tháng 02 năm 2018\nBỘ TÀI CHÍNH --------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nSố: 14/2018/TT-BTC\nHà Nội, ngày 07 tháng 02 năm 2018\nTHÔNG TƯ\nTHÔNG TƯ\nSỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 207/2016/TT-BTC NGÀY 09 THÁNG 11 NĂM 2016 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ, LỆ PHÍ TRONG LĨNH VỰC TRỒNG TRỌT VÀ GIỐNG CÂY LÂM NGHIỆP\nCăn cứ Luật phí và lệ phí ngày 25 tháng 11 năm 2015;\nCăn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí;\nCăn cứ Nghị định số 108/2017/NĐ-CP ngày 20 tháng 9 năm 2017 của Chính phủ về quản lý phân bón;\nCăn cứ Nghị định số 87/2017/NĐ-CP ngày 26 tháng 6 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nThực hiện Nghị quyết số 75/NQ-CP ngày 09 tháng 8 năm 2017 của Chính phủ về phiên họp Chính phủ thường kỳ tháng 7 năm 2017;\nTheo đề nghị của Vụ trưởng Vụ Chính sách thuế;\nBộ trưởng Bộ Tài chính ban hành Thông tư sửa đổi, bổ sung một số điều của Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp."
+        },
+        {
+          "type": "article",
+          "title": "Điều 1. Sửa đổi, bổ sung Điều 3 Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau:",
+          "html_id": "dieu_1",
+          "content": "Sửa đổi, bổ sung"
+        },
+        {
+          "type": "article",
+          "title": "Điều 3 Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau:",
+          "html_id": "dc_1",
+          "content": "“Điều 3. Tổ chức thu phí, lệ phí\n“Điều 3. Tổ chức thu phí, lệ phí\nTổng cục Lâm nghiệp, Cục Trồng trọt, Cục Bảo vệ thực vật (Bộ Nông nghiệp và Phát triển nông thôn), Chi cục Trồng trọt và Bảo vệ thực vật, Sở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc trung ương là tổ chức thu phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp”.\nTổng cục Lâm nghiệp, Cục Trồng trọt, Cục Bảo vệ thực vật (Bộ Nông nghiệp và Phát triển nông thôn),\nChi cục Trồng trọt và Bảo vệ thực vật,\nSở Nông nghiệp và Phát triển nông thôn các tỉnh, thành phố trực thuộc trung ương là tổ chức thu\nphí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp”."
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Sửa đổi, bổ sung điểm 2, 3, 4 phần II; phần V Biểu phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp ban hành kèm theo Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau:",
+          "html_id": "dieu_2",
+          "content": "Sửa đổi, bổ sung điểm 2, 3, 4 phần II; phần V Biểu phí, lệ phí trong lĩnh vực trồng trọt và giống cây lâm nghiệp ban hành kèm theo Thông tư số 207/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau:\nStt Nội dung Đơn vị tính Mức thu (đồng) II Phí bảo hộ giống cây lâm nghiệp 2 Công nhận lâm phần tuyển chọn 01 giống 600.000 3 Công nhận vườn giống 01 vườn giống 2.400.000 4 Công nhận nguồn gốc lô giống, lô con giống 01 lô giống 600.000 V Phí thẩm định kinh doanh có điều kiện thuộc lĩnh vực nông nghiệp 1 Cấp giấy chứng nhận đủ điều kiện sản xuất phân bón (trừ cơ sở chỉ hoạt động đóng gói phân bón) Cấp mới 01 cơ sở/lần 6.000.000 Cấp lại 01 cơ sở/lần 2.500.000 2 Cấp giấy chứng nhận đủ điều kiện sản xuất phân bón, đối với cơ sở chỉ hoạt động đóng gói phân bón Cấp mới: 01cơ sơ/lần 3.000.000 Cấp lại 01cơ sơ/lần 1.200.000 3 Cấp giấy chứng nhận đủ điều kiện buôn bán phân bón Cấp mới 01cơ sơ/lần 500.000 Cấp lại 01cơ sơ/lần 200.000\nStt\nStt\nNội dung\nNội dung\nĐơn vị tính\nĐơn vị tính\nMức thu\nMức thu\n(đồng)\n(đồng)\nII\nII\nPhí bảo hộ giống cây lâm nghiệp\nPhí bảo hộ giống cây lâm nghiệp\n2\n2\nCông nhận lâm phần tuyển chọn\nCông nhận lâm phần tuyển chọn",
+          "children": [
+            {
+              "type": "clause",
+              "title": "01",
+              "content": "giống\ngiống\n600.000\n600.000\n3\n3\nCông nhận vườn giống\nCông nhận vườn giống\nvườn giống\nvườn giống\n2.400.000\n2.400.000\n4\n4\nCông nhận nguồn gốc lô giống, lô con giống\nCông nhận nguồn gốc lô giống, lô con giống\nlô giống\nlô giống\n600.000\n600.000\nV\nV\nPhí thẩm định kinh doanh có điều kiện thuộc lĩnh vực nông nghiệp\n1\n1\nCấp giấy chứng nhận đủ điều kiện sản xuất phân bón (trừ cơ sở chỉ hoạt động đóng gói phân bón)\nCấp giấy chứng nhận đủ điều kiện sản xuất phân bón (trừ cơ sở chỉ hoạt động đóng gói phân bón)\nCấp mới\nCấp mới\ncơ sở/lần\ncơ sở/lần\n6.000.000\n6.000.000\nCấp lại\nCấp lại\ncơ sở/lần\ncơ sở/lần\n2.500.000\n2.500.000\n2\n2\nCấp giấy chứng nhận đủ điều kiện sản xuất phân bón, đối với cơ sở chỉ hoạt động đóng gói phân bón\nCấp giấy chứng nhận đủ điều kiện sản xuất phân bón, đối với cơ sở chỉ hoạt động đóng gói phân bón\nCấp mới:\nCấp mới:\n01cơ sơ/lần\n01cơ sơ/lần\n3.000.000\n3.000.000\nCấp lại\nCấp lại\n01cơ sơ/lần\n01cơ sơ/lần\n1.200.000\n1.200.000\n3\n3\nCấp giấy chứng nhận đủ điều kiện buôn bán phân bón\nCấp giấy chứng nhận đủ điều kiện buôn bán phân bón\nCấp mới\nCấp mới\n01cơ sơ/lần\n01cơ sơ/lần\n500.000\n500.000\nCấp lại\nCấp lại\n01cơ sơ/lần\n01cơ sơ/lần\n200.000\n200.000"
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 3. Điều khoản thi hành",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thông tư này có hiệu lực thi hành kể từ ngày 26 tháng 3 năm 2018 .\nThông tư này có hiệu lực thi hành kể từ\nThông tư này có hiệu lực thi hành kể từ\n."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Trong quá trình triển khai thực hiện, nếu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, giải quyết./.\n2.\nTrong quá trình triển khai thực hiện, nếu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, giải quyết./."
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5).",
+        "Nơi nhận:",
+        "- Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5)."
+      ],
+      "signers": [
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
+        "Vũ Thị Mai"
+      ]
+    },
+    "attachments": []
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "document_info": {
+    "title": "Thông tư 181/2014/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam do Bộ trưởng Bộ Tài chính ban hành",
+    "so_hieu": "181/2014/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-181-2014-TT-BTC-muc-thu-nop-quan-ly-su-dung-phi-thu-vien-Thu-vien-Quoc-gia-Viet-Nam-259194.aspx",
+    "ngay_ban_hanh": "27/11/2014",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "15/01/2015",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "27/11/2014",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "181/2014/TT-BTC",
+        "source_item_id": 47475,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=47475",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "15/01/2015",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "181/2014/TT-BTC",
+        "source_item_id": 47475,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=47475",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2017",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "181/2014/TT-BTC",
+        "source_item_id": 47475,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=47475",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 47475,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=47475",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=47475"
+    ],
+    "enriched_at": "2026-02-08T18:17:08.021922"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 181/2014/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam do Bộ trưởng Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "part",
+          "title": "BỘ TÀI CHÍNH -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 181/2014/TT-BTC Hà Nội, ngày 27 tháng 11 năm 2014 THÔNG TƯ QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ THƯ VIỆN ÁP DỤNG TẠI THƯ VIỆN QUỐC GIA VIỆT NAM Căn cứ Pháp lệnh Phí và lệ phí số 38/2001/PL-UBTVQH10 ngày 28/8/2001; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 và Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Chính phủ quy định chi tiết thi hành Pháp lệnh Phí và lệ phí; Căn cứ Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật; Căn cứ Nghị định số 215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Căn cứ Quyết định số 170/2003/QĐ-TTg ngày 14/8/2003 của Thủ tướng Chính phủ về “Chính sách ưu đãi hưởng thụ văn hoá”; Theo đề nghị của Vụ trưởng Vụ Chính sách thuế, Bộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam, như sau: Điều 1. Đối tượng nộp phí 1. Tổ chức, cá nhân khi có nhu cầu đọc tài liệu tại Thư viện Quốc gia Việt Nam phải nộp phí thư viện theo quy định tại Điều 2 Thông tư này. 2. Không thu phí thư viện đối với các trường hợp sau: a) Các đối tượng được hưởng chính sách ưu đãi hưởng thụ văn hoá quy định tại Điều 2 Quyết định số 170/2003/QĐ-TTg ngày 14/8/2003 của Thủ tướng Chính phủ về \"Chính sách ưu đãi hưởng thụ văn hóa\". Trường hợp khó xác định là đối tượng được hưởng chính sách ưu đãi hưởng thụ văn hoá quy định tại Điều 2 Quyết định số 170/2003/QĐ-TTg chỉ cần có giấy xác nhận của Uỷ ban nhân dân xã, phường, thị trấn nơi đối tượng cư trú ; b) Người khuyết tật đặc biệt nặng theo quy định tại khoản 1 Điều 11 Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật. Điều 2. Mức thu phí Mức thu phí được quy định như sau: 1. Đối với cá nhân từ 18 tuổi trở lên: 120.000 đồng/thẻ/năm; 2. Đối với cán bộ hưu trí hoặc người cao tuổi theo quy định tại Luật người cao tuổi: 50.000 đồng/thẻ/năm; 3. Đối với các tổ chức, cá nhân có nhu cầu không thường xuyên: 5.000 đồng/người/lượt. Điều 3. Các đối tượng được giảm phí Giảm 50% mức phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam đối với người khuyết tật nặng theo quy định tại khoản 2 Điều 11 Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật. Điều 4. Quản lý và sử dụng phí thu được Phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam là khoản thu thuộc ngân sách nhà nước, được quản lý và sử dụng như sau: 1. Cơ quan thu phí được trích 90% số tiền phí thu được trước khi nộp vào ngân sách nhà nước, để trang trải cho việc thu phí theo quy định; trường hợp sử dụng không hết thì được chuyển sang năm sau để tiếp tục chi theo quy định hiện hành. 2. Phần phí còn lại (10%), cơ quan thu phí nộp vào ngân sách nhà nước theo chương, mục, tiểu mục của Mục lục ngân sách nhà nước hiện hành. Điều 5. Tổ chức thực hiện 1. Thông tư này có hiệu lực thi hành kể từ ngày 15 / 01 /201 5 . 2. Bãi bỏ Quyết định số 07/2005/QĐ-BTC ngày 18/01/2005 của Bộ trưởng Bộ Tài chính quy định mức thu, việc thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam và Quyết định số 90/2008/QĐ-BTC ngày 24/10/2008 về việc sửa đổi, bổ sung Quyết định số 07/2005/QĐ-BTC ngày 18/01/2005. 3. Các nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí không hướng dẫn tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 45/2006/TT-BTC ngày 25/5/2006 của Bộ Tài chính sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ , Thông tư số 153/2012/TT-BTC ngày 17/9/2012 của Bộ Tài chính hướng dẫn việc in, phát hành, quản lý và sử dụng các loại chứng từ thu tiền phí, lệ phí thuộc ngân sách nhà nước và các văn bản sửa đổi, bổ sung (nếu có). 4. Trong quá trình thực hiện, nếu có vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn./. Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Kiểm toán nhà nước; - Công báo; - Website Chính phủ; - Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; - Cục Thuế, Sở Tài chính, Kho bạc nhà nước Thành phố Hà Nội; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Các đơn vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, Vụ CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 181/2014/TT-BTC Hà Nội, ngày 27 tháng 11 năm 2014\nBỘ TÀI CHÍNH --------\nBỘ TÀI CHÍNH --------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nSố: 181/2014/TT-BTC\nSố: 181/2014/TT-BTC\nHà Nội, ngày 27 tháng 11 năm 2014\nHà Nội, ngày 27 tháng 11 năm 2014\nTHÔNG TƯ\nTHÔNG TƯ\nQUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ THƯ VIỆN ÁP DỤNG TẠI THƯ VIỆN QUỐC GIA VIỆT NAM\nQUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ THƯ VIỆN ÁP DỤNG TẠI THƯ VIỆN QUỐC GIA VIỆT NAM\nCăn cứ Pháp lệnh Phí và lệ phí số 38/2001/PL-UBTVQH10 ngày 28/8/2001;\nCăn cứ Pháp lệnh Phí và lệ phí số 38/2001/PL-UBTVQH10 ngày 28/8/2001;\nCăn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 và Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Chính phủ quy định chi tiết thi hành Pháp lệnh Phí và lệ phí;\nCăn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 và Nghị định số 24/2006/NĐ-CP ngày 06/3/2006 của Chính phủ quy định chi tiết thi hành Pháp lệnh Phí và lệ phí;\nCăn cứ Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật;\nCăn cứ Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật;\nCăn cứ Nghị định số 215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nCăn cứ Nghị định số 215/2013/NĐ-CP ngày 23/12/2013 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nCăn cứ Quyết định số 170/2003/QĐ-TTg ngày 14/8/2003 của Thủ tướng Chính phủ về “Chính sách ưu đãi hưởng thụ văn hoá”;\nCăn cứ Quyết định số 170/2003/QĐ-TTg ngày 14/8/2003 của Thủ tướng Chính phủ về “Chính sách ưu đãi hưởng thụ văn hoá”;\nTheo đề nghị của Vụ trưởng Vụ Chính sách thuế,\nTheo đề nghị của Vụ trưởng Vụ Chính sách thuế,\nBộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam, như sau:\nBộ trưởng Bộ Tài chính ban hành Thông tư quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam, như sau:",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 1. Đối tượng nộp phí",
+              "html_id": "dieu_1",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Tổ chức, cá nhân khi có nhu cầu đọc tài liệu tại Thư viện Quốc gia Việt Nam phải nộp phí thư viện theo quy định tại Điều 2 Thông tư này.\nTổ chức, cá nhân khi có nhu cầu đọc tài liệu tại Thư viện Quốc gia Việt Nam phải nộp phí thư viện theo quy định tại Điều 2 Thông tư này."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Không thu phí thư viện đối với các trường hợp sau:\nKhông thu phí thư viện đối với các trường hợp sau:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Các đối tượng được hưởng chính sách ưu đãi hưởng thụ văn hoá quy định tại Điều 2 Quyết định số 170/2003/QĐ-TTg ngày 14/8/2003 của Thủ tướng Chính phủ về \"Chính sách ưu đãi hưởng thụ văn hóa\". Trường hợp khó xác định là đối tượng được hưởng chính sách ưu đãi hưởng thụ văn hoá quy định tại Điều 2 Quyết định số 170/2003/QĐ-TTg chỉ cần có giấy xác nhận của Uỷ ban nhân dân xã, phường, thị trấn nơi đối tượng cư trú ;",
+                      "html_id": "dc_1",
+                      "content": "a)\nCác đối tượng được hưởng chính sách ưu đãi hưởng thụ văn hoá quy định tại Điều 2 Quyết định số 170/2003/QĐ-TTg ngày 14/8/2003 của Thủ tướng Chính phủ về \"Chính sách ưu đãi hưởng thụ văn hóa\". Trường hợp khó xác định là đối tượng được hưởng chính sách ưu đãi hưởng thụ văn hoá quy định tại Điều 2 Quyết định số 170/2003/QĐ-TTg chỉ cần có giấy xác nhận của Uỷ ban nhân dân xã, phường, thị trấn nơi đối tượng cư trú\n;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Người khuyết tật đặc biệt nặng theo quy định tại khoản 1 Điều 11 Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật.",
+                      "html_id": "dc_3"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 2. Mức thu phí",
+              "html_id": "dieu_2",
+              "content": "Mức thu phí được quy định như sau:\nMức thu phí được quy định như sau:",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Đối với cá nhân từ 18 tuổi trở lên: 120.000 đồng/thẻ/năm;\nĐối với cá nhân từ 18 tuổi trở lên: 120.000 đồng/thẻ/năm;"
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Đối với cán bộ hưu trí hoặc người cao tuổi theo quy định tại Luật người cao tuổi: 50.000 đồng/thẻ/năm;\nĐối với cán bộ hưu trí hoặc người cao tuổi theo quy định tại Luật người cao tuổi: 50.000 đồng/thẻ/năm;"
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Đối với các tổ chức, cá nhân có nhu cầu không thường xuyên: 5.000 đồng/người/lượt.\nĐối với các tổ chức, cá nhân có nhu cầu không thường xuyên: 5.000 đồng/người/lượt."
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 3. Các đối tượng được giảm phí",
+              "html_id": "dieu_3",
+              "content": "Giảm 50% mức phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam đối với người khuyết tật nặng theo quy định tại khoản 2 Điều 11 Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật.\nGiảm 50% mức phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam đối với người khuyết tật nặng theo quy định tại khoản 2 Điều 11 Nghị định số 28/2012/NĐ-CP ngày 10/4/2012 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Người khuyết tật."
+            },
+            {
+              "type": "article",
+              "title": "Điều 4. Quản lý và sử dụng phí thu được",
+              "html_id": "dieu_4",
+              "content": "Phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam là khoản thu thuộc ngân sách nhà nước, được quản lý và sử dụng như sau:\nPhí thư viện áp dụng tại Thư viện Quốc gia Việt Nam là khoản thu thuộc ngân sách nhà nước, được quản lý và sử dụng như sau:",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Cơ quan thu phí được trích 90% số tiền phí thu được trước khi nộp vào ngân sách nhà nước, để trang trải cho việc thu phí theo quy định; trường hợp sử dụng không hết thì được chuyển sang năm sau để tiếp tục chi theo quy định hiện hành.\nCơ quan thu phí được trích 90% số tiền phí thu được trước khi nộp vào ngân sách nhà nước, để trang trải cho việc thu phí theo quy định; trường hợp sử dụng không hết thì được chuyển sang năm sau để tiếp tục chi theo quy định hiện hành."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Phần phí còn lại (10%), cơ quan thu phí nộp vào ngân sách nhà nước theo chương, mục, tiểu mục của Mục lục ngân sách nhà nước hiện hành.\nPhần phí còn lại (10%), cơ quan thu phí nộp vào ngân sách nhà nước theo chương, mục, tiểu mục của Mục lục ngân sách nhà nước hiện hành."
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 5. Tổ chức thực hiện",
+              "html_id": "dieu_5",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Thông tư này có hiệu lực thi hành kể từ ngày 15 / 01 /201 5 .\nThông tư này có hiệu lực thi hành kể từ ngày 15 / 01 /201\n5\n."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Bãi bỏ Quyết định số 07/2005/QĐ-BTC ngày 18/01/2005 của Bộ trưởng Bộ Tài chính quy định mức thu, việc thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam và Quyết định số 90/2008/QĐ-BTC ngày 24/10/2008 về việc sửa đổi, bổ sung Quyết định số 07/2005/QĐ-BTC ngày 18/01/2005.\nBãi bỏ Quyết định số 07/2005/QĐ-BTC ngày 18/01/2005 của Bộ trưởng Bộ Tài chính quy định mức thu, việc thu, nộp, quản lý và sử dụng phí thư viện áp dụng tại Thư viện Quốc gia Việt Nam và Quyết định số 90/2008/QĐ-BTC ngày 24/10/2008 về việc sửa đổi, bổ sung Quyết định số 07/2005/QĐ-BTC ngày 18/01/2005."
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Các nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí không hướng dẫn tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 45/2006/TT-BTC ngày 25/5/2006 của Bộ Tài chính sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và Thông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ , Thông tư số 153/2012/TT-BTC ngày 17/9/2012 của Bộ Tài chính hướng dẫn việc in, phát hành, quản lý và sử dụng các loại chứng từ thu tiền phí, lệ phí thuộc ngân sách nhà nước và các văn bản sửa đổi, bổ sung (nếu có).\nCác nội dung khác liên quan đến việc thu, nộp, quản lý, sử dụng, công khai chế độ thu phí không hướng dẫn tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí; Thông tư số 45/2006/TT-BTC ngày 25/5/2006 của Bộ Tài chính sửa đổi, bổ sung Thông tư số 63/2002/TT-BTC ngày 24/7/2002 và\nThông tư số 156/2013/TT-BTC ngày 06/11/2013 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật Quản lý thuế; Luật sửa đổi, bổ sung một số điều của Luật Quản lý thuế và Nghị định số 83/2013/NĐ-CP ngày 22/7/2013 của Chính phủ\n, Thông tư số 153/2012/TT-BTC ngày 17/9/2012 của Bộ Tài chính hướng dẫn việc in, phát hành, quản lý và sử dụng các loại chứng từ thu tiền phí, lệ phí thuộc ngân sách nhà nước và các văn bản sửa đổi, bổ sung (nếu có)."
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Trong quá trình thực hiện, nếu có vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn./.\nTrong quá trình thực hiện, nếu có vướng mắc, đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn./."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Kiểm toán nhà nước; - Công báo; - Website Chính phủ; - Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; - Cục Thuế, Sở Tài chính, Kho bạc nhà nước Thành phố Hà Nội; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Các đơn vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, Vụ CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Kiểm toán nhà nước; - Công báo; - Website Chính phủ; - Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; - Cục Thuế, Sở Tài chính, Kho bạc nhà nước Thành phố Hà Nội; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Các đơn vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, Vụ CST (CST 5).",
+        "Nơi nhận:",
+        "- Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ương của các đoàn thể; - Kiểm toán nhà nước; - Công báo; - Website Chính phủ; - Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương; - Cục Thuế, Sở Tài chính, Kho bạc nhà nước Thành phố Hà Nội; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Các đơn vị thuộc Bộ Tài chính; - Website Bộ Tài chính; - Lưu: VT, Vụ CST (CST 5)."
+      ],
+      "signers": [
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai"
+      ]
+    },
+    "attachments": []
+  }
+}

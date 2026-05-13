@@ -1,0 +1,79 @@
+{
+  "document_info": {
+    "title": "Thông tư 203-TT năm 1956 về việc miễn thuế các nhà xuất bản và đại lý sách báo do Bộ Tài chính ban hành",
+    "so_hieu": "203-TT",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-203-TT-mien-thue-nha-xuat-ban-dai-ly-sach-bao-22896.aspx",
+    "ngay_ban_hanh": "26/09/1956",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Còn hiệu lực",
+    "ngay_hieu_luc": "01/09/1956",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "01/09/1956",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "203-TT",
+        "source_item_id": 109536,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109536",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "26/09/1956",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "203-TT",
+        "source_item_id": 109536,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109536",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 109536,
+    "vbpl_evidence": [
+      "https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=109536",
+      "https://vbpl.vn/TW/Pages/vbpq-lichsu.aspx?ItemID=109536"
+    ],
+    "enriched_at": "2026-02-08T18:23:10.141769"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 203-TT năm 1956 về việc miễn thuế các nhà xuất bản và đại lý sách báo do Bộ Tài chính ban hành",
+      "content": "BỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 203-TT Hà Nội, ngày 26 tháng 09 năm 1956 THÔNG TƯ VỀ VIỆC MIỄN THUẾ CÁC NHÀ XUẤT BẢN VÀ ĐẠI LÝ SÁCH BÁO BỘ TRƯỞNG BỘ TÀI CHÍNH Kính gửi: - Các ông Chủ tịch Ủy ban Hành chính các khu, liên khu, thành phố và các tỉnh trực thuộc Chính phủ Trước đây để khuyến khích phát triển văn hóa, Bộ đã miễn thuế doanh nghiệp và thuế lợi tức doanh nghiệp cho các nhà xuất bản báo chí. Nay để khuyến khích thêm nữa, Bộ quyết định : 1) Miễn hai thứ thuế trên cho các ngành xuất bản sách như cho ngành xuất bản báo chí. 2) Việc miễn thuế này áp dụng cả đối với phần kinh doanh về quảng cáo của hai ngành xuất bản sách và báo chí nếu phần kinh doanh về quảng cáo này chỉ có tính chất là một hoạt động phụ thuộc của việc xuất bản sách báo. Trái lại nếu mục đích quảng cáo là chủ yếu thì không được miễn thuế. 3) Các nhà đại lý sách báo - Bán sách báo theo giá của các nhà xuất bản ấn định và hưởng hoa hồng nhất định - chỉ phải đóng thuế doanh nghiệp theo thuế suất 7% vào số tiền hoa hồng được hưởng (chưa trừ một khoản chi phí gì) chứ không phải vào tổng số doanh thu về bán sách báo. Riêng các cán bộ xã, thôn, làm nhiệm vụ phát hành doanh nghiệp và thuế lợi tức doanh nghiệp. Thông tư này thi hành từ ngày 01-9-1956. KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính\nBỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 203-TT Hà Nội, ngày 26 tháng 09 năm 1956 THÔNG TƯ VỀ VIỆC MIỄN THUẾ CÁC NHÀ XUẤT BẢN VÀ ĐẠI LÝ SÁCH BÁO BỘ TRƯỞNG BỘ TÀI CHÍNH Kính gửi: - Các ông Chủ tịch Ủy ban Hành chính các khu, liên khu, thành phố và các tỉnh trực thuộc Chính phủ Trước đây để khuyến khích phát triển văn hóa, Bộ đã miễn thuế doanh nghiệp và thuế lợi tức doanh nghiệp cho các nhà xuất bản báo chí. Nay để khuyến khích thêm nữa, Bộ quyết định : 1) Miễn hai thứ thuế trên cho các ngành xuất bản sách như cho ngành xuất bản báo chí. 2) Việc miễn thuế này áp dụng cả đối với phần kinh doanh về quảng cáo của hai ngành xuất bản sách và báo chí nếu phần kinh doanh về quảng cáo này chỉ có tính chất là một hoạt động phụ thuộc của việc xuất bản sách báo. Trái lại nếu mục đích quảng cáo là chủ yếu thì không được miễn thuế. 3) Các nhà đại lý sách báo - Bán sách báo theo giá của các nhà xuất bản ấn định và hưởng hoa hồng nhất định - chỉ phải đóng thuế doanh nghiệp theo thuế suất 7% vào số tiền hoa hồng được hưởng (chưa trừ một khoản chi phí gì) chứ không phải vào tổng số doanh thu về bán sách báo. Riêng các cán bộ xã, thôn, làm nhiệm vụ phát hành doanh nghiệp và thuế lợi tức doanh nghiệp. Thông tư này thi hành từ ngày 01-9-1956. KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính\nBỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 203-TT Hà Nội, ngày 26 tháng 09 năm 1956\nBỘ TÀI CHÍNH ******\nVIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ********\nSố: 203-TT\nHà Nội, ngày 26 tháng 09 năm 1956\nTHÔNG TƯ\nTHÔNG TƯ\nVỀ VIỆC MIỄN THUẾ CÁC NHÀ XUẤT BẢN VÀ ĐẠI LÝ SÁCH BÁO\nVỀ VIỆC MIỄN THUẾ CÁC NHÀ XUẤT BẢN VÀ ĐẠI LÝ SÁCH BÁO",
+      "children": [
+        {
+          "type": "article",
+          "title": "1) Miễn hai thứ thuế trên cho các ngành xuất bản sách như cho ngành xuất bản báo chí.",
+          "html_id": "dieu_1"
+        },
+        {
+          "type": "article",
+          "title": "2) Việc miễn thuế này áp dụng cả đối với phần kinh doanh về quảng cáo của hai ngành xuất bản sách và báo chí nếu phần kinh doanh về quảng cáo này chỉ có tính chất là một hoạt động phụ thuộc của việc xuất bản sách báo. Trái lại nếu mục đích quảng cáo là chủ yếu thì không được miễn thuế.",
+          "html_id": "dieu_2"
+        },
+        {
+          "type": "article",
+          "title": "3) Các nhà đại lý sách báo - Bán sách báo theo giá của các nhà xuất bản ấn định và hưởng hoa hồng nhất định - chỉ phải đóng thuế doanh nghiệp theo thuế suất 7% vào số tiền hoa hồng được hưởng (chưa trừ một khoản chi phí gì) chứ không phải vào tổng số doanh thu về bán sách báo. Riêng các cán bộ xã, thôn, làm nhiệm vụ phát hành doanh nghiệp và thuế lợi tức doanh nghiệp.",
+          "html_id": "dieu_3",
+          "content": "Thông tư này thi hành từ ngày 01-9-1956."
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": [
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "Kính gửi:",
+        "Nay để khuyến khích thêm nữa, Bộ quyết định :",
+        "KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính",
+        "KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính"
+      ]
+    },
+    "attachments": []
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "document_info": {
+    "title": "Thông tư 155-BTC-NN năm 1956 quy định miễn thuế nông nghiệp cho đồng bào miền Nam ra Bắc về nông thôn sản xuất do Bộ Tài Chính ban hành",
+    "so_hieu": "155-BTC-NN",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-155-BTC-NN-quy-dinh-mien-thue-nong-nghiep-dong-bao-mien-Nam-ra-Bac-ve-nong-thon-san-xuat-21717.aspx",
+    "ngay_ban_hanh": "20/06/1956",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Còn hiệu lực",
+    "ngay_hieu_luc": "20/06/1958",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "20/06/1958",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "155-BTC-NN",
+        "source_item_id": 75457,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75457",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "20/06/1958",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "155-BTC-NN",
+        "source_item_id": 75457,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=75457",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 75457,
+    "vbpl_evidence": [
+      "https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=75457",
+      "https://vbpl.vn/TW/Pages/vbpq-lichsu.aspx?ItemID=75457"
+    ],
+    "enriched_at": "2026-02-08T18:08:46.956317"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 155-BTC-NN năm 1956 quy định miễn thuế nông nghiệp cho đồng bào miền Nam ra Bắc về nông thôn sản xuất do Bộ Tài Chính ban hành",
+      "content": "BỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 155-BTC-NN Hà Nội, ngày 20 tháng 06 năm 1956 THÔNG TƯ QUY ĐỊNH VIỆC MIỄN THUẾ NÔNG NGHIỆP CHO ĐỒNG BÀO MIỀN NAM RA BẮC VỀ NÔNG THÔN SẢN XUẤT BỘ TRƯỞNG BỘ TÀI CHÍNH Kính gửi: Ông Chủ tịch Ủy ban Hành chính liên khu Việt Bắc, 3, 4 Tả Ngạn, Hà Nội, Năm 1955 Chính phủ có chủ trương miễn thuế nông nghiệp trong năm 1955 cho đồng bào miền Nam về sản xuất ở nông thôn nhằm chiếu cố đến những khó khăn lúc đầu mới ra của đồng bào. Nay để đáp ứng với tình hình đấu tranh thực hiện thống nhất nước nhà, và chiếu cố đến hoàn cảnh của đồng bào miền Nam khi ra Bắc, Bộ quyết định việc miễn thuế nông nghiệp cho đồng bào miền Nam được đưa về sản xuất ở nông thôn như sau: 1) Nếu đồng bào về xã bắt tay vào sản xuất nông nghiệp từ đầu năm, trước khi lập sổ thuế thì được miễn thuế nông nghiệp trong năm đó. 2) Nếu đồng bào về xã vào cuối năm, sau khi lập sổ thuế thì được miễn thuế vào năm sau. Trong trường hợp cuối năm mới về nếu có sản xuất được phần nào cũng chưa phải chịu thuế. Cụ thể: - Những đồng bào về xã cuối năm 1951 và đầu năm 1955: được miễn thuế năm 1955. - Những đồng bào về xã cuối năm 1955 (dù có thu hoạch vụ mùa) và đầu năm 1956: được miễn thuế năm 1956. Về xã vào cuối 1956: được miễn thuế năm 1957, v.v… BỘ TRƯỞNG BỘ TÀI CHÍNH Lê Văn Hiến\nBỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 155-BTC-NN Hà Nội, ngày 20 tháng 06 năm 1956 THÔNG TƯ QUY ĐỊNH VIỆC MIỄN THUẾ NÔNG NGHIỆP CHO ĐỒNG BÀO MIỀN NAM RA BẮC VỀ NÔNG THÔN SẢN XUẤT BỘ TRƯỞNG BỘ TÀI CHÍNH Kính gửi: Ông Chủ tịch Ủy ban Hành chính liên khu Việt Bắc, 3, 4 Tả Ngạn, Hà Nội, Năm 1955 Chính phủ có chủ trương miễn thuế nông nghiệp trong năm 1955 cho đồng bào miền Nam về sản xuất ở nông thôn nhằm chiếu cố đến những khó khăn lúc đầu mới ra của đồng bào. Nay để đáp ứng với tình hình đấu tranh thực hiện thống nhất nước nhà, và chiếu cố đến hoàn cảnh của đồng bào miền Nam khi ra Bắc, Bộ quyết định việc miễn thuế nông nghiệp cho đồng bào miền Nam được đưa về sản xuất ở nông thôn như sau: 1) Nếu đồng bào về xã bắt tay vào sản xuất nông nghiệp từ đầu năm, trước khi lập sổ thuế thì được miễn thuế nông nghiệp trong năm đó. 2) Nếu đồng bào về xã vào cuối năm, sau khi lập sổ thuế thì được miễn thuế vào năm sau. Trong trường hợp cuối năm mới về nếu có sản xuất được phần nào cũng chưa phải chịu thuế. Cụ thể: - Những đồng bào về xã cuối năm 1951 và đầu năm 1955: được miễn thuế năm 1955. - Những đồng bào về xã cuối năm 1955 (dù có thu hoạch vụ mùa) và đầu năm 1956: được miễn thuế năm 1956. Về xã vào cuối 1956: được miễn thuế năm 1957, v.v… BỘ TRƯỞNG BỘ TÀI CHÍNH Lê Văn Hiến\nBỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 155-BTC-NN Hà Nội, ngày 20 tháng 06 năm 1956\nBỘ TÀI CHÍNH ******\nVIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ********\nSố: 155-BTC-NN\nHà Nội, ngày 20 tháng 06 năm 1956\nTHÔNG TƯ\nTHÔNG TƯ\nQUY ĐỊNH VIỆC MIỄN THUẾ NÔNG NGHIỆP CHO ĐỒNG BÀO MIỀN NAM RA BẮC VỀ NÔNG THÔN SẢN XUẤT",
+      "children": [
+        {
+          "type": "article",
+          "title": "1) Nếu đồng bào về xã bắt tay vào sản xuất nông nghiệp từ đầu năm, trước khi lập sổ thuế thì được miễn thuế nông nghiệp trong năm đó.",
+          "html_id": "dieu_1"
+        },
+        {
+          "type": "article",
+          "title": "2) Nếu đồng bào về xã vào cuối năm, sau khi lập sổ thuế thì được miễn thuế vào năm sau. Trong trường hợp cuối năm mới về nếu có sản xuất được phần nào cũng chưa phải chịu thuế.",
+          "html_id": "dieu_2",
+          "content": "Cụ thể: - Những đồng bào về xã cuối năm 1951 và đầu năm 1955: được miễn thuế năm 1955.\n- Những đồng bào về xã cuối năm 1955 (dù có thu hoạch vụ mùa) và đầu năm 1956: được miễn thuế năm 1956. Về xã vào cuối 1956: được miễn thuế năm 1957, v.v…"
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": [
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "Kính gửi:",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH Lê Văn Hiến",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH Lê Văn Hiến",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH"
+      ]
+    },
+    "attachments": []
+  }
+}

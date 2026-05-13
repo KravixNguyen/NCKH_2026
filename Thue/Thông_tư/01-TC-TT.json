@@ -1,0 +1,190 @@
+{
+  "document_info": {
+    "title": "Thông tư 01-TC-TT-1965 hướng dẫn thi hành Quyết nghị 37-NQ-TVQH-1964 và Thông tư 125-TTg-TN 1964 sửa đổi chính sách thuế sát sinh do Bộ Tài chính ban hành",
+    "so_hieu": "01-TC-TT",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-01-TC-TT-sua-doi-chinh-sach-thue-sat-sinh-huong-dan-Quyet-nghi-37-NQ-TVQH-Thong-tu-125-TTg-TN-18421.aspx",
+    "ngay_ban_hanh": "05/01/1965",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Còn hiệu lực",
+    "ngay_hieu_luc": "05/01/1965",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "05/01/1965",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "01-TC-TT",
+        "source_item_id": 77246,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=77246",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "05/01/1965",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "01-TC-TT",
+        "source_item_id": 77246,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=77246",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 77246,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=77246",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=77246"
+    ],
+    "enriched_at": "2026-02-08T17:38:01.603366"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 01-TC-TT-1965 hướng dẫn thi hành Quyết nghị 37-NQ-TVQH-1964 và Thông tư 125-TTg-TN 1964 sửa đổi chính sách thuế sát sinh do Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "BỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 01-TC-TT Hà Nội, ngày 05 tháng 01 năm 1965 THÔNG TƯ HƯỚNG DẪN THI HÀNH QUYẾT NGHỊ SỐ 37-NQ-TVQH NGÀY 20-11-1964 CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ THÔNG TƯ SỐ 125-TTG-TN NGÀY 31-12-1964 CỦA THỦ TƯỚNG CHÍNH PHỦ VỀ VIỆC SỬA ĐỔI CHÍNH SÁCH THUẾ SÁT SINH BỘ TRƯỞNG BỘ TÀI CHÍNH Kính gửi: các ông Chủ tịch Ủy ban hành chính các khu tự trị, thành phố, tỉnh, Căn cứ quyết nghị số 37-NQ-TVQH ngày 20-11-1964 của Ủy ban thường vụ Quốc hội và thông tư số 125-TTg-TN ngày 31-12-1964 của Thủ tướng Chính phủ sửa đổi chính sách thuế sát sinh, Bộ Tài chính hướng dẫn cách thi hành cụ thể như sau: I. VIỆC THU THUẾ SÁT SINH THEO ĐẦU CON VẬT GIẾT THỊT Việc thu thuế sát sinh theo đầu con vật giết thịt áp dụng trong các trường hợp sau đây: - Trường hợp tư nhân giết thịt súc vật tự mình chăn nuôi hoặc được phép ghép tem phiếu lại để mổ thịt một con vật chia nhau ăn; - Trường hợp các hợp tác xã nông nghiệp, hợp tác xã thủ công nghiệp, tổ hợp tác tiểu thương, các cơ quan xí nghiệp, công trường, lâm trường, nông trường, đơn vị vũ trang giết súc vật tự mình chăn nuôi; - Trường hợp hợp tác xã mua bán xã được giao nhiệm vụ giết thịt để phân phối điều hòa trong nông thôn (nếu hợp tác xã mua bán xã làm ủy thác bán thịt của Mậu dịch quốc doanh thực phẩm thì thuế sát sinh do Mậu dịch quốc doanh nộp). Trong khi chờ đợi thu quốc doanh vào thương nghiệp kinh doanh thịt, Mậu dịch quốc doanh thực phẩm, các Công ty ăn uống, các cửa hàng ăn uống của Mậu dịch quốc doanh và hợp tác xã mua bán huyện giết súc vật để bán thịt cho người tiêu thụ vẫn tiếp tục nộp thuế sát sinh 10% theo trọng lượng thịt (kể cả lòng) và giá bán thịt của Mậu dịch quốc doanh thực phẩm như trước đây. Trường hợp Mậu dịch quốc doanh thực phẩm giao súc vật sống cho các đơn vị vũ trang, công trường, nông trường, lâm trường v.v… đưa về đơn vị giết thịt thì Mậu dịch quốc doanh thực phẩm sẽ nộp thuế sát sinh theo trọng lượng thịt (kể cả lòng) rồi sẽ tính số thuế đó vào giá bán súc vật cho đơn vị mua coi như trường hợp bán thịt xô cho đơn vị mua. II. VIỆC GIẢM THUẾ VÀ TRẢ TIỀN THUẾ SÁT SINH CHO NGƯỜI CHĂN NUÔI a) Mức giảm thuế: - Cần phân biệt hai mức giảm thuế như sau: 1. Việc giảm thuế sát sinh 15% ở đồng bằng (20% ở miền núi) áp dụng trong các trường hợp sau đây: - Người chăn nuôi (kể cả hợp tác xã nông nghiệp, hợp tác xã tiểu thủ công, tổ hợp tác tiểu thương…) bán súc vật cho Nhà nước và được dành lại một phần thịt để sử dụng; - Người chăn nuôi bán súc vật cho Nhà nước và theo kế hoạch phân phối của Mậu dịch quốc doanh thực phẩm giao súc vật sống tại chuồng cho các đơn vị vũ trang, cơ quan, xí nghiệp, công trường, nông trường, lâm trường, hợp tác xã mua bán xã đưa về đơn vị giết thịt; - Nhiều người chăn nuôi được phép ghép tem phiếu lại để mổ thịt một con vật chia nhau ăn. 2. Việc giảm thuế sát sinh 10% ở đồng bằng, (15% ở miền núi) áp dụng trong các trường hợp: - Các tổ chức hợp tác và tư nhân giết súc vật tự mình chăn nuôi; - Các trường hợp các quán ăn tập thể của các cơ quan, xí nghiệp, công trường, nông trường, lâm trường, trường học, các đơn vị vũ trang giết súc vật cho cán bộ, công nhân viên lao động ngoài giờ chính quyền chăn nuôi với vốn vay của Ngân hàng hay là vốn của từng cá nhân góp lại. b) Việc giảm miễn thuế sát sinh đối với súc vật bị tai nạn phải mổ thịt: - Trường hợp do lụt, bão, cháy nhà, súc vật bị chết hay bị thương phải mổ thịt thì người chăn nuôi được miễn hẳn thuế sát sinh; - Các trường hợp khác như súc vật bị hổ vồ, rắn cắn, sa hố, bị nắng, rét phải mổ thịt thì việc giảm thuế sát sinh sẽ do Ủy ban hành chính các huyện quy định căn cứ vào mức độ thiệt hại. Nếu người khác mua súc vật bị tai nạn về mổ thịt bán thì phải nộp thuế sát sinh vào toàn bộ con vật theo mức trâu bò 18 đồng, lợn 6 đồng, dê 3 đồng một con. c) Về việc giảm thuế sát sinh đối với súc vật giết thịt trong các đám ma, đám cưới ở miền núi, Liên bộ Tài chính và Ủy ban Dân tộc trung ương quy định trong thông tư riêng. d) Cơ sở để tính tỷ lệ giảm thuế sát sinh: Để đơn giản thủ tục kế toán, để việc tính toán ở xã được dễ dàng, tỷ lệ giảm thuế sát sinh cho người chăn nuôi trong cả hai trường hợp bán súc vật cho Nhà nước hay tự mổ thịt con vật đều thống nhất tính trên mức thuế cố định (trâu bò 18 đồng, lợn 6 đồng, dê 3 đồng một con). Mức giảm thuế sát sinh cụ thể như sau: - Trường hợp bán súc vật cho Nhà nước, người chăn nuôi được giảm: Ở đồng bằng: Trâu, bò : 2đ70 một con Lợn : 0,90 - Dê : 0,45 - Ở miền núi: Trâu, bò : 3đ60 một con Lợn : 1,20 - Dê : 0,60 - Trường hợp tự mổ thịt thì người chăn nuôi được giảm: Ở đồng bằng: Trâu, bò : 1đ80 một con Lợn : 0,60 - Dê : 0,30 - Ở miền núi: Trâu, bò : 2,70 một con Lợn : 0,90 - Dê : 0,45 - e) Các trường hợp không được giảm miễn thuế sát sinh: - Trường hợp mua súc vật về để mổ thịt hoặc chăn nuôi con vật dưới bốn tháng đem mổ thịt hay bán cho Nhà nước; - Trường hợp người chăn nuôi muốn được giá cao tự ý bán súc vật cho tư nhân, cho các quán ăn tập thể, các đội dân công, các cuộc hội nghị v.v… không theo kế hoạch phân phối thịt của Mậu dịch quốc doanh thực phẩm; - Trường hợp súc vật của các tổ chức chăn nuôi của Nhà nước (trại chăn nuôi của Mậu dịch thực phẩm, của các Công ty ăn uống, của các nông trường quốc doanh) giao cho Mậu dịch quốc doanh thực phẩm giết thịt hay giao cho Ngoại thương xuất khẩu: không được miễn giảm thuế vì vốn chăn nuôi do Nhà nước cấp và những người chuyên trách chăn nuôi đều ăn lương của Nhà nước; - Trường hợp các cửa hàng ăn uống của Mậu dịch quốc doanh hay hợp tác xã mua bán huyện, các tổ hợp tác ăn uống giết súc vật tự mình chăn nuôi để làm thức ăn bán cho người tiêu thụ: không được miễn giảm thuế vì toàn bộ số thuế sát sinh của con vật giết thịt đã được tính vào giá thức ăn bán cho người tiêu thụ. g) Việc trả tiền giảm thuế sát sinh cho người chăn nuôi có súc vật bán cho Nhà nước: Để đảm bảo nguyên tắc sòng phẳng đối với người chăn nuôi, tránh những cơ hở có thể gây ra tệ nạn tham ô, lạm dụng, khi thu mua súc vật, Mậu dịch quốc doanh thực phẩm sẽ trả trước số tiền giảm thuế sát sinh cho người chăn nuôi theo các mức quy định trên đây tùy theo từng loại súc vật. Người chăn nuôi mua thịt của Mậu dịch quốc doanh thực phẩm theo tem phiếu do cơ quan thu mua cấp phải trả theo giá bán lẻ của Mậu dịch quốc doanh thực phẩm trong đó có cả thuế, chứ không phải theo giá không có thuế (vì khi bán súc vật người chăn nuôi đã được nhận trước số tiền giảm thuế sát sinh rồi). Mặt khác để khuyến khích chăn nuôi tập thể, cần hướng dẫn các hợp tác xã nông nghiệp, các tổ chức hợp tác xã khác có súc vật bán cho Nhà nước đưa số tiền giảm thuế sát sinh này vào quỹ tích lũy của hợp tác xã, và sử dụng số tiền đó vào việc phát triển chăn nuôi gia súc. III. VIỆC PHÂN PHỐI SỐ THU VỀ THUẾ SÁT SINH A. Việc phân phối số thuế sát sinh sẽ theo tỷ lệ quy định trong thông tư số 125-TTg-TN ngày 31-12-1964 của Thủ tướng Chính phủ. Trong việc thi hành quy định này, cần chú ý mấy điểm sau đây: - Tỷ lệ phần trăm nói trên là tính trên số thuế sau khi đã trừ phần thuế giảm cho người chăn nuôi; - Trong phần thuế sát sinh trích cho ngân sách xã phải dành lại 3% để thù lao cho ủy nhiệm thu thuế sát sinh ở xã. B. Để đơn giản thủ tục kế toán, đảm bảo việc thanh toán được nhanh gọn tỷ lệ trích cho ngân sách xã trong các trường hợp người chăn nuôi mổ thịt con vật hay bán cho Nhà nước, ở đồng bằng cũng như ở miền núi đều tính trên mức thuế cố định và theo số tròn như sau: - Trâu, bò : 2đ20 một con - Lợn : 0,80 - - Dê : 0,40 - Về thu cho ngân sách Nhà nước, cần phân biệt đối với các súc vật mổ thịt trong tỉnh chăn nuôi và súc vật điều ra ngoài tỉnh chăn nuôi. 1. Đối với súc vật giết thịt trong tỉnh chăn nuôi: a) Trường hợp giết súc vật trong khu vực tập thể và cá thể thuế thu theo đầu con vật giết thịt theo mức cố định. Sau khi trừ phần thuế giảm cho người chăn nuôi và trích cho ngân sách xã, cơ quan Tài chính thu toàn bộ số thuế còn lại để nộp vào ngân sách Nhà nước: - Ở đồng bằng: Trâu, bò: 18đ – (1đ80+2đ20) =14đ00 một con Lợn: 6đ – (0,60+0,80) = 4đ60 Dê: 3đ – (0,30+0,40 ) = 2,30 - Ở miền núi: Trâu, bò: 18đ – (2đ70+2đ20) =13đ10 một con Lợn: 6đ – (0,90+0,80) = 4,30 Dê: 3đ – (0,45+0,40 ) = 2,15 b) Trường hợp kinh doanh mổ thịt của Mậu dịch quốc doanh thực phẩm và hợp tác xã mua bán huyện: Thuế tính theo trọng lượng thịt (kể cả lòng) theo thuế suất 10% trên giá bán thịt của Mậu dịch quốc doanh thực phẩm. Sau khi trừ phần tiền thuế giảm cho người chăn nuôi và trích cho ngân sách xã, cơ quan Tài chính thu số thuế còn lại cho ngân sách Nhà nước. Ví dụ: Ở đồng bằng: Mậu dịch quốc doanh thực phẩm giết thịt 50 con lợn thu mua trong tỉnh, trọng lượng thịt và lòng là 1,400 kg, giá tính thuế bình quân 1kg thịt là 2đ20, thuế tính như sau: - Tổng số thuế sát sinh phải nộp là: 2đ20 × 1.400kg × 10% = 308đ - Trừ số tiền thuế giảm cho người chăn nuôi và trích cho ngân sách xã là: (0đ90 + 0đ80) × 50 con = 85đ - Số thuế còn lại thu vào ngân sách Nhà nước là: 223đ Ở miền núi: Mậu dịch quốc doanh thực phẩm giết thịt 50 con lợn trọng lượng thịt kể cả lòng là 1.500 kg, giá tính thuế bình quân 1kg là 2đ20, thuế tính như sau: - Tổng số thuế sát sinh phải nộp là: 2đ20 × 1.500kg × 10% = 330đ - Trừ phần thuế giảm cho người chăn nuôi và trích cho ngân sách xã là: (1đ20 + 0đ80) × 50 con = 100đ - Số thuế còn lại thu vào ngân sách Nhà nước là: 230đ 2. Đối với súc vật điều ra ngoài tỉnh chăn nuôi: a) Trích cho ngân sách tỉnh nơi chăn nuôi và thu mua, ở đồng bằng cũng như ở miền núi: - Trâu, bò : 8đ00 một con - Lợn : 2,80 - - Dê : 1,40 - b) Thu cho ngân sách tỉnh nơi nhận con vật để giết thịt, (như ở Hà Nội, Hải Phòng, Quảng Ninh, Thái Nguyên, Yên Bái, v.v..). Sau khi tính ra số thuế phải nộp theo cách trên đây và trừ phần thuế đã giảm cho người chăn nuôi, trích cho ngân sách xã và tỉnh chăn nuôi, số thuế còn lại sẽ thu cho ngân sách tỉnh giết thịt con vật. Ví dụ: Mậu dịch quốc doanh thực phẩm Hà Nội mổ 50 con lợn điều ở Hải Dương về, trọng lượng thịt và lòng là 1.400kg, giá tính thuế bình quân 1kg thịt là 2đ20, thuế tính như sau: - Tổng số thuế sát sinh phải nộp là: 2đ20 × 1.400kg × 10% = 308đ - Trừ phần thuế giảm cho người chăn nuôi và trích cho ngân sách xã và tỉnh chăn nuôi là: (0đ90 + 0,80 + 2đ80) × 50 con = 225đ - Số thuế còn lại thu vào ngân sách Hà Nội là: 83đ Một ví dụ khác: Mậu dịch quốc doanh thực phẩm Thái Nguyên mổ 50 con lợn điều ở Lạng Sơn về, trọng lượng thịt (kể cả lòng) là 1.500kg, giá tính thuế bình quân 1kg là 2đ20, thuế tính như sau: - Tổng số thuế phải nộp là: 2đ20 × 1.500kg × 10% = 330đ - Trừ phần thuế đã giảm cho người chăn nuôi trích cho ngân sách xã và ngân sách tỉnh chăn nuôi là: (1đ20 + 0đ80 + 2đ80) × 50 con = 240đ - Số thuế còn lại thu cho Thái Nguyên là: 90đ C. Về biện pháp phân phối số thu về thuế sát sinh đối với súc vật bán cho Nhà nước: Đối với súc vật chăn nuôi thu mua và giết thịt trong tỉnh, thành chăn nuôi và đối với súc vật điều ra khỏi địa phương chăn nuôi để giết thịt hay xuất khẩu súc vật sống, Bộ Tài chính sẽ hướng dẫn cách phân phối số thuế sát sinh trong thông tư riêng. Nhằm phát huy tác dụng của việc sửa đổi chính sách thuế sát sinh đối với việc khuyến khích chăn nuôi và bán súc vật cho Nhà nước, đề nghị Ủy ban hành chính khu, thành, tỉnh, có kế hoạch: - Lãnh đạo cơ quan Tài chính phối hợp với cơ quan Thương nghiệp giải thích chính sách sâu rộng trong các tầng lớp nhân dân, các cơ quan xí nghiệp, đơn vị bộ đội, công trường, nông trường, lâm trường, trường học, các tổ chức hợp tác xã v.v… làm cho mỗi người thông suốt và chấp hành đầy đủ chính sách thuế sát sinh. - Tăng cường củng cố bộ máy quản lý thuế để bảo đảm yêu cầu thu và yêu cầu của chính sách thuế sát sinh thực hiện ở thôn xã cũng như đối với Mậu dịch quốc doanh thực phẩm. - Đi đôi với việc thi hành chính sách thuế sát sinh, tích cực vận động nhân dân hăng hái bán súc vật cho Nhà nước để Nhà nước có thêm vật tư và để nhân dân, nhất là ở miền núi, có tiền nộp thuế sát sinh đối với súc vật được phép giết trong thôn xã. Trên đây Bộ Tài chính hướng dẫn một số điểm về nguyên tắc thi hành nghị quyết của Ủy ban thường vụ Quốc hội và thông tư của Thủ tướng Chính phủ. Trong khi thi hành nếu gặp khó khăn, đề nghị Ủy ban hành chính phản ánh về Bộ Tài chính để góp thêm ý kiến giải quyết. KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH ****** VIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ******** Số: 01-TC-TT Hà Nội, ngày 05 tháng 01 năm 1965\nBỘ TÀI CHÍNH ******\nVIỆT NAM DÂN CHỦ CỘNG HÒA Độc lập - Tự do - Hạnh phúc ********\nSố: 01-TC-TT\nHà Nội, ngày 05 tháng 01 năm 1965\nTHÔNG TƯ\nTHÔNG TƯ\nHƯỚNG DẪN THI HÀNH QUYẾT NGHỊ SỐ 37-NQ-TVQH NGÀY 20-11-1964 CỦA ỦY BAN THƯỜNG VỤ QUỐC HỘI VÀ THÔNG TƯ SỐ 125-TTG-TN NGÀY 31-12-1964 CỦA THỦ TƯỚNG CHÍNH PHỦ VỀ VIỆC SỬA ĐỔI CHÍNH SÁCH THUẾ SÁT SINH",
+          "children": [
+            {
+              "type": "section",
+              "title": "I. VIỆC THU THUẾ SÁT SINH THEO ĐẦU CON VẬT GIẾT THỊT",
+              "html_id": "muc_1",
+              "content": "Việc thu thuế sát sinh theo đầu con vật giết thịt áp dụng trong các trường hợp sau đây:\n- Trường hợp tư nhân giết thịt súc vật tự mình chăn nuôi hoặc được phép ghép tem phiếu lại để mổ thịt một con vật chia nhau ăn;\n- Trường hợp các hợp tác xã nông nghiệp, hợp tác xã thủ công nghiệp, tổ hợp tác tiểu thương, các cơ quan xí nghiệp, công trường, lâm trường, nông trường, đơn vị vũ trang giết súc vật tự mình chăn nuôi;",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "- Trường hợp hợp tác xã mua bán xã được giao nhiệm vụ giết thịt để phân phối điều hòa trong nông thôn (nếu hợp tác xã mua bán xã làm ủy thác bán thịt của Mậu dịch quốc doanh thực phẩm thì thuế sát sinh do Mậu dịch quốc doanh nộp).",
+                  "html_id": "khoan_1",
+                  "content": "Trong khi chờ đợi thu quốc doanh vào thương nghiệp kinh doanh thịt, Mậu dịch quốc doanh thực phẩm, các Công ty ăn uống, các cửa hàng ăn uống của Mậu dịch quốc doanh và hợp tác xã mua bán huyện giết súc vật để bán thịt cho người tiêu thụ vẫn tiếp tục nộp thuế sát sinh 10% theo trọng lượng thịt (kể cả lòng) và giá bán thịt của Mậu dịch quốc doanh thực phẩm như trước đây.\nTrường hợp Mậu dịch quốc doanh thực phẩm giao súc vật sống cho các đơn vị vũ trang, công trường, nông trường, lâm trường v.v… đưa về đơn vị giết thịt thì Mậu dịch quốc doanh thực phẩm sẽ nộp thuế sát sinh theo trọng lượng thịt (kể cả lòng) rồi sẽ tính số thuế đó vào giá bán súc vật cho đơn vị mua coi như trường hợp bán thịt xô cho đơn vị mua."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "II. VIỆC GIẢM THUẾ VÀ TRẢ TIỀN THUẾ SÁT SINH CHO NGƯỜI CHĂN NUÔI",
+              "html_id": "muc_2",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Mức giảm thuế:",
+                  "content": "- Cần phân biệt hai mức giảm thuế như sau:"
+                },
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Việc giảm thuế sát sinh 15% ở đồng bằng (20% ở miền núi) áp dụng trong các trường hợp sau đây:\n- Người chăn nuôi (kể cả hợp tác xã nông nghiệp, hợp tác xã tiểu thủ công, tổ hợp tác tiểu thương…) bán súc vật cho Nhà nước và được dành lại một phần thịt để sử dụng;\n- Người chăn nuôi bán súc vật cho Nhà nước và theo kế hoạch phân phối của Mậu dịch quốc doanh thực phẩm giao súc vật sống tại chuồng cho các đơn vị vũ trang, cơ quan, xí nghiệp, công trường, nông trường, lâm trường, hợp tác xã mua bán xã đưa về đơn vị giết thịt;\n- Nhiều người chăn nuôi được phép ghép tem phiếu lại để mổ thịt một con vật chia nhau ăn."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Việc giảm thuế sát sinh 10% ở đồng bằng, (15% ở miền núi) áp dụng trong các trường hợp:\n- Các tổ chức hợp tác và tư nhân giết súc vật tự mình chăn nuôi;\n- Các trường hợp các quán ăn tập thể của các cơ quan, xí nghiệp, công trường, nông trường, lâm trường, trường học, các đơn vị vũ trang giết súc vật cho cán bộ, công nhân viên lao động ngoài giờ chính quyền chăn nuôi với vốn vay của Ngân hàng hay là vốn của từng cá nhân góp lại.",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "b) Việc giảm miễn thuế sát sinh đối với súc vật bị tai nạn phải mổ thịt:",
+                      "content": "- Trường hợp do lụt, bão, cháy nhà, súc vật bị chết hay bị thương phải mổ thịt thì người chăn nuôi được miễn hẳn thuế sát sinh;"
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "- Các trường hợp khác như súc vật bị hổ vồ, rắn cắn, sa hố, bị nắng, rét phải mổ thịt thì việc giảm thuế sát sinh sẽ do Ủy ban hành chính các huyện quy định căn cứ vào mức độ thiệt hại.",
+                  "html_id": "khoan_2",
+                  "content": "Nếu người khác mua súc vật bị tai nạn về mổ thịt bán thì phải nộp thuế sát sinh vào toàn bộ con vật theo mức trâu bò 18 đồng, lợn 6 đồng, dê 3 đồng một con.",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "c) Về việc giảm thuế sát sinh đối với súc vật giết thịt trong các đám ma, đám cưới ở miền núi, Liên bộ Tài chính và Ủy ban Dân tộc trung ương quy định trong thông tư riêng."
+                    },
+                    {
+                      "type": "point",
+                      "title": "d) Cơ sở để tính tỷ lệ giảm thuế sát sinh: Để đơn giản thủ tục kế toán, để việc tính toán ở xã được dễ dàng, tỷ lệ giảm thuế sát sinh cho người chăn nuôi trong cả hai trường hợp bán súc vật cho Nhà nước hay tự mổ thịt con vật đều thống nhất tính trên mức thuế cố định (trâu bò 18 đồng, lợn 6 đồng, dê 3 đồng một con).",
+                      "content": "Mức giảm thuế sát sinh cụ thể như sau:\n- Trường hợp bán súc vật cho Nhà nước, người chăn nuôi được giảm:\nỞ đồng bằng: Trâu, bò : 2đ70 một con\nLợn : 0,90 -\nDê : 0,45 -\nỞ miền núi: Trâu, bò : 3đ60 một con\nLợn : 1,20 -\nDê : 0,60 -\nTrường hợp tự mổ thịt thì người chăn nuôi được giảm:\nỞ đồng bằng: Trâu, bò : 1đ80 một con\nLợn : 0,60 -\nDê : 0,30 -\nỞ miền núi: Trâu, bò : 2,70 một con\nLợn : 0,90 -\nDê : 0,45 -"
+                    },
+                    {
+                      "type": "point",
+                      "title": "e) Các trường hợp không được giảm miễn thuế sát sinh:",
+                      "content": "- Trường hợp mua súc vật về để mổ thịt hoặc chăn nuôi con vật dưới bốn tháng đem mổ thịt hay bán cho Nhà nước;\n- Trường hợp người chăn nuôi muốn được giá cao tự ý bán súc vật cho tư nhân, cho các quán ăn tập thể, các đội dân công, các cuộc hội nghị v.v… không theo kế hoạch phân phối thịt của Mậu dịch quốc doanh thực phẩm;\n- Trường hợp súc vật của các tổ chức chăn nuôi của Nhà nước (trại chăn nuôi của Mậu dịch thực phẩm, của các Công ty ăn uống, của các nông trường quốc doanh) giao cho Mậu dịch quốc doanh thực phẩm giết thịt hay giao cho Ngoại thương xuất khẩu: không được miễn giảm thuế vì vốn chăn nuôi do Nhà nước cấp và những người chuyên trách chăn nuôi đều ăn lương của Nhà nước;\n- Trường hợp các cửa hàng ăn uống của Mậu dịch quốc doanh hay hợp tác xã mua bán huyện, các tổ hợp tác ăn uống giết súc vật tự mình chăn nuôi để làm thức ăn bán cho người tiêu thụ: không được miễn giảm thuế vì toàn bộ số thuế sát sinh của con vật giết thịt đã được tính vào giá thức ăn bán cho người tiêu thụ."
+                    },
+                    {
+                      "type": "point",
+                      "title": "g) Việc trả tiền giảm thuế sát sinh cho người chăn nuôi có súc vật bán cho Nhà nước:",
+                      "content": "Để đảm bảo nguyên tắc sòng phẳng đối với người chăn nuôi, tránh những cơ hở có thể gây ra tệ nạn tham ô, lạm dụng, khi thu mua súc vật, Mậu dịch quốc doanh thực phẩm sẽ trả trước số tiền giảm thuế sát sinh cho người chăn nuôi theo các mức quy định trên đây tùy theo từng loại súc vật.\nNgười chăn nuôi mua thịt của Mậu dịch quốc doanh thực phẩm theo tem phiếu do cơ quan thu mua cấp phải trả theo giá bán lẻ của Mậu dịch quốc doanh thực phẩm trong đó có cả thuế, chứ không phải theo giá không có thuế (vì khi bán súc vật người chăn nuôi đã được nhận trước số tiền giảm thuế sát sinh rồi).\nMặt khác để khuyến khích chăn nuôi tập thể, cần hướng dẫn các hợp tác xã nông nghiệp, các tổ chức hợp tác xã khác có súc vật bán cho Nhà nước đưa số tiền giảm thuế sát sinh này vào quỹ tích lũy của hợp tác xã, và sử dụng số tiền đó vào việc phát triển chăn nuôi gia súc."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "III. VIỆC PHÂN PHỐI SỐ THU VỀ THUẾ SÁT SINH",
+              "html_id": "muc_3"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "A. Việc phân phối số thuế sát sinh sẽ theo tỷ lệ quy định trong thông tư số 125-TTg-TN ngày 31-12-1964 của Thủ tướng Chính phủ. Trong việc thi hành quy định này, cần chú ý mấy điểm sau đây:",
+          "html_id": "chuong_1",
+          "content": "- Tỷ lệ phần trăm nói trên là tính trên số thuế sau khi đã trừ phần thuế giảm cho người chăn nuôi;\n- Trong phần thuế sát sinh trích cho ngân sách xã phải dành lại 3% để thù lao cho ủy nhiệm thu thuế sát sinh ở xã."
+        },
+        {
+          "type": "chapter",
+          "title": "B. Để đơn giản thủ tục kế toán, đảm bảo việc thanh toán được nhanh gọn tỷ lệ trích cho ngân sách xã trong các trường hợp người chăn nuôi mổ thịt con vật hay bán cho Nhà nước, ở đồng bằng cũng như ở miền núi đều tính trên mức thuế cố định và theo số tròn như sau:",
+          "html_id": "chuong_2",
+          "content": "- Trâu, bò : 2đ20 một con\n- Lợn : 0,80 -\n- Dê : 0,40 -\nVề thu cho ngân sách Nhà nước, cần phân biệt đối với các súc vật mổ thịt trong tỉnh chăn nuôi và súc vật điều ra ngoài tỉnh chăn nuôi.\n1. Đối với súc vật giết thịt trong tỉnh chăn nuôi:\n1. Đối với súc vật giết thịt trong tỉnh chăn nuôi:",
+          "children": [
+            {
+              "type": "point",
+              "title": "a) Trường hợp giết súc vật trong khu vực tập thể và cá thể thuế thu theo đầu con vật giết thịt theo mức cố định. Sau khi trừ phần thuế giảm cho người chăn nuôi và trích cho ngân sách xã, cơ quan Tài chính thu toàn bộ số thuế còn lại để nộp vào ngân sách Nhà nước:",
+              "content": "- Ở đồng bằng:\nTrâu, bò: 18đ – (1đ80+2đ20) =14đ00 một con\nLợn: 6đ – (0,60+0,80) = 4đ60\nDê: 3đ – (0,30+0,40 ) = 2,30\n- Ở miền núi:\nTrâu, bò: 18đ – (2đ70+2đ20) =13đ10 một con\nLợn: 6đ – (0,90+0,80) = 4,30\nDê: 3đ – (0,45+0,40 ) = 2,15"
+            },
+            {
+              "type": "point",
+              "title": "b) Trường hợp kinh doanh mổ thịt của Mậu dịch quốc doanh thực phẩm và hợp tác xã mua bán huyện:",
+              "content": "Thuế tính theo trọng lượng thịt (kể cả lòng) theo thuế suất 10% trên giá bán thịt của Mậu dịch quốc doanh thực phẩm. Sau khi trừ phần tiền thuế giảm cho người chăn nuôi và trích cho ngân sách xã, cơ quan Tài chính thu số thuế còn lại cho ngân sách Nhà nước.\nVí dụ: Ở đồng bằng: Mậu dịch quốc doanh thực phẩm giết thịt 50 con lợn thu mua trong tỉnh, trọng lượng thịt và lòng là 1,400 kg, giá tính thuế bình quân 1kg thịt là 2đ20, thuế tính như sau:\n- Tổng số thuế sát sinh phải nộp là:\n2đ20 × 1.400kg × 10% = 308đ\n- Trừ số tiền thuế giảm cho người chăn nuôi và trích cho ngân sách xã là:\n(0đ90 + 0đ80) × 50 con = 85đ\n- Số thuế còn lại thu vào ngân sách Nhà nước là: 223đ\nỞ miền núi: Mậu dịch quốc doanh thực phẩm giết thịt 50 con lợn trọng lượng thịt kể cả lòng là 1.500 kg, giá tính thuế bình quân 1kg là 2đ20, thuế tính như sau:\n- Tổng số thuế sát sinh phải nộp là:\n2đ20 × 1.500kg × 10% = 330đ\n- Trừ phần thuế giảm cho người chăn nuôi và trích cho ngân sách xã là:\n(1đ20 + 0đ80) × 50 con = 100đ\n- Số thuế còn lại thu vào ngân sách Nhà nước là: 230đ"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đối với súc vật điều ra ngoài tỉnh chăn nuôi:\nĐối với súc vật điều ra ngoài tỉnh chăn nuôi:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Trích cho ngân sách tỉnh nơi chăn nuôi và thu mua, ở đồng bằng cũng như ở miền núi:",
+                  "content": "- Trâu, bò : 8đ00 một con\n- Lợn : 2,80 -\n- Dê : 1,40 -"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Thu cho ngân sách tỉnh nơi nhận con vật để giết thịt, (như ở Hà Nội, Hải Phòng, Quảng Ninh, Thái Nguyên, Yên Bái, v.v..). Sau khi tính ra số thuế phải nộp theo cách trên đây và trừ phần thuế đã giảm cho người chăn nuôi, trích cho ngân sách xã và tỉnh chăn nuôi, số thuế còn lại sẽ thu cho ngân sách tỉnh giết thịt con vật.",
+                  "content": "Ví dụ: Mậu dịch quốc doanh thực phẩm Hà Nội mổ 50 con lợn điều ở Hải Dương về, trọng lượng thịt và lòng là 1.400kg, giá tính thuế bình quân 1kg thịt là 2đ20, thuế tính như sau:\n- Tổng số thuế sát sinh phải nộp là:\n2đ20 × 1.400kg × 10% = 308đ\n- Trừ phần thuế giảm cho người chăn nuôi và trích cho ngân sách xã và tỉnh chăn nuôi là:\n(0đ90 + 0,80 + 2đ80) × 50 con = 225đ\n- Số thuế còn lại thu vào ngân sách Hà Nội là: 83đ\nMột ví dụ khác:\nMậu dịch quốc doanh thực phẩm Thái Nguyên mổ 50 con lợn điều ở Lạng Sơn về, trọng lượng thịt (kể cả lòng) là 1.500kg, giá tính thuế bình quân 1kg là 2đ20, thuế tính như sau:\n- Tổng số thuế phải nộp là:\n2đ20 × 1.500kg × 10% = 330đ\n- Trừ phần thuế đã giảm cho người chăn nuôi trích cho ngân sách xã và ngân sách tỉnh chăn nuôi là:\n(1đ20 + 0đ80 + 2đ80) × 50 con = 240đ\n- Số thuế còn lại thu cho Thái Nguyên là: 90đ"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "C. Về biện pháp phân phối số thu về thuế sát sinh đối với súc vật bán cho Nhà nước:",
+          "html_id": "chuong_3",
+          "content": "Đối với súc vật chăn nuôi thu mua và giết thịt trong tỉnh, thành chăn nuôi và đối với súc vật điều ra khỏi địa phương chăn nuôi để giết thịt hay xuất khẩu súc vật sống, Bộ Tài chính sẽ hướng dẫn cách phân phối số thuế sát sinh trong thông tư riêng.\nNhằm phát huy tác dụng của việc sửa đổi chính sách thuế sát sinh đối với việc khuyến khích chăn nuôi và bán súc vật cho Nhà nước, đề nghị Ủy ban hành chính khu, thành, tỉnh, có kế hoạch:\n- Lãnh đạo cơ quan Tài chính phối hợp với cơ quan Thương nghiệp giải thích chính sách sâu rộng trong các tầng lớp nhân dân, các cơ quan xí nghiệp, đơn vị bộ đội, công trường, nông trường, lâm trường, trường học, các tổ chức hợp tác xã v.v… làm cho mỗi người thông suốt và chấp hành đầy đủ chính sách thuế sát sinh.\n- Tăng cường củng cố bộ máy quản lý thuế để bảo đảm yêu cầu thu và yêu cầu của chính sách thuế sát sinh thực hiện ở thôn xã cũng như đối với Mậu dịch quốc doanh thực phẩm.\n- Đi đôi với việc thi hành chính sách thuế sát sinh, tích cực vận động nhân dân hăng hái bán súc vật cho Nhà nước để Nhà nước có thêm vật tư và để nhân dân, nhất là ở miền núi, có tiền nộp thuế sát sinh đối với súc vật được phép giết trong thôn xã.\nTrên đây Bộ Tài chính hướng dẫn một số điểm về nguyên tắc thi hành nghị quyết của Ủy ban thường vụ Quốc hội và thông tư của Thủ tướng Chính phủ. Trong khi thi hành nếu gặp khó khăn, đề nghị Ủy ban hành chính phản ánh về Bộ Tài chính để góp thêm ý kiến giải quyết."
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": [
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "BỘ TRƯỞNG BỘ TÀI CHÍNH",
+        "KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính",
+        "KT. BỘ TRƯỞNG BỘ TÀI CHÍNH THỨ TRƯỞNG Trịnh Văn Bính"
+      ]
+    },
+    "attachments": []
+  }
+}

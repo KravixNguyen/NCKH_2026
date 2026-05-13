@@ -1,0 +1,163 @@
+{
+  "document_info": {
+    "title": "Thông tư 01/2005/TT-BTC hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí Toà án liên quan đến trọng tài do Bộ Tài chính ban hành",
+    "so_hieu": "01/2005/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-01-2005-TT-BTC-huong-dan-thu-nop-quan-ly-su-dung-le-phi-cap-phep-thay-doi-giay-phep-dang-ky-hoat-dong-trong-tai-chi-nhanh-le-phi-TA-trong-tai-52736.aspx",
+    "ngay_ban_hanh": "04/01/2005",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "02/02/2005",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "04/01/2005",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "01/2005/TT-BTC",
+        "source_item_id": 18544,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=18544",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "02/02/2005",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "01/2005/TT-BTC",
+        "source_item_id": 18544,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=18544",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/06/2013",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "01/2005/TT-BTC",
+        "source_item_id": 18544,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=18544",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/06/2013",
+        "action_raw": "Bị bãi bỏ",
+        "action_type": "abolished",
+        "source_doc": "42/2013/TT-BTC",
+        "source_item_id": 46873,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=46873",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 18544,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=18544",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=18544"
+    ],
+    "enriched_at": "2026-02-08T17:38:32.402207"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 01/2005/TT-BTC hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí Toà án liên quan đến trọng tài do Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 01/2005/TT-BTC Hà Nội, ngày 04 tháng 1 năm 2005 THÔNG TƯ CỦA BỘ TÀI CHÍNH SỐ 01/2005/TT-BTC NGÀY 04 THÁNG 01 NĂM 2005 HƯỚNG DẪN CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI VÀ LỆ PHÍ TOÀ ÁN LIÊN QUAN ĐẾN TRỌNG TÀI Căn cứ Nghị định số 25/2004/NĐ-CP ngày 15/01/2004 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Căn cứ Nghị định số 77/2003/NĐ-CP ngày 01/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài, như sau: I. ĐỐI TƯỢNG ÁP DỤNG Đối tượng phải nộp lệ phí theo quy định của Thông tư này bao gồm: 1. Tổ chức, cá nhân khi nộp hồ sơ đề nghị thành lập, thay đổi nội dung giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài phải nộp lệ phí cấp giấy phép thành lập, đăng ký hoạt động. 2. Tổ chức, cá nhân yêu cầu Toà án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án phải nộp lệ phí toà án liên quan đến trọng tài. II. MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ 1. Mức thu: Căn cứ quy định tại Điều 13 và Điều 14 Nghị định số 25/2004/NĐ-CP ngày 15/01/2004 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại, mức thu lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài được quy định như sau: STT Lệ phí Mức thu (đồng) I. LỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI Cấp giấy phép thành lập trung tâm trọng tài 500.000 Thay đổi nội dung giấy phép thành lập 100.000 Đăng ký hoạt động của trung tâm trọng tài 200.000 Đăng ký hoạt động chi nhánh 100.000 II. LỆ PHÍ TÒA ÁN LIÊN QUAN ĐẾN TRỌNG TÀI Yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên 100.000 Yêu cầu Tòa án xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài 300.000 Yêu cầu Tòa án áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời 500.000 Yêu cầu Tòa án hủy quyết định trọng tài 500.000 Kháng cáo quyết định của Tòa án 300.000 2. Chế độ thu, nộp, quản lý và sử dụng: a) Đối tượng nộp lệ phí phải nộp đủ một lần số tiền lệ phí quy định tại điểm 1 mục này khi nộp hồ sơ đề nghị thành lập, thay đổi nội dung giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài hoặc khi gửi đơn yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án. b) Cơ quan thu lệ phí: - Cơ quan thu lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài là cơ quan có thẩm quyền cấp giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài; - Cơ quan thu lệ phí toà án liên quan đến trọng tài là Toà án nơi đối tượng nộp lệ phí gửi đơn yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án. - Khi thu tiền lệ phí, cơ quan thu phải lập và cấp biên lai thu cho đối tượng nộp lệ phí theo đúng quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế. c) Lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài là khoản thu thuộc ngân sách nhà nước, được quản lý, sử dụng như sau: - Cơ quan thu lệ phí nộp toàn bộ số tiền phí thu được vào ngân sách nhà nước như sau: + Đối với lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài hạch toán vào chương, loại, khoản tương ứng, mục 047, tiểu mục 29 của mục lục ngân sách nhà nước hiện hành; + Đối với lệ phí toà án liên quan đến trọng tài hạch toán vào chương, loại, khoản tương ứng, mục 045, tiểu mục 07 của mục lục ngân sách nhà nước hiện hành. - Kinh phí cho hoạt động thu lệ phí được ngân sách nhà nước bảo đảm theo dự toán hàng năm. d) Việc lập, chấp hành, kế toán, quyết toán số thu, chi lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài thực hiện theo quy định của Luật Ngân sách nhà nước, Pháp lệnh Phí và lệ phí và các văn bản hướng dẫn thi hành. III. TỔ CHỨC THỰC HIỆN Thông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các vấn đề khác liên quan đến việc thu, nộp, quản lý và sử dụng lệ phí không đề cập tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí. Trương Chí Trung (Đã ký)",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 01/2005/TT-BTC Hà Nội, ngày 04 tháng 1 năm 2005\nBỘ TÀI CHÍNH ********\nBỘ TÀI CHÍNH ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 01/2005/TT-BTC\nSố: 01/2005/TT-BTC\nHà Nội, ngày 04 tháng 1 năm 2005\nHà Nội, ngày 04 tháng 1 năm 2005\nTHÔNG TƯ\nTHÔNG TƯ\nCỦA BỘ TÀI CHÍNH SỐ 01/2005/TT-BTC NGÀY 04 THÁNG 01 NĂM 2005 HƯỚNG DẪN CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI VÀ LỆ PHÍ TOÀ ÁN LIÊN QUAN ĐẾN TRỌNG TÀI\nCỦA BỘ TÀI CHÍNH SỐ 01/2005/TT-BTC NGÀY 04 THÁNG 01 NĂM 2005 HƯỚNG DẪN CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI VÀ LỆ PHÍ TOÀ ÁN LIÊN QUAN ĐẾN TRỌNG TÀI\nCăn cứ Nghị định số 25/2004/NĐ-CP ngày 15/01/2004 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại; Căn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Căn cứ Nghị định số 77/2003/NĐ-CP ngày 01/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Bộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài, như sau:\nCăn cứ Nghị định số 25/2004/NĐ-CP ngày 15/01/2004 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại;\nCăn cứ Nghị định số 57/2002/NĐ-CP ngày 03/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí;\nCăn cứ Nghị định số 77/2003/NĐ-CP ngày 01/7/2003 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nBộ Tài chính hướng dẫn chế độ thu, nộp, quản lý và sử dụng lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài, như sau:",
+          "children": [
+            {
+              "type": "section",
+              "title": "I. ĐỐI TƯỢNG ÁP DỤNG",
+              "html_id": "muc_1",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "I. ĐỐI TƯỢNG ÁP DỤNG",
+                  "content": "Đối tượng phải nộp lệ phí theo quy định của Thông tư này bao gồm:\nĐối tượng phải nộp lệ phí theo quy định của Thông tư này bao gồm:"
+                },
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Tổ chức, cá nhân khi nộp hồ sơ đề nghị thành lập, thay đổi nội dung giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài phải nộp lệ phí cấp giấy phép thành lập, đăng ký hoạt động.\nTổ chức, cá nhân khi nộp hồ sơ đề nghị thành lập, thay đổi nội dung giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài phải nộp lệ phí cấp giấy phép thành lập, đăng ký hoạt động."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Tổ chức, cá nhân yêu cầu Toà án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án phải nộp lệ phí toà án liên quan đến trọng tài.\nTổ chức, cá nhân yêu cầu Toà án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án phải nộp lệ phí toà án liên quan đến trọng tài."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "II. MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ",
+              "html_id": "muc_2",
+              "content": "II. MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG LỆ PHÍ",
+              "children": [
+                {
+                  "type": "article",
+                  "title": "1. Mức thu:",
+                  "html_id": "dieu_1",
+                  "children": [
+                    {
+                      "type": "clause",
+                      "title": "1",
+                      "content": "Mức thu:\nCăn cứ quy định tại Điều 13 và Điều 14 Nghị định số 25/2004/NĐ-CP ngày 15/01/2004 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại, mức thu lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài được quy định như sau:\nCăn cứ quy định tại Điều 13 và Điều 14 Nghị định số 25/2004/NĐ-CP ngày 15/01/2004 của Chính phủ quy định chi tiết thi hành một số điều của Pháp lệnh Trọng tài thương mại, mức thu lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài được quy định như sau:\nSTT Lệ phí Mức thu (đồng) I. LỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI Cấp giấy phép thành lập trung tâm trọng tài 500.000 Thay đổi nội dung giấy phép thành lập 100.000 Đăng ký hoạt động của trung tâm trọng tài 200.000 Đăng ký hoạt động chi nhánh 100.000 II. LỆ PHÍ TÒA ÁN LIÊN QUAN ĐẾN TRỌNG TÀI Yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên 100.000 Yêu cầu Tòa án xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài 300.000 Yêu cầu Tòa án áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời 500.000 Yêu cầu Tòa án hủy quyết định trọng tài 500.000 Kháng cáo quyết định của Tòa án 300.000\nSTT Lệ phí Mức thu (đồng) I. LỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI Cấp giấy phép thành lập trung tâm trọng tài 500.000 Thay đổi nội dung giấy phép thành lập 100.000 Đăng ký hoạt động của trung tâm trọng tài 200.000 Đăng ký hoạt động chi nhánh 100.000 II. LỆ PHÍ TÒA ÁN LIÊN QUAN ĐẾN TRỌNG TÀI Yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên 100.000 Yêu cầu Tòa án xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài 300.000 Yêu cầu Tòa án áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời 500.000 Yêu cầu Tòa án hủy quyết định trọng tài 500.000 Kháng cáo quyết định của Tòa án 300.000\nSTT\nSTT\nLệ phí\nLệ phí\nMức thu\nMức thu\n(đồng)\n(đồng)\nI.\nI.\nLỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI\nLỆ PHÍ CẤP PHÉP, THAY ĐỔI NỘI DUNG GIẤY PHÉP, ĐĂNG KÝ HOẠT ĐỘNG TRUNG TÂM TRỌNG TÀI, ĐĂNG KÝ HOẠT ĐỘNG CHI NHÁNH CỦA TRUNG TÂM TRỌNG TÀI\nCấp giấy phép thành lập trung tâm trọng tài\nCấp giấy phép thành lập trung tâm trọng tài\n500.000\n500.000\nThay đổi nội dung giấy phép thành lập\nThay đổi nội dung giấy phép thành lập\n100.000\n100.000\nĐăng ký hoạt động của trung tâm trọng tài\nĐăng ký hoạt động của trung tâm trọng tài\n200.000\n200.000\nĐăng ký hoạt động chi nhánh\nĐăng ký hoạt động chi nhánh\n100.000\n100.000\nII.\nII.\nLỆ PHÍ TÒA ÁN LIÊN QUAN ĐẾN TRỌNG TÀI\nLỆ PHÍ TÒA ÁN LIÊN QUAN ĐẾN TRỌNG TÀI\nYêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên\nYêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên\n100.000\n100.000\nYêu cầu Tòa án xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài\nYêu cầu Tòa án xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài\n300.000\n300.000\nYêu cầu Tòa án áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời\nYêu cầu Tòa án áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời\n500.000\n500.000\nYêu cầu Tòa án hủy quyết định trọng tài\nYêu cầu Tòa án hủy quyết định trọng tài\n500.000\n500.000\nKháng cáo quyết định của Tòa án\nKháng cáo quyết định của Tòa án\n300.000\n300.000"
+                    }
+                  ]
+                },
+                {
+                  "type": "article",
+                  "title": "2. Chế độ thu, nộp, quản lý và sử dụng:",
+                  "html_id": "dieu_2",
+                  "children": [
+                    {
+                      "type": "clause",
+                      "title": "2",
+                      "content": "Chế độ thu, nộp, quản lý và sử dụng:",
+                      "children": [
+                        {
+                          "type": "point",
+                          "title": "a) Đối tượng nộp lệ phí phải nộp đủ một lần số tiền lệ phí quy định tại điểm 1 mục này khi nộp hồ sơ đề nghị thành lập, thay đổi nội dung giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài hoặc khi gửi đơn yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án."
+                        },
+                        {
+                          "type": "point",
+                          "title": "b) Cơ quan thu lệ phí:",
+                          "content": "- Cơ quan thu lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài là cơ quan có thẩm quyền cấp giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài;\n- Cơ quan thu lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài là cơ quan có thẩm quyền cấp giấy phép thành lập, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh trung tâm trọng tài;\n- Cơ quan thu lệ phí toà án liên quan đến trọng tài là Toà án nơi đối tượng nộp lệ phí gửi đơn yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án.\n- Cơ quan thu lệ phí toà án liên quan đến trọng tài là Toà án nơi đối tượng nộp lệ phí gửi đơn yêu cầu Tòa án chỉ định trọng tài viên, thay đổi trọng tài viên, xem xét lại quyết định của hội đồng trọng tài về thỏa thuận trọng tài, về thẩm quyền giải quyết vụ tranh chấp của hội đồng trọng tài, áp dụng, thay đổi, hủy bỏ biện pháp khẩn cấp tạm thời, hủy quyết định trọng tài, kháng cáo quyết định của Tòa án.\n- Khi thu tiền lệ phí, cơ quan thu phải lập và cấp biên lai thu cho đối tượng nộp lệ phí theo đúng quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế.\n- Khi thu tiền lệ phí, cơ quan thu phải lập và cấp biên lai thu cho đối tượng nộp lệ phí theo đúng quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế."
+                        },
+                        {
+                          "type": "point",
+                          "title": "c) Lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài là khoản thu thuộc ngân sách nhà nước, được quản lý, sử dụng như sau:",
+                          "content": "- Cơ quan thu lệ phí nộp toàn bộ số tiền phí thu được vào ngân sách nhà nước như sau:\n- Cơ quan thu lệ phí nộp toàn bộ số tiền phí thu được vào ngân sách nhà nước như sau:\n+ Đối với lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài hạch toán vào chương, loại, khoản tương ứng, mục 047, tiểu mục 29 của mục lục ngân sách nhà nước hiện hành;\n+ Đối với lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài hạch toán vào chương, loại, khoản tương ứng, mục 047, tiểu mục 29 của mục lục ngân sách nhà nước hiện hành;\n+ Đối với lệ phí toà án liên quan đến trọng tài hạch toán vào chương, loại, khoản tương ứng, mục 045, tiểu mục 07 của mục lục ngân sách nhà nước hiện hành.\n+ Đối với lệ phí toà án liên quan đến trọng tài hạch toán vào chương, loại, khoản tương ứng, mục 045, tiểu mục 07 của mục lục ngân sách nhà nước hiện hành.\n- Kinh phí cho hoạt động thu lệ phí được ngân sách nhà nước bảo đảm theo dự toán hàng năm.\n- Kinh phí cho hoạt động thu lệ phí được ngân sách nhà nước bảo đảm theo dự toán hàng năm."
+                        },
+                        {
+                          "type": "point",
+                          "title": "d) Việc lập, chấp hành, kế toán, quyết toán số thu, chi lệ phí cấp phép, thay đổi nội dung giấy phép, đăng ký hoạt động trung tâm trọng tài, đăng ký hoạt động chi nhánh của trung tâm trọng tài và lệ phí toà án liên quan đến trọng tài thực hiện theo quy định của Luật Ngân sách nhà nước, Pháp lệnh Phí và lệ phí và các văn bản hướng dẫn thi hành."
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "III. TỔ CHỨC THỰC HIỆN",
+              "html_id": "muc_3",
+              "content": "III. TỔ CHỨC THỰC HIỆN\nThông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các vấn đề khác liên quan đến việc thu, nộp, quản lý và sử dụng lệ phí không đề cập tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí.\nThông tư này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo. Các vấn đề khác liên quan đến việc thu, nộp, quản lý và sử dụng lệ phí không đề cập tại Thông tư này được thực hiện theo hướng dẫn tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí.\nTrương Chí Trung (Đã ký)\nTrương Chí Trung\n(Đã ký)"
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

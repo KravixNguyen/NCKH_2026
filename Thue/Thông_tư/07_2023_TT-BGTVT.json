@@ -1,0 +1,137 @@
+{
+  "document_info": {
+    "title": "Thông tư 07/2023/TT-BGTVT sửa đổi Thông tư về trạm thu phí, giá dịch vụ sử dụng đường bộ do Bộ trưởng Bộ Giao thông vận tải ban hành",
+    "so_hieu": "07/2023/TT-BGTVT",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-07-2023-TT-BGTVT-sua-doi-Thong-tu-tram-thu-phi-gia-dich-vu-su-dung-duong-bo-555013.aspx",
+    "ngay_ban_hanh": "24/05/2023",
+    "noi_ban_hanh": "Bộ Giao thông vận tải",
+    "tinh_trang": "Hết hiệu lực một phần",
+    "ngay_hieu_luc": "01/08/2023",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "24/05/2023",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "07/2023/TT-BGTVT",
+        "source_item_id": 161093,
+        "source_url": "https://vbpl.vn/bogiaothong/Pages/vbpq-toanvan.aspx?ItemID=161093",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/08/2023",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "07/2023/TT-BGTVT",
+        "source_item_id": 161093,
+        "source_url": "https://vbpl.vn/bogiaothong/Pages/vbpq-toanvan.aspx?ItemID=161093",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2025",
+        "action_raw": "Bị bãi bỏ 1 phần",
+        "action_type": "partial_abolish",
+        "source_doc": "32/2024/TT-BGTVT",
+        "source_item_id": 173049,
+        "source_url": "https://vbpl.vn/bogiaothong/Pages/vbpq-toanvan.aspx?ItemID=173049",
+        "scope_text": "Điều 1",
+        "detail_balloon_id": "balloon_173049_9"
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 161093,
+    "vbpl_evidence": [
+      "https://vbpl.vn/bogiaothong/Pages/vbpq-thuoctinh.aspx?ItemID=161093",
+      "https://vbpl.vn/bogiaothong/Pages/vbpq-lichsu.aspx?ItemID=161093"
+    ],
+    "enriched_at": "2026-02-08T17:45:32.494084"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 07/2023/TT-BGTVT sửa đổi Thông tư về trạm thu phí, giá dịch vụ sử dụng đường bộ do Bộ trưởng Bộ Giao thông vận tải ban hành",
+      "content": "BỘ GIAO THÔNG VẬN TẢI -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 07/2023/TT-BGTVT Hà Nội, ngày 24 tháng 05 năm 2023 THÔNG TƯ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CÁC THÔNG TƯ VỀ TRẠM THU PHÍ, GIÁ DỊCH VỤ SỬ DỤNG ĐƯỜNG BỘ Căn cứ Luật Giao thông đường bộ ngày 13 tháng 11 năm 2008; Căn cứ Luật Giá ngày 20 tháng 6 năm 2012; Căn cứ Luật Đầu tư theo phương thức đối tác công tư ngày 18 tháng 6 năm 2020; Căn cứ Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giá; Căn cứ Nghị định số 149/2016/NĐ-CP ngày 11 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giá; Căn cứ Nghị định số 56/2022/NĐ-CP ngày 24 tháng 8 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải; Căn cứ Quyết định số 19/2020/QĐ-TTg ngày 17 tháng 6 năm 2020 của Thủ tướng Chính phủ về việc thu phí dịch vụ sử dụng đường bộ theo hình thức điện tử tự động không dừng; Theo đề nghị của Vụ trưởng Vụ Tài chính và Cục trưởng Cục Đường bộ Việt Nam; Bộ trưởng Bộ Giao thông vận tải ban hành Thông tư sửa đổi, bổ sung một số điều các Thông tư về trạm thu phí, giá dịch vụ sử dụng đường bộ. Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT- BGTVT ngày 15 tháng 11 năm 2016 của Bộ trưởng Bộ Giao thông vận tải quy định mức giá tối đa dịch vụ sử dụng đường bộ các dự án đầu tư xây dựng đường bộ để kinh doanh do Bộ Giao thông vận tải quản lý (sau đây gọi là Thông tư số 35/2016/TT-BGTVT ) và Thông tư số 28/2021/TT-BGTVT ngày 30 tháng 11 năm 2021 của Bộ trưởng Bộ Giao thông vận tải sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT-BGTVT (sau đây gọi là Thông tư số 28/2021/TT-BGTVT ). 1. Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại khoản 3 Điều 8 , khoản 6 Điều 9 Thông tư số 35/2016/TT- BGTVT đã được sửa đổi, bổ sung bởi khoản 12, khoản 13 Điều 1 Thông tư số 28/2021/TT-BGTVT . 2. Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại Điều 10 Thông tư số 35/2016/TT-BGTVT đã được sửa đổi, bổ sung bởi khoản 14 Điều 1 Thông tư số 28/2021/TT-BGTVT . 3. Thay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại: a) Khoản 2 Điều 12 Thông tư số 35/2016/TT-BGTVT ; b) Điều 5 Thông tư số 28/2021/TT-BGTVT . Điều 2. Sửa đổi, bổ sung một số điều của Thông tư số 45/2021/TT- BGTVT ngày 31 tháng 12 năm 2021 của Bộ trưởng Bộ Giao thông vận tải quy định về hoạt động trạm thu phí đường bộ. 1. Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại khoản 1 Điều 12, khoản 1 Điều 24, điểm a khoản 1 Điều 29 , khoản 1 Điều 32 , điểm b mục 5 Phụ lục 1 . 2. Thay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại khoản 1 Điều 32 . Điều 3. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2023. Điều 4. Tổ chức thực hiện Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng Cục Đường bộ Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. Nơi nhận: - Văn phòng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - UBND các tỉnh, thành phố trực thuộc TW; - Bộ trưởng (để b/c); - Các Thứ trưởng Bộ Giao thông vận tải; - Cục Kiểm tra văn bản (Bộ Tư pháp): - Công báo; - Cổng Thông tin điện tử Chính phủ; - Cổng Thông tin điện tử Bộ Giao thông vận tải; - Báo Giao thông, Tạp chí GTVT; - Lưu: VT, TC. KT. BỘ TRƯỞNG THỨ TRƯỞNG Lê Đình Thọ\nBỘ GIAO THÔNG VẬN TẢI -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 07/2023/TT-BGTVT Hà Nội, ngày 24 tháng 05 năm 2023 THÔNG TƯ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CÁC THÔNG TƯ VỀ TRẠM THU PHÍ, GIÁ DỊCH VỤ SỬ DỤNG ĐƯỜNG BỘ Căn cứ Luật Giao thông đường bộ ngày 13 tháng 11 năm 2008; Căn cứ Luật Giá ngày 20 tháng 6 năm 2012; Căn cứ Luật Đầu tư theo phương thức đối tác công tư ngày 18 tháng 6 năm 2020; Căn cứ Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giá; Căn cứ Nghị định số 149/2016/NĐ-CP ngày 11 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giá; Căn cứ Nghị định số 56/2022/NĐ-CP ngày 24 tháng 8 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải; Căn cứ Quyết định số 19/2020/QĐ-TTg ngày 17 tháng 6 năm 2020 của Thủ tướng Chính phủ về việc thu phí dịch vụ sử dụng đường bộ theo hình thức điện tử tự động không dừng; Theo đề nghị của Vụ trưởng Vụ Tài chính và Cục trưởng Cục Đường bộ Việt Nam; Bộ trưởng Bộ Giao thông vận tải ban hành Thông tư sửa đổi, bổ sung một số điều các Thông tư về trạm thu phí, giá dịch vụ sử dụng đường bộ. Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT- BGTVT ngày 15 tháng 11 năm 2016 của Bộ trưởng Bộ Giao thông vận tải quy định mức giá tối đa dịch vụ sử dụng đường bộ các dự án đầu tư xây dựng đường bộ để kinh doanh do Bộ Giao thông vận tải quản lý (sau đây gọi là Thông tư số 35/2016/TT-BGTVT ) và Thông tư số 28/2021/TT-BGTVT ngày 30 tháng 11 năm 2021 của Bộ trưởng Bộ Giao thông vận tải sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT-BGTVT (sau đây gọi là Thông tư số 28/2021/TT-BGTVT ). 1. Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại khoản 3 Điều 8 , khoản 6 Điều 9 Thông tư số 35/2016/TT- BGTVT đã được sửa đổi, bổ sung bởi khoản 12, khoản 13 Điều 1 Thông tư số 28/2021/TT-BGTVT . 2. Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại Điều 10 Thông tư số 35/2016/TT-BGTVT đã được sửa đổi, bổ sung bởi khoản 14 Điều 1 Thông tư số 28/2021/TT-BGTVT . 3. Thay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại: a) Khoản 2 Điều 12 Thông tư số 35/2016/TT-BGTVT ; b) Điều 5 Thông tư số 28/2021/TT-BGTVT . Điều 2. Sửa đổi, bổ sung một số điều của Thông tư số 45/2021/TT- BGTVT ngày 31 tháng 12 năm 2021 của Bộ trưởng Bộ Giao thông vận tải quy định về hoạt động trạm thu phí đường bộ. 1. Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại khoản 1 Điều 12, khoản 1 Điều 24, điểm a khoản 1 Điều 29 , khoản 1 Điều 32 , điểm b mục 5 Phụ lục 1 . 2. Thay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại khoản 1 Điều 32 . Điều 3. Hiệu lực thi hành Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2023. Điều 4. Tổ chức thực hiện Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng Cục Đường bộ Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./. Nơi nhận: - Văn phòng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - UBND các tỉnh, thành phố trực thuộc TW; - Bộ trưởng (để b/c); - Các Thứ trưởng Bộ Giao thông vận tải; - Cục Kiểm tra văn bản (Bộ Tư pháp): - Công báo; - Cổng Thông tin điện tử Chính phủ; - Cổng Thông tin điện tử Bộ Giao thông vận tải; - Báo Giao thông, Tạp chí GTVT; - Lưu: VT, TC. KT. BỘ TRƯỞNG THỨ TRƯỞNG Lê Đình Thọ\nBỘ GIAO THÔNG VẬN TẢI -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 07/2023/TT-BGTVT Hà Nội, ngày 24 tháng 05 năm 2023\nBỘ GIAO THÔNG VẬN TẢI --------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nSố: 07/2023/TT-BGTVT\nHà Nội, ngày 24 tháng 05 năm 2023\nTHÔNG TƯ\nTHÔNG TƯ\nSỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CÁC THÔNG TƯ VỀ TRẠM THU PHÍ, GIÁ DỊCH VỤ SỬ DỤNG ĐƯỜNG BỘ\nCăn cứ Luật Giao thông đường bộ ngày 13 tháng 11 năm 2008;\nCăn cứ Luật Giá ngày 20 tháng 6 năm 2012;\nCăn cứ Luật Đầu tư theo phương thức đối tác công tư ngày 18 tháng 6 năm 2020;\nCăn cứ Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giá;\nCăn cứ Nghị định số 149/2016/NĐ-CP ngày 11 tháng 11 năm 2016 của Chính phủ sửa đổi, bổ sung một số điều của Nghị định số 177/2013/NĐ-CP ngày 14 tháng 11 năm 2013 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật giá;\nCăn cứ Nghị định số 56/2022/NĐ-CP ngày 24 tháng 8 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giao thông vận tải;\nCăn cứ Quyết định số 19/2020/QĐ-TTg ngày 17 tháng 6 năm 2020 của Thủ tướng Chính phủ về việc thu phí dịch vụ sử dụng đường bộ theo hình thức điện tử tự động không dừng;\nTheo đề nghị của Vụ trưởng Vụ Tài chính và Cục trưởng Cục Đường bộ Việt Nam;\nBộ trưởng Bộ Giao thông vận tải ban hành Thông tư sửa đổi, bổ sung một số điều các Thông tư về trạm thu phí, giá dịch vụ sử dụng đường bộ.",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT- BGTVT ngày 15 tháng 11 năm 2016 của Bộ trưởng Bộ Giao thông vận tải quy định mức giá tối đa dịch vụ sử dụng đường bộ các dự án đầu tư xây dựng đường bộ để kinh doanh do Bộ Giao thông vận tải quản lý (sau đây gọi là Thông tư số 35/2016/TT-BGTVT ) và Thông tư số 28/2021/TT-BGTVT ngày 30 tháng 11 năm 2021 của Bộ trưởng Bộ Giao thông vận tải sửa đổi, bổ sung một số điều của Thông tư số 35/2016/TT-BGTVT (sau đây gọi là Thông tư số 28/2021/TT-BGTVT ).",
+          "html_id": "dieu_1",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại khoản 3 Điều 8 , khoản 6 Điều 9 Thông tư số 35/2016/TT- BGTVT đã được sửa đổi, bổ sung bởi khoản 12, khoản 13 Điều 1 Thông tư số 28/2021/TT-BGTVT ."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại Điều 10 Thông tư số 35/2016/TT-BGTVT đã được sửa đổi, bổ sung bởi khoản 14 Điều 1 Thông tư số 28/2021/TT-BGTVT ."
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Thay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Khoản 2 Điều 12 Thông tư số 35/2016/TT-BGTVT ;",
+                  "html_id": "dc_5"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Điều 5 Thông tư số 28/2021/TT-BGTVT .",
+                  "html_id": "dc_6"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Sửa đổi, bổ sung một số điều của Thông tư số 45/2021/TT- BGTVT ngày 31 tháng 12 năm 2021 của Bộ trưởng Bộ Giao thông vận tải quy định về hoạt động trạm thu phí đường bộ.",
+          "html_id": "dieu_2",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thay thế cụm từ “Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục Đường bộ Việt Nam” tại khoản 1 Điều 12, khoản 1 Điều 24, điểm a khoản 1 Điều 29 , khoản 1 Điều 32 , điểm b mục 5 Phụ lục 1 .\n,\nkhoản 1 Điều 32\n,\nđiểm b mục 5 Phụ lục 1\n."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Thay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại khoản 1 Điều 32 .\nThay thế cụm từ “Tổng cục trưởng Tổng cục Đường bộ Việt Nam” thành cụm từ “Cục trưởng Cục Đường bộ Việt Nam” tại khoản 1 Điều 32 ."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 3. Hiệu lực thi hành",
+          "html_id": "dieu_3",
+          "content": "Thông tư này có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2023.\nThông tư này có hiệu lực thi hành kể từ ngày 01 tháng 8 năm 2023."
+        },
+        {
+          "type": "article",
+          "title": "Điều 4. Tổ chức thực hiện",
+          "html_id": "dieu_4",
+          "content": "Chánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng Cục Đường bộ Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./.\nChánh Văn phòng Bộ, Chánh Thanh tra Bộ, các Vụ trưởng, Cục trưởng Cục Đường bộ Việt Nam, Thủ trưởng các cơ quan, tổ chức và cá nhân có liên quan chịu trách nhiệm thi hành Thông tư này./."
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - UBND các tỉnh, thành phố trực thuộc TW; - Bộ trưởng (để b/c); - Các Thứ trưởng Bộ Giao thông vận tải; - Cục Kiểm tra văn bản (Bộ Tư pháp): - Công báo; - Cổng Thông tin điện tử Chính phủ; - Cổng Thông tin điện tử Bộ Giao thông vận tải; - Báo Giao thông, Tạp chí GTVT; - Lưu: VT, TC. KT. BỘ TRƯỞNG THỨ TRƯỞNG Lê Đình Thọ",
+        "Nơi nhận: - Văn phòng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - UBND các tỉnh, thành phố trực thuộc TW; - Bộ trưởng (để b/c); - Các Thứ trưởng Bộ Giao thông vận tải; - Cục Kiểm tra văn bản (Bộ Tư pháp): - Công báo; - Cổng Thông tin điện tử Chính phủ; - Cổng Thông tin điện tử Bộ Giao thông vận tải; - Báo Giao thông, Tạp chí GTVT; - Lưu: VT, TC.",
+        "Nơi nhận:",
+        "- Văn phòng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - UBND các tỉnh, thành phố trực thuộc TW; - Bộ trưởng (để b/c); - Các Thứ trưởng Bộ Giao thông vận tải; - Cục Kiểm tra văn bản (Bộ Tư pháp): - Công báo; - Cổng Thông tin điện tử Chính phủ; - Cổng Thông tin điện tử Bộ Giao thông vận tải; - Báo Giao thông, Tạp chí GTVT; - Lưu: VT, TC."
+      ],
+      "signers": [
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Lê Đình Thọ",
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Lê Đình Thọ"
+      ]
+    },
+    "attachments": []
+  }
+}

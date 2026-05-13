@@ -1,0 +1,34 @@
+# ============================================================
+# RAG Luật Việt Nam - Requirements
+# Python >= 3.10
+# ============================================================
+
+# ---- Vector Store ----
+chromadb>=0.5.0
+
+# ---- Embeddings ----
+sentence-transformers>=3.0.0
+torch>=2.2.0                    # GPU: cài bản CUDA tương ứng từ https://pytorch.org
+
+# ---- LangChain Core ----
+langchain-core>=0.2.0
+langchain-community>=0.2.0
+langchain-chroma>=0.1.0
+langchain-ollama>=0.1.0
+langchain-huggingface>=0.0.3
+
+# ---- BM25 (dùng bởi BM25Retriever) ----
+rank-bm25>=0.2.2
+
+# ---- Reranker ----
+flashrank>=0.2.0
+
+# ---- Web App ----
+streamlit>=1.35.0
+
+# ---- Evaluation (RAGAS) ----
+ragas>=0.1.14
+datasets>=2.19.0
+
+# ---- Utilities ----
+huggingface-hub>=0.23.0

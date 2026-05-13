@@ -1,0 +1,84 @@
+{
+  "document_info": {
+    "title": "Thông tư 116/2002/TT-BTC hướng dẫn thi hành Nghị định 108/2002/NĐ-CP về bãi bỏ quy định khấu trừ thuế giá trị gia tăng đầu vào theo tỷ lệ (%) đối với hàng hoá, dịch vụ do Bộ Tài Chính ban hành",
+    "so_hieu": "116/2002/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-116-2002-TT-BTC-bai-bo-quy-dinh-khau-tru-thue-gia-tri-gia-tang-dau-vao-theo-ty-le-hang-hoa-dich-vu-50369.aspx",
+    "ngay_ban_hanh": "25/12/2002",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "01/01/2003",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "25/12/2002",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "116/2002/TT-BTC",
+        "source_item_id": 109525,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109525",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2003",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "116/2002/TT-BTC",
+        "source_item_id": 109525,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109525",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2004",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "116/2002/TT-BTC",
+        "source_item_id": 109525,
+        "source_url": "https://vbpl.vn/TW/Pages/vbpq-toanvan.aspx?ItemID=109525",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 109525,
+    "vbpl_evidence": [
+      "https://vbpl.vn/TW/Pages/vbpq-thuoctinh.aspx?ItemID=109525",
+      "https://vbpl.vn/TW/Pages/vbpq-lichsu.aspx?ItemID=109525"
+    ],
+    "enriched_at": "2026-02-08T17:55:57.322253"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 116/2002/TT-BTC hướng dẫn thi hành Nghị định 108/2002/NĐ-CP về bãi bỏ quy định khấu trừ thuế giá trị gia tăng đầu vào theo tỷ lệ (%) đối với hàng hoá, dịch vụ do Bộ Tài Chính ban hành",
+      "content": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 116/2002/TT-BTC Hà Nội, ngày 25 tháng 12 năm 2002 THÔNG TƯ CỦA BỘ TÀI CHÍNH SỐ 116 /2002/TT-BTC NGÀY 25 THÁNG 12 NĂM 2002 HƯỚNG DẪN THI HÀNH NGHỊ ĐỊNH SỐ 108/2002/NĐ-CP NGÀY 25/12/2002 CỦA CHÍNH PHỦ VỀ VIỆC BÃI BỎ QUY ĐỊNH KHẤU TRỪ THUẾ GIÁ TRỊ GIA TĂNG (GTGT) ĐẦU VÀO THEO TỶ LỆ (%) ĐỐI VỚI MỘT SỐ HÀNG HÓA, DỊCH VỤ Căn cứ Luật thuế GTGT số 02/1997/QH9 ngày 10/5/1997; Căn cứ Nghị định số 108/2002/NĐ-CP ngày 25/12/2002 của Chính phủ về việc bãi bỏ quy định khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) đối với một số hàng hóa, dịch vụ. Bộ Tài chính hướng dẫn bãi bỏ quy định khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) đối với một số hàng hóa, dịch vụ như sau: 1. Bãi bỏ việc khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) theo hướng dẫn tại điểm 1 mục IV Thông tư số 82/2002/TT-BTC ngày 18/9/2002 hướng dẫn sửa đổi, bổ sung một số nội dung của Thông tư số 122/2000/TT-BTC ngày 29/12/2000 hướng dẫn thi hành Nghị định số 79/2000/NĐ-CP ngày 29/12/2000 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT đối với: - Hàng hoá, dịch vụ thuộc đối tượng chịu thuế GTGT mua của cơ sở kinh doanh nộp thuế GTGT theo phương pháp tính trực tiếp trên GTGT có hoá đơn bán hàng (nay là hóa đơn bán hàng thông thường) - Hàng hoá là nông sản, lâm sản, thuỷ sản chưa qua chế biến mua của cơ sở sản xuất không chịu thuế GTGT ở khâu sản xuất sử dụng hoá đơn GTGT. - Hàng hoá là nông, lâm, thuỷ sản chưa qua chế biến; đất, đá, cát, sỏi, các phế liệu mua của người bán không có hoá đơn, có Bảng kê (nay là hóa đơn thu mua hàng nông, lâm, thuỷ sản đối với hàng hóa là nông, lâm, thuỷ sản) - Tiền bồi thường kinh doanh bảo hiểm của nghiệp vụ bảo hiểm thuộc đối tượng chịu thuế GTGT (tính trên giá trị bồi thường bảo hiểm) thuộc trách nhiệm bồi thường của cơ sở kinh doanh bảo hiểm. 2. Đối với hàng hóa chịu thuế TTĐB cơ sở kinh doanh thương mại mua của cơ sở sản xuất để bán ra có hóa đơn bán hàng vẫn áp dụng khấu trừ thuế GTGT đầu vào theo tỷ lệ 1% hướng dẫn tại điểm 1 mục IV Thông tư số 82/2002/TT-BTC (nêu trên). Không áp dụng quy định khấu trừ thuế GTGT đầu vào theo quy định tại điểm này đối với trường hợp cơ sở kinh doanh thương mại mua hàng hóa chịu thuế TTĐB của cơ sở sản xuất để xuất khẩu. 3. Thông tư này có hiệu lực thi hành từ 1/1/2003. Các quy định trái với hướng dẫn tại Thông tư này đều bãi bỏ. Trong quá trình thực hiện nếu có vướng mắc đề nghị các đơn vị phản ánh về Bộ Tài chính để xem xét, giải quyết. Trương Chí Trung (Đã ký)\nBỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 116/2002/TT-BTC Hà Nội, ngày 25 tháng 12 năm 2002 THÔNG TƯ CỦA BỘ TÀI CHÍNH SỐ 116 /2002/TT-BTC NGÀY 25 THÁNG 12 NĂM 2002 HƯỚNG DẪN THI HÀNH NGHỊ ĐỊNH SỐ 108/2002/NĐ-CP NGÀY 25/12/2002 CỦA CHÍNH PHỦ VỀ VIỆC BÃI BỎ QUY ĐỊNH KHẤU TRỪ THUẾ GIÁ TRỊ GIA TĂNG (GTGT) ĐẦU VÀO THEO TỶ LỆ (%) ĐỐI VỚI MỘT SỐ HÀNG HÓA, DỊCH VỤ Căn cứ Luật thuế GTGT số 02/1997/QH9 ngày 10/5/1997; Căn cứ Nghị định số 108/2002/NĐ-CP ngày 25/12/2002 của Chính phủ về việc bãi bỏ quy định khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) đối với một số hàng hóa, dịch vụ. Bộ Tài chính hướng dẫn bãi bỏ quy định khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) đối với một số hàng hóa, dịch vụ như sau: 1. Bãi bỏ việc khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) theo hướng dẫn tại điểm 1 mục IV Thông tư số 82/2002/TT-BTC ngày 18/9/2002 hướng dẫn sửa đổi, bổ sung một số nội dung của Thông tư số 122/2000/TT-BTC ngày 29/12/2000 hướng dẫn thi hành Nghị định số 79/2000/NĐ-CP ngày 29/12/2000 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT đối với: - Hàng hoá, dịch vụ thuộc đối tượng chịu thuế GTGT mua của cơ sở kinh doanh nộp thuế GTGT theo phương pháp tính trực tiếp trên GTGT có hoá đơn bán hàng (nay là hóa đơn bán hàng thông thường) - Hàng hoá là nông sản, lâm sản, thuỷ sản chưa qua chế biến mua của cơ sở sản xuất không chịu thuế GTGT ở khâu sản xuất sử dụng hoá đơn GTGT. - Hàng hoá là nông, lâm, thuỷ sản chưa qua chế biến; đất, đá, cát, sỏi, các phế liệu mua của người bán không có hoá đơn, có Bảng kê (nay là hóa đơn thu mua hàng nông, lâm, thuỷ sản đối với hàng hóa là nông, lâm, thuỷ sản) - Tiền bồi thường kinh doanh bảo hiểm của nghiệp vụ bảo hiểm thuộc đối tượng chịu thuế GTGT (tính trên giá trị bồi thường bảo hiểm) thuộc trách nhiệm bồi thường của cơ sở kinh doanh bảo hiểm. 2. Đối với hàng hóa chịu thuế TTĐB cơ sở kinh doanh thương mại mua của cơ sở sản xuất để bán ra có hóa đơn bán hàng vẫn áp dụng khấu trừ thuế GTGT đầu vào theo tỷ lệ 1% hướng dẫn tại điểm 1 mục IV Thông tư số 82/2002/TT-BTC (nêu trên). Không áp dụng quy định khấu trừ thuế GTGT đầu vào theo quy định tại điểm này đối với trường hợp cơ sở kinh doanh thương mại mua hàng hóa chịu thuế TTĐB của cơ sở sản xuất để xuất khẩu. 3. Thông tư này có hiệu lực thi hành từ 1/1/2003. Các quy định trái với hướng dẫn tại Thông tư này đều bãi bỏ. Trong quá trình thực hiện nếu có vướng mắc đề nghị các đơn vị phản ánh về Bộ Tài chính để xem xét, giải quyết. Trương Chí Trung (Đã ký)\nBỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 116/2002/TT-BTC Hà Nội, ngày 25 tháng 12 năm 2002\nBỘ TÀI CHÍNH ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 116/2002/TT-BTC\nHà Nội, ngày 25 tháng 12 năm 2002\nTHÔNG TƯ\nTHÔNG TƯ\nCỦA BỘ TÀI CHÍNH SỐ 116 /2002/TT-BTC NGÀY 25 THÁNG 12 NĂM 2002 HƯỚNG DẪN THI HÀNH NGHỊ ĐỊNH SỐ 108/2002/NĐ-CP NGÀY 25/12/2002 CỦA CHÍNH PHỦ VỀ VIỆC BÃI BỎ QUY ĐỊNH KHẤU TRỪ THUẾ GIÁ TRỊ GIA TĂNG (GTGT) ĐẦU VÀO THEO TỶ LỆ (%) ĐỐI VỚI MỘT SỐ HÀNG HÓA, DỊCH VỤ\nCăn cứ Luật thuế GTGT số 02/1997/QH9 ngày 10/5/1997; Căn cứ Nghị định số 108/2002/NĐ-CP ngày 25/12/2002 của Chính phủ về việc bãi bỏ quy định khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) đối với một số hàng hóa, dịch vụ. Bộ Tài chính hướng dẫn bãi bỏ quy định khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) đối với một số hàng hóa, dịch vụ như sau:",
+      "children": [
+        {
+          "type": "article",
+          "title": "1. Bãi bỏ việc khấu trừ thuế GTGT đầu vào theo tỷ lệ (%) theo hướng dẫn tại điểm 1 mục IV Thông tư số 82/2002/TT-BTC ngày 18/9/2002 hướng dẫn sửa đổi, bổ sung một số nội dung của Thông tư số 122/2000/TT-BTC ngày 29/12/2000 hướng dẫn thi hành Nghị định số 79/2000/NĐ-CP ngày 29/12/2000 của Chính phủ quy định chi tiết thi hành Luật thuế GTGT đối với:",
+          "html_id": "dieu_1",
+          "content": "- Hàng hoá, dịch vụ thuộc đối tượng chịu thuế GTGT mua của cơ sở kinh doanh nộp thuế GTGT theo phương pháp tính trực tiếp trên GTGT có hoá đơn bán hàng (nay là hóa đơn bán hàng thông thường)\n- Hàng hoá là nông sản, lâm sản, thuỷ sản chưa qua chế biến mua của cơ sở sản xuất không chịu thuế GTGT ở khâu sản xuất sử dụng hoá đơn GTGT.\n- Hàng hoá là nông, lâm, thuỷ sản chưa qua chế biến; đất, đá, cát, sỏi, các phế liệu mua của người bán không có hoá đơn, có Bảng kê (nay là hóa đơn thu mua hàng nông, lâm, thuỷ sản đối với hàng hóa là nông, lâm, thuỷ sản)\n- Tiền bồi thường kinh doanh bảo hiểm của nghiệp vụ bảo hiểm thuộc đối tượng chịu thuế GTGT (tính trên giá trị bồi thường bảo hiểm) thuộc trách nhiệm bồi thường của cơ sở kinh doanh bảo hiểm."
+        },
+        {
+          "type": "article",
+          "title": "2. Đối với hàng hóa chịu thuế TTĐB cơ sở kinh doanh thương mại mua của cơ sở sản xuất để bán ra có hóa đơn bán hàng vẫn áp dụng khấu trừ thuế GTGT đầu vào theo tỷ lệ 1% hướng dẫn tại điểm 1 mục IV Thông tư số 82/2002/TT-BTC (nêu trên).",
+          "html_id": "dieu_2",
+          "content": "Không áp dụng quy định khấu trừ thuế GTGT đầu vào theo quy định tại điểm này đối với trường hợp cơ sở kinh doanh thương mại mua hàng hóa chịu thuế TTĐB của cơ sở sản xuất để xuất khẩu."
+        },
+        {
+          "type": "article",
+          "title": "3. Thông tư này có hiệu lực thi hành từ 1/1/2003. Các quy định trái với hướng dẫn tại Thông tư này đều bãi bỏ. Trong quá trình thực hiện nếu có vướng mắc đề nghị các đơn vị phản ánh về Bộ Tài chính để xem xét, giải quyết.",
+          "html_id": "dieu_3",
+          "content": "Trương Chí Trung (Đã ký)\nTrương Chí Trung\n(Đã ký)"
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

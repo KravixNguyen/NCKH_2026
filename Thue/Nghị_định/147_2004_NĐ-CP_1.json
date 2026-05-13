@@ -1,0 +1,508 @@
+{
+  "document_info": {
+    "title": "Nghị định 147/2004/NĐ-CP Hướng dẫn Pháp lệnh Thuế thu nhập đối với người có thu nhập cao",
+    "so_hieu": "147/2004/NĐ-CP",
+    "loai_van_ban": "Nghị định",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-dinh-147-2004-ND-CP-huong-dan-Phap-lenh-Thue-thu-nhap-doi-voi-nguoi-co-thu-nhap-cao-52270.aspx",
+    "ngay_ban_hanh": "23/07/2004",
+    "noi_ban_hanh": "Chính phủ",
+    "tinh_trang": "Còn hiệu lực",
+    "ngay_hieu_luc": "16/08/2004",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "23/07/2004",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "147/2004/NĐ-CP",
+        "source_item_id": 19375,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=19375",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "16/08/2004",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "147/2004/NĐ-CP",
+        "source_item_id": 19375,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=19375",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 19375,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=19375",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=19375"
+    ],
+    "enriched_at": "2026-02-08T17:29:21.653818"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Nghị định 147/2004/NĐ-CP Hướng dẫn Pháp lệnh Thuế thu nhập đối với người có thu nhập cao",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "CHÍNH PHỦ ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 147/2004/NĐ-CP Hà Nội, ngày 23 tháng 7 năm 2004 NGHỊ ĐỊNH CỦA CHÍNH PHỦ SỐ 147/2004/NĐ-CP NGÀY 23 THÁNG 7 NĂM 2004 QUY ĐỊNH CHI TIẾT THI HÀNH PHÁP LỆNH THUẾ THU NHẬP ĐỐI VỚI NGƯỜI CÓ THU NHẬP CAO CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Căn cứ Pháp lệnh Thuế thu nhập đối với người có thu nhập cao số 35/2001/PL-UBTVQH10 ngày 19 tháng 5 năm 2001 của Uỷ ban Thường vụ Quốc hội; Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Thuế thu nhập đối với người có thu nhập cao số 14/2004/PL-UBTVQH11 ngày 24 tháng 3 năm 2004 của Uỷ ban Thường vụ Quốc hội; Theo đề nghị của Bộ trưởng Bộ Tài chính, NGHỊ ĐỊNH: Chương 1: PHẠM VI ÁP DỤNG Điều 1. Đối tượng phải nộp thuế thu nhập theo quy định tại Điều 1 Pháp lệnh Thuế thu nhập đối với người có thu nhập cao (sau đây gọi tắt là Pháp lệnh Thuế thu nhập) bao gồm: 1. Công dân Việt Nam ở trong nước hoặc đi công tác, lao động ở nước ngoài có thu nhập; 2. Cá nhân là người không mang quốc tịch Việt Nam nhưng định cư không thời hạn tại Việt Nam có thu nhập; 3. Người nước ngoài làm việc tại Việt Nam kể cả người nước ngoài không sinh sống ở Việt Nam nhưng có thu nhập phát sinh tại Việt Nam. Điều 2. Thu nhập chịu thuế bao gồm thu nhập thường xuyên và thu nhập không thường xuyên, trừ các khoản thu nhập quy định tại Điều 4 Nghị định này. 1. Thu nhập thường xuyên gồm: a) Các khoản tiền lương, tiền công, kể cả các khoản thu nhập được chi trả hộ không tính trong tiền lương, tiền công như tiền nhà, điện, nước, riêng tiền nhà tính theo số thực chi trả hộ nhưng không quá 15% tổng thu nhập chịu thuế; các khoản thu nhập khác do tham gia dự án, hiệp hội kinh doanh, hội đồng quản trị doanh nghiệp; các khoản phụ cấp, các khoản thưởng bằng tiền và hiện vật; b) Các khoản thu nhập về tiền bản quyền sử dụng sáng chế, nhãn hiệu, tác phẩm; thu nhập về tiền nhuận bút; thu nhập về dịch vụ khoa học, kỹ thuật; dịch vụ tin học, dịch vụ tư vấn, thiết kế, đào tạo, dịch vụ đại lý; hoa hồng môi giới; c) Các khoản thu nhập ngoài tiền lương, tiền công do tham gia hoạt động sản xuất, kinh doanh, dịch vụ không thuộc đối tượng nộp thuế thu nhập doanh nghiệp như: thu nhập từ hoạt động biểu diễn, tổ chức biểu diễn, trình diễn thời trang, quảng cáo và dịch vụ khác. 2. Thu nhập không thường xuyên gồm: a) Thu nhập về chuyển giao công nghệ, trừ trường hợp biếu, tặng; b) Trúng thưởng xổ số dưới các hình thức, kể cả trúng thưởng khuyến mại. Điều 3. Tạm thời chưa thu thuế thu nhập đối với các khoản thu nhập về lãi tiền gửi ngân hàng, lãi tiền gửi tiết kiệm, lãi mua tín phiếu, trái phiếu, kỳ phiếu, cổ phiếu; thu nhập từ hoạt động đầu tư chứng khoán, chênh lệch mua bán chứng khoán. Điều 4. Các khoản thu nhập thuộc diện không chịu thuế gồm: 1. Các khoản phụ cấp dưới đây do Nhà nước Việt Nam quy định đối với thu nhập phát sinh tại Việt Nam gồm: a) Phụ cấp lưu động; b) Phụ cấp độc hại, nguy hiểm; c) Phụ cấp chức vụ, phụ cấp trách nhiệm đối với cán bộ công chức; d) Phụ cấp khu vực; phụ cấp thu hút; phụ cấp đặc biệt đối với một số đảo xa và vùng biên giới có điều kiện sinh hoạt đặc biệt khó khăn; đ) Phụ cấp thâm niên đối với lực lượng vũ trang, hải quan và cơ yếu; e) Phụ cấp đặc thù đối với một số ngành nghề theo quy định của pháp luật; g) Phụ cấp ưu đãi đối với cán bộ hoạt động cách mạng trước năm 1945; h) Các khoản phụ cấp khác từ ngân sách nhà nước. 2. Các khoản thu nhập khác phát sinh tại Việt Nam gồm: a) Tiền công tác phí; b) Tiền ăn định lượng đối với một số ngành nghề đặc biệt theo chế độ Nhà nước quy định; c) Các khoản trợ cấp xã hội của các đối tượng hưởng chính sách xã hội và các khoản trợ cấp khác từ ngân sách nhà nước; d) Tiền bồi thường bảo hiểm do tham gia bảo hiểm con người và tài sản; đ) Trợ cấp thôi việc, trợ cấp mất việc làm theo chế độ Nhà nước quy định; e) Trợ cấp điều động về cơ sở sản xuất kinh doanh bao gồm cả trợ cấp chuyển vùng một lần; g) Tiền thưởng về cải tiến kỹ thuật, sáng chế phát minh, các giải thưởng quốc tế, các giải thưởng quốc gia do Nhà nước Việt Nam tổ chức; h) Tiền thưởng kèm theo các danh hiệu được Nhà nước phong tặng như: Giáo sư, Nhà giáo Nhân dân, Anh hùng Lao động, Anh hùng Lực lượng vũ trang nhân dân và các danh hiệu khác được Nhà nước phong tặng; tiền thưởng hoặc chế độ đãi ngộ khác từ ngân sách nhà nước; i) Tiền nộp bảo hiểm xã hội, bảo hiểm y tế từ tiền lương, tiền công của người lao động. 3. Thu nhập của chủ hộ kinh doanh cá thể thuộc diện chịu thuế thu nhập doanh nghiệp. Chương 2: CĂN CỨ TÍNH THUẾ VÀ BIỂU THUẾ Điều 5. Căn cứ tính thuế là thu nhập chịu thuế và thuế suất. Điều 6. Thu nhập chịu thuế. 1. Thu nhập thường xuyên chịu thuế: a) Đối với công dân Việt Nam: Đối với công dân Việt Nam và cá nhân khác định cư tại Việt Nam: thu nhập thường xuyên chịu thuế là tổng số tiền thu được của từng cá nhân bình quân tháng trong năm trên 5 triệu đồng. Riêng đối với ca sĩ, nghệ sĩ xiếc, múa, cầu thủ bóng đá, vận động viên chuyên nghiệp được trừ 25% thu nhập khi xác định thu nhập chịu thuế; Đối với công dân Việt Nam vừa có thời gian làm việc ở trong nước, vừa có thời gian làm việc ở nước ngoài thì thu nhập chịu thuế bình quân tháng được xác định bằng tổng thu nhập phát sinh ở trong nước và ở nước ngoài chia cho 12 tháng. b) Đối với người nước ngoài và công dân Việt Nam lao động, công tác ở nước ngoài: Đối với người nước ngoài cư trú tại Việt Nam và công dân Việt Nam lao động, công tác ở nước ngoài, thu nhập thường xuyên chịu thuế là tổng số thu nhập phát sinh tại Việt Nam và thu nhập phát sinh ở nước ngoài, tính bình quân tháng trong năm trên 8 triệu đồng. Trường hợp kê khai thu nhập bình quân tháng ở nước ngoài thấp hơn ở Việt Nam mà không chứng minh được, thì căn cứ vào thu nhập bình quân tháng ở Việt Nam để tính cho thời gian ở nước ngoài. Tháng tính thuế quy ước là 30 ngày. Đối với người nước ngoài không cư trú tại Việt Nam thì thu nhập chịu thuế là tổng số thu nhập phát sinh tại Việt Nam, được chi trả cho công việc tiến hành tại Việt Nam, không phân biệt nơi nhận thu nhập ở Việt Nam hay ở nước ngoài. Người nước ngoài được coi là cư trú tại Việt Nam nếu ở tại Việt Nam từ 183 ngày trở lên tính cho 12 tháng kể từ khi đến Việt Nam; được coi là không cư trú tại Việt Nam nếu ở tại Việt Nam dưới 183 ngày. 2. Thu nhập không thường xuyên chịu thuế: a) Đối với thu nhập về chuyển giao công nghệ là khoản thu nhập có giá trị trên 15 triệu đồng tính theo trị giá từng hợp đồng, không phân biệt số lần chi trả; b) Đối với thu nhập về trúng thưởng xổ số dưới các hình thức, kể cả trúng thưởng khuyến mại là khoản thu nhập có giá trị trên 15 triệu đồng tính cho từng lần trúng thưởng và nhận giải thưởng. Điều 7. Thuế suất 1. Thuế suất đối với thu nhập thường xuyên: a) Đối với công dân Việt Nam ở trong nước và cá nhân khác định cư tại Việt Nam áp dụng Biểu thuế lũy tiến từng phần, như sau: Đơn vị tính: 1.000 đồng Bậc Thu nhập bình quân tháng/người Thuế suất (%) 1 Đến 5.000 0 2 Trên 5.000 đến 15.000 10 3 Trên 15.000 đến 25.000 20 4 Trên 25.000 đến 40.000 30 5 Trên 40.000 40 b) Đối với người nước ngoài cư trú tại Việt Nam và công dân Việt Nam lao động, công tác ở nước ngoài áp dụng Biểu thuế lũy tiến từng phần, như sau: Đơn vị tính: 1.000 đồng Bậc Thu nhập bình quân tháng/người Thuế suất (%) 1 Đến 8.000 0 2 Trên 8.000 đến 20.000 10 3 Trên 20.000 đến 50.000 20 4 Trên 50.000 đến 80.000 30 5 Trên 80.000 40 c) Đối với người nước ngoài không cư trú tại Việt Nam, áp dụng thuế suất 25% trên tổng thu nhập chịu thuế. d) Đối với công dân Việt Nam nếu trong năm tính thuế vừa có thời gian ở trong nước, vừa có thời gian ở nước ngoài thì thu nhập bình quân tháng đối với thời gian ở trong nước áp dụng Biểu thuế quy định tại điểm a khoản 1 Điều này, đối với thời gian ở nước ngoài áp dụng Biểu thuế quy định tại điểm b khoản 1 Điều này. 2. Thuế suất đối với thu nhập không thường xuyên được xác định trên tổng thu nhập chịu thuế: a) Thuế suất 5% đối với thu nhập về chuyển giao công nghệ; b) Thuế suất 10% đối với thu nhập về trúng thưởng xổ số, trúng thưởng khuyến mại. Điều 8. Các khoản thu nhập bằng ngoại tệ phải quy đổi ra đồng Việt Nam theo tỷ giá giao dịch bình quân trên thị trường ngoại tệ liên ngân hàng do Ngân hàng Nhà nước công bố tại thời điểm phát sinh thu nhập bằng ngoại tệ để tính thu nhập chịu thuế. Thu nhập bằng hiện vật được tính theo giá thị trường tại thời điểm phát sinh thu nhập. Chương 3: KÊ KHAI, NỘP THUẾ VÀ QUYẾT TOÁN THUẾ Điều 9. Tổ chức, cá nhân chi trả thu nhập hoặc cơ quan được uỷ quyền chi trả thu nhập (gọi tắt là cơ quan chi trả thu nhập) thực hiện đăng ký, kê khai, nộp thuế, quyết toán thuế thu nhập theo hướng dẫn của cơ quan Thuế. Điều 10. Việc kê khai, nộp thuế thu nhập theo nguyên tắc khấu trừ tại nguồn. Cơ quan chi trả thu nhập có nghĩa vụ khấu trừ tiền thuế trước khi chi trả thu nhập cho đối tượng nộp thuế để nộp thay tiền thuế vào ngân sách nhà nước. Điều 11. Cá nhân có thu nhập chịu thuế có trách nhiệm kê khai, nộp thuế đầy đủ, đúng thời hạn; hàng năm thực hiện quyết toán thuế đối với thu nhập thường xuyên theo quy định của Bộ Tài chính. Điều 12. Cơ quan chi trả thu nhập có trách nhiệm, nghĩa vụ và quyền lợi: 1. Đăng ký, kê khai, khấu trừ và nộp thuế đầy đủ, đúng thời hạn vào ngân sách nhà nước; lập bảng tổng hợp kê khai, tính thuế và chuyển cho cơ quan Thuế danh sách những đối tượng phải nộp thuế thu nhập; 2. Hướng dẫn đối tượng nộp thuế nhận tờ khai, kê khai nộp thuế và quyết toán thuế thu nhập với cơ quan Thuế; 3. Lưu giữ sổ sách, chứng từ có liên quan đến việc kê khai, tính thuế và nộp thuế thu nhập, thực hiện chế độ báo cáo định kỳ, báo cáo quyết toán thuế với cơ quan Thuế; 4. Tính thuế, khấu trừ tiền thuế, tính số tiền thù lao được hưởng và nộp thuế vào ngân sách nhà nước; 5. Cấp biên lai thuế thu nhập cho cá nhân phải nộp thuế, quản lý, sử dụng và quyết toán biên lai thuế theo chế độ quy định; 6. Cơ quan chi trả thu nhập thực hiện khấu trừ tiền thuế được hưởng khoản tiền thù lao 0,5% tính trên số tiền thuế đối với thu nhập thường xuyên, 1% tính trên số tiền thuế đối với thu nhập không thường xuyên trước khi nộp vào ngân sách nhà nước. Điều 13. Các tổ chức quản lý, chi trả thu nhập cho người nước ngoài có trách nhiệm hướng dẫn, hoàn tất các thủ tục nộp thuế thu nhập trước khi làm thủ tục xuất cảnh cho người nước ngoài. Người nước ngoài thuộc đối tượng nộp thuế thu nhập trước khi rời khỏi Việt Nam phải xuất trình biên lai nộp thuế thu nhập. Điều 14. Các cơ quan gồm: cơ quan quản lý xuất nhập cảnh, cơ quan cấp giấy phép lao động cho người nước ngoài, cơ quan quản lý lao động và các cơ quan hữu quan khác có trách nhiệm cung cấp cho cơ quan Thuế các thông tin liên quan đến thu nhập chịu thuế, đối tượng nộp thuế khi cơ quan Thuế có yêu cầu. Chương 4: MIỄN, GIẢM THUẾ Điều 15. Xét giảm thuế, miễn thuế thu nhập đối với: 1. Trường hợp đối tượng nộp thuế bị thiên tai, địch hoạ, tai nạn làm thiệt hại đến tài sản, thu nhập và đời sống; mức xét miễn, giảm thuế tương ứng với mức độ thiệt hại nhưng không vượt quá số thuế phải nộp; 2. Trường hợp đặc biệt, nếu việc nộp thuế của cá nhân làm ảnh hưởng đến lợi ích kinh tế, chính trị, xã hội của quốc gia, Bộ Tài chính trình Thủ tướng Chính phủ quyết định miễn, giảm thuế đối với từng trường hợp cụ thể. Bộ Tài chính quy định thủ tục xét miễn, giảm thuế thu nhập quy định tại Điều này. Chương 5: XỬ LÝ VI PHẠM VÀ KHEN THƯỞNG Điều 16. Đối tượng nộp thuế, cán bộ thuế và các tổ chức, cá nhân khác vi phạm pháp luật về thuế thu nhập đối với người có thu nhập cao thì tuỳ theo hành vi và mức độ vi phạm mà bị xử lý theo quy định tại các Điều 21, 23 và Điều 24 Pháp lệnh Thuế thu nhập số 35/2001/PL-UBTVQH10 ngày 19 tháng 5 năm 2001 của Uỷ ban Thường vụ Quốc hội. Điều 17. Cơ quan Thuế, cán bộ thuế hoàn thành tốt nhiệm vụ được giao; người có công phát hiện các vụ vi phạm pháp luật về thuế thu nhập đối với người có thu nhập cao được khen thưởng theo quy định chung của Chính phủ. Chương 6: KHIẾU NẠI, THỜI HIỆU Điều 18. Tổ chức, cá nhân có quyền khiếu nại việc thi hành pháp luật về thuế thu nhập đối với người có thu nhập cao không đúng đối với tổ chức, cá nhân mình. Đơn khiếu nại phải được gửi đến cơ quan Thuế trực tiếp quản lý hoặc quyết định xử lý trong thời hạn 30 ngày, kể từ ngày nhận được thông báo khấu trừ, thông báo thuế, lệnh thu hoặc quyết định xử lý. Trong khi đợi giải quyết, người khiếu nại vẫn phải nộp đủ và đúng thời hạn số tiền thuế, tiền phạt đã được thông báo. Cơ quan nhận đơn khiếu nại có trách nhiệm xem xét, giải quyết trong thời hạn 15 ngày, kể từ ngày nhận đơn; đối với những vụ phức tạp, có thể kéo dài thời hạn nhưng không quá 30 ngày, kể từ ngày nhận đơn; nếu vụ việc không thuộc thẩm quyền giải quyết của mình thì phải chuyển hồ sơ hoặc báo cáo cơ quan có thẩm quyền giải quyết và thông báo cho người khiếu nại biết trong thời hạn 10 ngày, kể từ ngày nhận đơn. Điều 19. Trong trường hợp người khiếu nại không đồng ý với quyết định giải quyết khiếu nại của cơ quan nhận đơn hoặc quá thời hạn quy định tại Điều 18 của Nghị định này mà cơ quan nhận đơn chưa giải quyết thì người khiếu nại có quyền khiếu nại lên cơ quan cấp trên trực tiếp của cơ quan nhận đơn. Điều 20. Cơ quan Thuế có trách nhiệm thoái trả tiền thuế hoặc tiền phạt thu không đúng quy định và trả tiền bồi thường (nếu có) trong thời hạn 15 ngày, kể từ ngày nhận được quyết định xử lý của cấp trên hoặc cơ quan có thẩm quyền theo quy định của pháp luật. Điều 21. Trong trường hợp phát hiện và kết luận có sự khai man trốn thuế hoặc nhầm lẫn về thuế, cơ quan Thuế có trách nhiệm truy thu tiền thuế, tiền phạt hoặc hoàn trả tiền thuế trong thời hạn 5 năm trở về trước, kể từ ngày kiểm tra phát hiện có sự khai man trốn thuế hoặc nhầm lẫn về thuế. Trường hợp cá nhân không đăng ký, kê khai, nộp thuế thì thời hạn truy thu tiền thuế, tiền phạt được tính kể từ khi có thu nhập chịu thuế. Chương 7: ĐIỀU KHOẢN THI HÀNH Điều 22. Trường hợp Điều ước quốc tế mà Việt Nam ký kết hoặc gia nhập có quy định về việc nộp thuế thu nhập khác với Nghị định này thì áp dụng theo Điều ước quốc tế đó. Điều 23. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định số 78/2001/NĐ-CP ngày 23 tháng 10 năm 2001 của Chính phủ quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao. Việc kê khai, tính thuế thu nhập trước ngày 01 tháng 7 năm 2004 thực hiện theo quy định tại Nghị định số 78/2001/NĐ-CP ngày 23 tháng 10 năm 2001 của Chính phủ; từ ngày 01 tháng 7 năm 2004 trở đi áp dụng theo quy định tại Nghị định này. Điều 24. Bộ trưởng Bộ Tài chính có trách nhiệm tổ chức thực hiện, kiểm tra công tác thuế thu nhập trong phạm vi cả nước; giải quyết các khiếu nại, kiến nghị về thuế thu nhập thuộc thẩm quyền của mình. Điều 25. Bộ Tài chính hướng dẫn thi hành Nghị định này. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này. Phan Văn Khải (Đã ký)",
+          "html_id": "loai_1",
+          "content": "CHÍNH PHỦ ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 147/2004/NĐ-CP Hà Nội, ngày 23 tháng 7 năm 2004\nCHÍNH PHỦ ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 147/2004/NĐ-CP\nHà Nội, ngày 23 tháng 7 năm 2004\nNGHỊ ĐỊNH\nNGHỊ ĐỊNH\nCỦA CHÍNH PHỦ SỐ 147/2004/NĐ-CP NGÀY 23 THÁNG 7 NĂM 2004 QUY ĐỊNH CHI TIẾT THI HÀNH PHÁP LỆNH THUẾ THU NHẬP ĐỐI VỚI NGƯỜI CÓ THU NHẬP CAO\nCHÍNH PHỦ\nCHÍNH PHỦ\nCăn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Căn cứ Pháp lệnh Thuế thu nhập đối với người có thu nhập cao số 35/2001/PL-UBTVQH10 ngày 19 tháng 5 năm 2001 của Uỷ ban Thường vụ Quốc hội; Pháp lệnh sửa đổi, bổ sung một số điều của Pháp lệnh Thuế thu nhập đối với người có thu nhập cao số 14/2004/PL-UBTVQH11 ngày 24 tháng 3 năm 2004 của Uỷ ban Thường vụ Quốc hội; Theo đề nghị của Bộ trưởng Bộ Tài chính,\nNGHỊ ĐỊNH:\nNGHỊ ĐỊNH:"
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 1:",
+          "html_id": "chuong_1",
+          "content": "PHẠM VI ÁP DỤNG\nPHẠM VI ÁP DỤNG",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 1. Đối tượng phải nộp thuế thu nhập theo quy định tại Điều 1 Pháp lệnh Thuế thu nhập đối với người có thu nhập cao (sau đây gọi tắt là Pháp lệnh Thuế thu nhập) bao gồm:",
+              "html_id": "dieu_1",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Công dân Việt Nam ở trong nước hoặc đi công tác, lao động ở nước ngoài có thu nhập;"
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Cá nhân là người không mang quốc tịch Việt Nam nhưng định cư không thời hạn tại Việt Nam có thu nhập;"
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Người nước ngoài làm việc tại Việt Nam kể cả người nước ngoài không sinh sống ở Việt Nam nhưng có thu nhập phát sinh tại Việt Nam."
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 2. Thu nhập chịu thuế bao gồm thu nhập thường xuyên và thu nhập không thường xuyên, trừ các khoản thu nhập quy định tại Điều 4 Nghị định này.",
+              "html_id": "dieu_2",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1. Thu nhập thường xuyên gồm:",
+                  "html_id": "khoan_hd1",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Các khoản tiền lương, tiền công, kể cả các khoản thu nhập được chi trả hộ không tính trong tiền lương, tiền công như tiền nhà, điện, nước, riêng tiền nhà tính theo số thực chi trả hộ nhưng không quá 15% tổng thu nhập chịu thuế; các khoản thu nhập khác do tham gia dự án, hiệp hội kinh doanh, hội đồng quản trị doanh nghiệp; các khoản phụ cấp, các khoản thưởng bằng tiền và hiện vật;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Các khoản thu nhập về tiền bản quyền sử dụng sáng chế, nhãn hiệu, tác phẩm; thu nhập về tiền nhuận bút; thu nhập về dịch vụ khoa học, kỹ thuật; dịch vụ tin học, dịch vụ tư vấn, thiết kế, đào tạo, dịch vụ đại lý; hoa hồng môi giới;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Các khoản thu nhập ngoài tiền lương, tiền công do tham gia hoạt động sản xuất, kinh doanh, dịch vụ không thuộc đối tượng nộp thuế thu nhập doanh nghiệp như: thu nhập từ hoạt động biểu diễn, tổ chức biểu diễn, trình diễn thời trang, quảng cáo và dịch vụ khác."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "2. Thu nhập không thường xuyên gồm:",
+                  "html_id": "khoan_hd2",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Thu nhập về chuyển giao công nghệ, trừ trường hợp biếu, tặng;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Trúng thưởng xổ số dưới các hình thức, kể cả trúng thưởng khuyến mại."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 3. Tạm thời chưa thu thuế thu nhập đối với các khoản thu nhập về lãi tiền gửi ngân hàng, lãi tiền gửi tiết kiệm, lãi mua tín phiếu, trái phiếu, kỳ phiếu, cổ phiếu; thu nhập từ hoạt động đầu tư chứng khoán, chênh lệch mua bán chứng khoán.",
+              "html_id": "dieu_3"
+            },
+            {
+              "type": "article",
+              "title": "Điều 4. Các khoản thu nhập thuộc diện không chịu thuế gồm:",
+              "html_id": "dieu_4",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Các khoản phụ cấp dưới đây do Nhà nước Việt Nam quy định đối với thu nhập phát sinh tại Việt Nam gồm:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Phụ cấp lưu động;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Phụ cấp độc hại, nguy hiểm;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Phụ cấp chức vụ, phụ cấp trách nhiệm đối với cán bộ công chức;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "d) Phụ cấp khu vực; phụ cấp thu hút; phụ cấp đặc biệt đối với một số đảo xa và vùng biên giới có điều kiện sinh hoạt đặc biệt khó khăn;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "đ) Phụ cấp thâm niên đối với lực lượng vũ trang, hải quan và cơ yếu;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "e) Phụ cấp đặc thù đối với một số ngành nghề theo quy định của pháp luật;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "g) Phụ cấp ưu đãi đối với cán bộ hoạt động cách mạng trước năm 1945;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "h) Các khoản phụ cấp khác từ ngân sách nhà nước."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Các khoản thu nhập khác phát sinh tại Việt Nam gồm:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Tiền công tác phí;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Tiền ăn định lượng đối với một số ngành nghề đặc biệt theo chế độ Nhà nước quy định;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Các khoản trợ cấp xã hội của các đối tượng hưởng chính sách xã hội và các khoản trợ cấp khác từ ngân sách nhà nước;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "d) Tiền bồi thường bảo hiểm do tham gia bảo hiểm con người và tài sản;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "đ) Trợ cấp thôi việc, trợ cấp mất việc làm theo chế độ Nhà nước quy định;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "e) Trợ cấp điều động về cơ sở sản xuất kinh doanh bao gồm cả trợ cấp chuyển vùng một lần;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "g) Tiền thưởng về cải tiến kỹ thuật, sáng chế phát minh, các giải thưởng quốc tế, các giải thưởng quốc gia do Nhà nước Việt Nam tổ chức;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "h) Tiền thưởng kèm theo các danh hiệu được Nhà nước phong tặng như: Giáo sư, Nhà giáo Nhân dân, Anh hùng Lao động, Anh hùng Lực lượng vũ trang nhân dân và các danh hiệu khác được Nhà nước phong tặng; tiền thưởng hoặc chế độ đãi ngộ khác từ ngân sách nhà nước;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "i) Tiền nộp bảo hiểm xã hội, bảo hiểm y tế từ tiền lương, tiền công của người lao động."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Thu nhập của chủ hộ kinh doanh cá thể thuộc diện chịu thuế thu nhập doanh nghiệp."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 2:",
+          "html_id": "chuong_2",
+          "content": "CĂN CỨ TÍNH THUẾ VÀ BIỂU THUẾ\nCĂN CỨ TÍNH THUẾ VÀ BIỂU THUẾ",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 5. Căn cứ tính thuế là thu nhập chịu thuế và thuế suất.",
+              "html_id": "dieu_5"
+            },
+            {
+              "type": "article",
+              "title": "Điều 6. Thu nhập chịu thuế.",
+              "html_id": "dieu_6",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1. Thu nhập thường xuyên chịu thuế:",
+                  "html_id": "khoan_hd3",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Đối với công dân Việt Nam:",
+                      "content": "Đối với công dân Việt Nam và cá nhân khác định cư tại Việt Nam: thu nhập thường xuyên chịu thuế là tổng số tiền thu được của từng cá nhân bình quân tháng trong năm trên 5 triệu đồng. Riêng đối với ca sĩ, nghệ sĩ xiếc, múa, cầu thủ bóng đá, vận động viên chuyên nghiệp được trừ 25% thu nhập khi xác định thu nhập chịu thuế;\nĐối với công dân Việt Nam vừa có thời gian làm việc ở trong nước, vừa có thời gian làm việc ở nước ngoài thì thu nhập chịu thuế bình quân tháng được xác định bằng tổng thu nhập phát sinh ở trong nước và ở nước ngoài chia cho 12 tháng."
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Đối với người nước ngoài và công dân Việt Nam lao động, công tác ở nước ngoài:",
+                      "content": "Đối với người nước ngoài cư trú tại Việt Nam và công dân Việt Nam lao động, công tác ở nước ngoài, thu nhập thường xuyên chịu thuế là tổng số thu nhập phát sinh tại Việt Nam và thu nhập phát sinh ở nước ngoài, tính bình quân tháng trong năm trên 8 triệu đồng.\nTrường hợp kê khai thu nhập bình quân tháng ở nước ngoài thấp hơn ở Việt Nam mà không chứng minh được, thì căn cứ vào thu nhập bình quân tháng ở Việt Nam để tính cho thời gian ở nước ngoài. Tháng tính thuế quy ước là 30 ngày.\nĐối với người nước ngoài không cư trú tại Việt Nam thì thu nhập chịu thuế là tổng số thu nhập phát sinh tại Việt Nam, được chi trả cho công việc tiến hành tại Việt Nam, không phân biệt nơi nhận thu nhập ở Việt Nam hay ở nước ngoài.\nNgười nước ngoài được coi là cư trú tại Việt Nam nếu ở tại Việt Nam từ 183 ngày trở lên tính cho 12 tháng kể từ khi đến Việt Nam; được coi là không cư trú tại Việt Nam nếu ở tại Việt Nam dưới 183 ngày."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Thu nhập không thường xuyên chịu thuế:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Đối với thu nhập về chuyển giao công nghệ là khoản thu nhập có giá trị trên 15 triệu đồng tính theo trị giá từng hợp đồng, không phân biệt số lần chi trả;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Đối với thu nhập về trúng thưởng xổ số dưới các hình thức, kể cả trúng thưởng khuyến mại là khoản thu nhập có giá trị trên 15 triệu đồng tính cho từng lần trúng thưởng và nhận giải thưởng."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 7. Thuế suất",
+              "html_id": "dieu_7",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1. Thuế suất đối với thu nhập thường xuyên:",
+                  "html_id": "khoan_hd5",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Đối với công dân Việt Nam ở trong nước và cá nhân khác định cư tại Việt Nam áp dụng Biểu thuế lũy tiến từng phần, như sau:",
+                      "content": "Đơn vị tính: 1.000 đồng\nBậc Thu nhập bình quân tháng/người Thuế suất (%) 1 Đến 5.000 0 2 Trên 5.000 đến 15.000 10 3 Trên 15.000 đến 25.000 20 4 Trên 25.000 đến 40.000 30 5 Trên 40.000 40\nBậc\nThu nhập bình quân tháng/người\nThuế suất (%)\n1\nĐến 5.000\n0\n2\nTrên 5.000 đến 15.000\n10\n3\nTrên 15.000 đến 25.000\n20\n4\nTrên 25.000 đến 40.000\n30\n5\nTrên 40.000\n40"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Đối với người nước ngoài cư trú tại Việt Nam và công dân Việt Nam lao động, công tác ở nước ngoài áp dụng Biểu thuế lũy tiến từng phần, như sau:",
+                      "content": "Đơn vị tính: 1.000 đồng\nBậc Thu nhập bình quân tháng/người Thuế suất (%) 1 Đến 8.000 0 2 Trên 8.000 đến 20.000 10 3 Trên 20.000 đến 50.000 20 4 Trên 50.000 đến 80.000 30 5 Trên 80.000 40\nBậc\nThu nhập bình quân tháng/người\nThuế suất (%)\n1\nĐến 8.000\n0\n2\nTrên 8.000 đến 20.000\n10\n3\nTrên 20.000 đến 50.000\n20\n4\nTrên 50.000 đến 80.000\n30\n5\nTrên 80.000\n40"
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Đối với người nước ngoài không cư trú tại Việt Nam, áp dụng thuế suất 25% trên tổng thu nhập chịu thuế."
+                    },
+                    {
+                      "type": "point",
+                      "title": "d) Đối với công dân Việt Nam nếu trong năm tính thuế vừa có thời gian ở trong nước, vừa có thời gian ở nước ngoài thì thu nhập bình quân tháng đối với thời gian ở trong nước áp dụng Biểu thuế quy định tại điểm a khoản 1 Điều này, đối với thời gian ở nước ngoài áp dụng Biểu thuế quy định tại điểm b khoản 1 Điều này."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Thuế suất đối với thu nhập không thường xuyên được xác định trên tổng thu nhập chịu thuế:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Thuế suất 5% đối với thu nhập về chuyển giao công nghệ;"
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Thuế suất 10% đối với thu nhập về trúng thưởng xổ số, trúng thưởng khuyến mại."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 8. Các khoản thu nhập bằng ngoại tệ phải quy đổi ra đồng Việt Nam theo tỷ giá giao dịch bình quân trên thị trường ngoại tệ liên ngân hàng do Ngân hàng Nhà nước công bố tại thời điểm phát sinh thu nhập bằng ngoại tệ để tính thu nhập chịu thuế. Thu nhập bằng hiện vật được tính theo giá thị trường tại thời điểm phát sinh thu nhập.",
+              "html_id": "dieu_8"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 3:",
+          "html_id": "chuong_3",
+          "content": "KÊ KHAI, NỘP THUẾ VÀ QUYẾT TOÁN THUẾ\nKÊ KHAI, NỘP THUẾ VÀ QUYẾT TOÁN THUẾ",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 9. Tổ chức, cá nhân chi trả thu nhập hoặc cơ quan được uỷ quyền chi trả thu nhập (gọi tắt là cơ quan chi trả thu nhập) thực hiện đăng ký, kê khai, nộp thuế, quyết toán thuế thu nhập theo hướng dẫn của cơ quan Thuế.",
+              "html_id": "dieu_9"
+            },
+            {
+              "type": "article",
+              "title": "Điều 10. Việc kê khai, nộp thuế thu nhập theo nguyên tắc khấu trừ tại nguồn. Cơ quan chi trả thu nhập có nghĩa vụ khấu trừ tiền thuế trước khi chi trả thu nhập cho đối tượng nộp thuế để nộp thay tiền thuế vào ngân sách nhà nước.",
+              "html_id": "dieu_10"
+            },
+            {
+              "type": "article",
+              "title": "Điều 11. Cá nhân có thu nhập chịu thuế có trách nhiệm kê khai, nộp thuế đầy đủ, đúng thời hạn; hàng năm thực hiện quyết toán thuế đối với thu nhập thường xuyên theo quy định của Bộ Tài chính.",
+              "html_id": "dieu_11"
+            },
+            {
+              "type": "article",
+              "title": "Điều 12. Cơ quan chi trả thu nhập có trách nhiệm, nghĩa vụ và quyền lợi:",
+              "html_id": "dieu_12",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Đăng ký, kê khai, khấu trừ và nộp thuế đầy đủ, đúng thời hạn vào ngân sách nhà nước; lập bảng tổng hợp kê khai, tính thuế và chuyển cho cơ quan Thuế danh sách những đối tượng phải nộp thuế thu nhập;"
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Hướng dẫn đối tượng nộp thuế nhận tờ khai, kê khai nộp thuế và quyết toán thuế thu nhập với cơ quan Thuế;"
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Lưu giữ sổ sách, chứng từ có liên quan đến việc kê khai, tính thuế và nộp thuế thu nhập, thực hiện chế độ báo cáo định kỳ, báo cáo quyết toán thuế với cơ quan Thuế;"
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Tính thuế, khấu trừ tiền thuế, tính số tiền thù lao được hưởng và nộp thuế vào ngân sách nhà nước;"
+                },
+                {
+                  "type": "clause",
+                  "title": "5",
+                  "content": "Cấp biên lai thuế thu nhập cho cá nhân phải nộp thuế, quản lý, sử dụng và quyết toán biên lai thuế theo chế độ quy định;"
+                },
+                {
+                  "type": "clause",
+                  "title": "6",
+                  "content": "Cơ quan chi trả thu nhập thực hiện khấu trừ tiền thuế được hưởng khoản tiền thù lao 0,5% tính trên số tiền thuế đối với thu nhập thường xuyên, 1% tính trên số tiền thuế đối với thu nhập không thường xuyên trước khi nộp vào ngân sách nhà nước."
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "Điều 13. Các tổ chức quản lý, chi trả thu nhập cho người nước ngoài có trách nhiệm hướng dẫn, hoàn tất các thủ tục nộp thuế thu nhập trước khi làm thủ tục xuất cảnh cho người nước ngoài.",
+              "html_id": "dieu_13",
+              "content": "Người nước ngoài thuộc đối tượng nộp thuế thu nhập trước khi rời khỏi Việt Nam phải xuất trình biên lai nộp thuế thu nhập."
+            },
+            {
+              "type": "article",
+              "title": "Điều 14. Các cơ quan gồm: cơ quan quản lý xuất nhập cảnh, cơ quan cấp giấy phép lao động cho người nước ngoài, cơ quan quản lý lao động và các cơ quan hữu quan khác có trách nhiệm cung cấp cho cơ quan Thuế các thông tin liên quan đến thu nhập chịu thuế, đối tượng nộp thuế khi cơ quan Thuế có yêu cầu.",
+              "html_id": "dieu_14"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 4:",
+          "html_id": "chuong_4",
+          "content": "MIỄN, GIẢM THUẾ\nMIỄN, GIẢM THUẾ",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 15. Xét giảm thuế, miễn thuế thu nhập đối với:",
+              "html_id": "dieu_15",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Trường hợp đối tượng nộp thuế bị thiên tai, địch hoạ, tai nạn làm thiệt hại đến tài sản, thu nhập và đời sống; mức xét miễn, giảm thuế tương ứng với mức độ thiệt hại nhưng không vượt quá số thuế phải nộp;"
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Trường hợp đặc biệt, nếu việc nộp thuế của cá nhân làm ảnh hưởng đến lợi ích kinh tế, chính trị, xã hội của quốc gia, Bộ Tài chính trình Thủ tướng Chính phủ quyết định miễn, giảm thuế đối với từng trường hợp cụ thể.\nBộ Tài chính quy định thủ tục xét miễn, giảm thuế thu nhập quy định tại Điều này."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 5:",
+          "html_id": "chuong_5",
+          "content": "XỬ LÝ VI PHẠM VÀ KHEN THƯỞNG\nXỬ LÝ VI PHẠM VÀ KHEN THƯỞNG",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 16. Đối tượng nộp thuế, cán bộ thuế và các tổ chức, cá nhân khác vi phạm pháp luật về thuế thu nhập đối với người có thu nhập cao thì tuỳ theo hành vi và mức độ vi phạm mà bị xử lý theo quy định tại các Điều 21, 23 và Điều 24 Pháp lệnh Thuế thu nhập số 35/2001/PL-UBTVQH10 ngày 19 tháng 5 năm 2001 của Uỷ ban Thường vụ Quốc hội.",
+              "html_id": "dieu_16"
+            },
+            {
+              "type": "article",
+              "title": "Điều 17. Cơ quan Thuế, cán bộ thuế hoàn thành tốt nhiệm vụ được giao; người có công phát hiện các vụ vi phạm pháp luật về thuế thu nhập đối với người có thu nhập cao được khen thưởng theo quy định chung của Chính phủ.",
+              "html_id": "dieu_17"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 6:",
+          "html_id": "chuong_6",
+          "content": "KHIẾU NẠI, THỜI HIỆU\nKHIẾU NẠI, THỜI HIỆU",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 18. Tổ chức, cá nhân có quyền khiếu nại việc thi hành pháp luật về thuế thu nhập đối với người có thu nhập cao không đúng đối với tổ chức, cá nhân mình.",
+              "html_id": "dieu_18",
+              "content": "Đơn khiếu nại phải được gửi đến cơ quan Thuế trực tiếp quản lý hoặc quyết định xử lý trong thời hạn 30 ngày, kể từ ngày nhận được thông báo khấu trừ, thông báo thuế, lệnh thu hoặc quyết định xử lý.\nTrong khi đợi giải quyết, người khiếu nại vẫn phải nộp đủ và đúng thời hạn số tiền thuế, tiền phạt đã được thông báo.\nCơ quan nhận đơn khiếu nại có trách nhiệm xem xét, giải quyết trong thời hạn 15 ngày, kể từ ngày nhận đơn; đối với những vụ phức tạp, có thể kéo dài thời hạn nhưng không quá 30 ngày, kể từ ngày nhận đơn; nếu vụ việc không thuộc thẩm quyền giải quyết của mình thì phải chuyển hồ sơ hoặc báo cáo cơ quan có thẩm quyền giải quyết và thông báo cho người khiếu nại biết trong thời hạn 10 ngày, kể từ ngày nhận đơn."
+            },
+            {
+              "type": "article",
+              "title": "Điều 19. Trong trường hợp người khiếu nại không đồng ý với quyết định giải quyết khiếu nại của cơ quan nhận đơn hoặc quá thời hạn quy định tại Điều 18 của Nghị định này mà cơ quan nhận đơn chưa giải quyết thì người khiếu nại có quyền khiếu nại lên cơ quan cấp trên trực tiếp của cơ quan nhận đơn.",
+              "html_id": "dieu_19"
+            },
+            {
+              "type": "article",
+              "title": "Điều 20. Cơ quan Thuế có trách nhiệm thoái trả tiền thuế hoặc tiền phạt thu không đúng quy định và trả tiền bồi thường (nếu có) trong thời hạn 15 ngày, kể từ ngày nhận được quyết định xử lý của cấp trên hoặc cơ quan có thẩm quyền theo quy định của pháp luật.",
+              "html_id": "dieu_20"
+            },
+            {
+              "type": "article",
+              "title": "Điều 21. Trong trường hợp phát hiện và kết luận có sự khai man trốn thuế hoặc nhầm lẫn về thuế, cơ quan Thuế có trách nhiệm truy thu tiền thuế, tiền phạt hoặc hoàn trả tiền thuế trong thời hạn 5 năm trở về trước, kể từ ngày kiểm tra phát hiện có sự khai man trốn thuế hoặc nhầm lẫn về thuế. Trường hợp cá nhân không đăng ký, kê khai, nộp thuế thì thời hạn truy thu tiền thuế, tiền phạt được tính kể từ khi có thu nhập chịu thuế.",
+              "html_id": "dieu_21"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Chương 7:",
+          "html_id": "chuong_7",
+          "content": "ĐIỀU KHOẢN THI HÀNH\nĐIỀU KHOẢN THI HÀNH",
+          "children": [
+            {
+              "type": "article",
+              "title": "Điều 22. Trường hợp Điều ước quốc tế mà Việt Nam ký kết hoặc gia nhập có quy định về việc nộp thuế thu nhập khác với Nghị định này thì áp dụng theo Điều ước quốc tế đó.",
+              "html_id": "dieu_22"
+            },
+            {
+              "type": "article",
+              "title": "Điều 23. Nghị định này có hiệu lực thi hành sau 15 ngày, kể từ ngày đăng Công báo và thay thế Nghị định số 78/2001/NĐ-CP ngày 23 tháng 10 năm 2001 của Chính phủ quy định chi tiết thi hành Pháp lệnh Thuế thu nhập đối với người có thu nhập cao.",
+              "html_id": "dieu_23",
+              "content": "Việc kê khai, tính thuế thu nhập trước ngày 01 tháng 7 năm 2004 thực hiện theo quy định tại Nghị định số 78/2001/NĐ-CP ngày 23 tháng 10 năm 2001 của Chính phủ; từ ngày 01 tháng 7 năm 2004 trở đi áp dụng theo quy định tại Nghị định này."
+            },
+            {
+              "type": "article",
+              "title": "Điều 24. Bộ trưởng Bộ Tài chính có trách nhiệm tổ chức thực hiện, kiểm tra công tác thuế thu nhập trong phạm vi cả nước; giải quyết các khiếu nại, kiến nghị về thuế thu nhập thuộc thẩm quyền của mình.",
+              "html_id": "dieu_24"
+            },
+            {
+              "type": "article",
+              "title": "Điều 25. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
+              "html_id": "dieu_25",
+              "content": "Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Uỷ ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Nghị định này.\nPhan Văn Khải (Đã ký)\nPhan Văn Khải\nPhan Văn Khải\n(Đã ký)\n(Đã ký)"
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

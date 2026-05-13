@@ -1,0 +1,139 @@
+{
+  "document_info": {
+    "title": "Quyết định 16/2009/QĐ-TTg ban hành một số giải pháp về thuế nhằm thực hiện chủ trương kích cầu đầu tư và tiêu dùng, ngăn chặn suy giảm kinh tế, tháo gỡ khó khăn đối với doanh nghiệp do Thủ tướng Chính phủ ban hành",
+    "so_hieu": "16/2009/QĐ-TTg",
+    "loai_van_ban": "Quyết định",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Quyet-dinh-16-2009-QD-TTg-giai-phap-thue-nham-thuc-hien-chu-truong-kich-cau-dau-tu-va-tieu-dung-ngan-chan-suy-giam-kinh-te-thao-go-kho-khan-DN-84292.aspx",
+    "ngay_ban_hanh": "21/01/2009",
+    "noi_ban_hanh": "Thủ tướng Chính phủ",
+    "tinh_trang": "Đã biết"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Quyết định 16/2009/QĐ-TTg ban hành một số giải pháp về thuế nhằm thực hiện chủ trương kích cầu đầu tư và tiêu dùng, ngăn chặn suy giảm kinh tế, tháo gỡ khó khăn đối với doanh nghiệp do Thủ tướng Chính phủ ban hành",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Giảm 50% mức thuế suất thuế giá trị gia tăng từ ngày 01 tháng 02 năm 2009 đến hết ngày 31 tháng 12 năm 2009 đối với các hàng hóa, dịch vụ sau đây:",
+          "html_id": "dieu_1",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Than đá;"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Hóa chất cơ bản; sản phẩm cơ khí là tư liệu sản xuất; ô tô các loại; linh kiện ô tô gồm: động cơ, hộp số, bộ ly hợp và các bộ phận của các mặt hàng này; tàu, thuyền; khuôn đúc các loại; vật liệu nổ, đá mài; ván ép nhân tạo; sản phẩm bê tông công nghiệp gồm: dầm cầu bê tông, dầm và khung nhà bê tông, cọc bê tông, cột điện bê tông, ống cống tròn bê tông, hộp bê tông các loại, pa-nen và các loại cấu kiện bê tông cốt thép đúc sẵn phi tiêu chuẩn, bê tông thương phẩm; lốp và bộ săm lốp cỡ từ 900 – 20 trở lên; ống thủy tinh trung tính;"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Sản phẩm luyện, cán, kéo kim loại đen, kim loại màu, kim loại quý, trừ vàng nhập khẩu;"
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Máy xử lý dữ liệu tự động và các bộ phận, phụ tùng của máy;"
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Bốc xếp; nạo vét luồng, lạch, cảng sông, cảng biển; hoạt động trục vớt, cứu hộ; vận tải bao gồm: vận tải hàng hóa, hành lý, hành khách, vận tải du lịch bằng đường hàng không, đường bộ, đường sắt và đường thủy, trừ vận tải quốc tế;"
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "Kinh doanh khách sạn; dịch vụ du lịch theo hình thức lữ hành trọn gói;"
+            },
+            {
+              "type": "clause",
+              "title": "7",
+              "content": "In, trừ in tiền."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Gia hạn nộp thuế trong thời gian 9 tháng đối với số thuế thu nhập doanh nghiệp phải nộp năm 2009 tính trên thu nhập từ các hoạt động sau:",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Sản xuất sản phẩm cơ khí là tư liệu sản xuất;"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Sản xuất vật liệu xây dựng, gồm: gạch, ngói các loại; vôi; sơn;"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Xây dựng, lắp đặt;"
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Dịch vụ du lịch;"
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Kinh doanh lương thực;"
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "Kinh doanh phân bón."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 3.",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Không thu thuế xuất khẩu đối với mặt hàng gỗ xuất khẩu được sản xuất từ gỗ nhập khẩu cho các tờ khai hải quan hàng hóa xuất khẩu đăng ký với cơ quan hải quan trước ngày 01 tháng 12 năm 2008."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Bãi bỏ các Quyết định của Thủ tướng Chính phủ: số 104/2008/QĐ-TTg ngày 21 tháng 7 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng gạo và phân bón xuất khẩu, số 119/2008/QĐ-TTg ngày 29 tháng 8 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng quặng đồng thô và tinh quặng đồng, số 129/2008/QĐ-TTg ngày 19 tháng 9 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng quặng Barite và Apatit."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 4. Quyết định này có hiệu lực thi hành kể từ ngày ký. Bộ Tài chính hướng dẫn thi hành Quyết định này."
+        },
+        {
+          "type": "article",
+          "title": "Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này."
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - VP BCĐ TW về phòng, chống tham nhũng; - HĐND, UBND các tỉnh, thành phố trực thuộc TW; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN; Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, KTTH (5b)."
+      ],
+      "signers": [
+        "THỦ TƯỚNG CHÍNH PHỦ ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------------- Số: 16/2009/QĐ-TTg Hà Nội, ngày 21 tháng 01 năm 2009 QUYẾT ĐỊNH BAN HÀNH MỘT SỐ GIẢI PHÁP VỀ THUẾ NHẰM THỰC HIỆN CHỦ TRƯƠNG KÍCH CẦU ĐẦU TƯ VÀ TIÊU DÙNG, NGĂN CHẶN SUY GIẢM KINH TẾ, THÁO GỠ KHÓ KHĂN ĐỐI VỚI DOANH NGHIỆP THỦ TƯỚNG CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Căn cứ Nghị quyết số 21/2008/QH12 ngày 08 tháng 11 năm 2008 của Quốc hội về dự toán ngân sách nhà nước năm 2009; Xét đề nghị của Bộ trưởng Bộ Tài chính, QUYẾT ĐỊNH: Điều 1. Giảm 50% mức thuế suất thuế giá trị gia tăng từ ngày 01 tháng 02 năm 2009 đến hết ngày 31 tháng 12 năm 2009 đối với các hàng hóa, dịch vụ sau đây: 1. Than đá; 2. Hóa chất cơ bản; sản phẩm cơ khí là tư liệu sản xuất; ô tô các loại; linh kiện ô tô gồm: động cơ, hộp số, bộ ly hợp và các bộ phận của các mặt hàng này; tàu, thuyền; khuôn đúc các loại; vật liệu nổ, đá mài; ván ép nhân tạo; sản phẩm bê tông công nghiệp gồm: dầm cầu bê tông, dầm và khung nhà bê tông, cọc bê tông, cột điện bê tông, ống cống tròn bê tông, hộp bê tông các loại, pa-nen và các loại cấu kiện bê tông cốt thép đúc sẵn phi tiêu chuẩn, bê tông thương phẩm; lốp và bộ săm lốp cỡ từ 900 – 20 trở lên; ống thủy tinh trung tính; 3. Sản phẩm luyện, cán, kéo kim loại đen, kim loại màu, kim loại quý, trừ vàng nhập khẩu; 4. Máy xử lý dữ liệu tự động và các bộ phận, phụ tùng của máy; 5. Bốc xếp; nạo vét luồng, lạch, cảng sông, cảng biển; hoạt động trục vớt, cứu hộ; vận tải bao gồm: vận tải hàng hóa, hành lý, hành khách, vận tải du lịch bằng đường hàng không, đường bộ, đường sắt và đường thủy, trừ vận tải quốc tế; 6. Kinh doanh khách sạn; dịch vụ du lịch theo hình thức lữ hành trọn gói; 7. In, trừ in tiền. Điều 2. Gia hạn nộp thuế trong thời gian 9 tháng đối với số thuế thu nhập doanh nghiệp phải nộp năm 2009 tính trên thu nhập từ các hoạt động sau: 1. Sản xuất sản phẩm cơ khí là tư liệu sản xuất; 2. Sản xuất vật liệu xây dựng, gồm: gạch, ngói các loại; vôi; sơn; 3. Xây dựng, lắp đặt; 4. Dịch vụ du lịch; 5. Kinh doanh lương thực; 6. Kinh doanh phân bón. Điều 3. 1. Không thu thuế xuất khẩu đối với mặt hàng gỗ xuất khẩu được sản xuất từ gỗ nhập khẩu cho các tờ khai hải quan hàng hóa xuất khẩu đăng ký với cơ quan hải quan trước ngày 01 tháng 12 năm 2008. 2. Bãi bỏ các Quyết định của Thủ tướng Chính phủ: số 104/2008/QĐ-TTg ngày 21 tháng 7 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng gạo và phân bón xuất khẩu, số 119/2008/QĐ-TTg ngày 29 tháng 8 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng quặng đồng thô và tinh quặng đồng, số 129/2008/QĐ-TTg ngày 19 tháng 9 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng quặng Barite và Apatit. Điều 4. Quyết định này có hiệu lực thi hành kể từ ngày ký. Bộ Tài chính hướng dẫn thi hành Quyết định này. Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này. Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - VP BCĐ TW về phòng, chống tham nhũng; - HĐND, UBND các tỉnh, thành phố trực thuộc TW; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN; Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, KTTH (5b). THỦ TƯỚNG Nguyễn Tấn Dũng",
+        "THỦ TƯỚNG CHÍNH PHỦ ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập – Tự do – Hạnh phúc -------------- Số: 16/2009/QĐ-TTg Hà Nội, ngày 21 tháng 01 năm 2009 QUYẾT ĐỊNH BAN HÀNH MỘT SỐ GIẢI PHÁP VỀ THUẾ NHẰM THỰC HIỆN CHỦ TRƯƠNG KÍCH CẦU ĐẦU TƯ VÀ TIÊU DÙNG, NGĂN CHẶN SUY GIẢM KINH TẾ, THÁO GỠ KHÓ KHĂN ĐỐI VỚI DOANH NGHIỆP THỦ TƯỚNG CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Căn cứ Nghị quyết số 21/2008/QH12 ngày 08 tháng 11 năm 2008 của Quốc hội về dự toán ngân sách nhà nước năm 2009; Xét đề nghị của Bộ trưởng Bộ Tài chính, QUYẾT ĐỊNH: Điều 1. Giảm 50% mức thuế suất thuế giá trị gia tăng từ ngày 01 tháng 02 năm 2009 đến hết ngày 31 tháng 12 năm 2009 đối với các hàng hóa, dịch vụ sau đây: 1. Than đá; 2. Hóa chất cơ bản; sản phẩm cơ khí là tư liệu sản xuất; ô tô các loại; linh kiện ô tô gồm: động cơ, hộp số, bộ ly hợp và các bộ phận của các mặt hàng này; tàu, thuyền; khuôn đúc các loại; vật liệu nổ, đá mài; ván ép nhân tạo; sản phẩm bê tông công nghiệp gồm: dầm cầu bê tông, dầm và khung nhà bê tông, cọc bê tông, cột điện bê tông, ống cống tròn bê tông, hộp bê tông các loại, pa-nen và các loại cấu kiện bê tông cốt thép đúc sẵn phi tiêu chuẩn, bê tông thương phẩm; lốp và bộ săm lốp cỡ từ 900 – 20 trở lên; ống thủy tinh trung tính; 3. Sản phẩm luyện, cán, kéo kim loại đen, kim loại màu, kim loại quý, trừ vàng nhập khẩu; 4. Máy xử lý dữ liệu tự động và các bộ phận, phụ tùng của máy; 5. Bốc xếp; nạo vét luồng, lạch, cảng sông, cảng biển; hoạt động trục vớt, cứu hộ; vận tải bao gồm: vận tải hàng hóa, hành lý, hành khách, vận tải du lịch bằng đường hàng không, đường bộ, đường sắt và đường thủy, trừ vận tải quốc tế; 6. Kinh doanh khách sạn; dịch vụ du lịch theo hình thức lữ hành trọn gói; 7. In, trừ in tiền. Điều 2. Gia hạn nộp thuế trong thời gian 9 tháng đối với số thuế thu nhập doanh nghiệp phải nộp năm 2009 tính trên thu nhập từ các hoạt động sau: 1. Sản xuất sản phẩm cơ khí là tư liệu sản xuất; 2. Sản xuất vật liệu xây dựng, gồm: gạch, ngói các loại; vôi; sơn; 3. Xây dựng, lắp đặt; 4. Dịch vụ du lịch; 5. Kinh doanh lương thực; 6. Kinh doanh phân bón. Điều 3. 1. Không thu thuế xuất khẩu đối với mặt hàng gỗ xuất khẩu được sản xuất từ gỗ nhập khẩu cho các tờ khai hải quan hàng hóa xuất khẩu đăng ký với cơ quan hải quan trước ngày 01 tháng 12 năm 2008. 2. Bãi bỏ các Quyết định của Thủ tướng Chính phủ: số 104/2008/QĐ-TTg ngày 21 tháng 7 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng gạo và phân bón xuất khẩu, số 119/2008/QĐ-TTg ngày 29 tháng 8 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng quặng đồng thô và tinh quặng đồng, số 129/2008/QĐ-TTg ngày 19 tháng 9 năm 2008 về việc ban hành mức thuế tuyệt đối thuế xuất khẩu đối với mặt hàng quặng Barite và Apatit. Điều 4. Quyết định này có hiệu lực thi hành kể từ ngày ký. Bộ Tài chính hướng dẫn thi hành Quyết định này. Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương chịu trách nhiệm thi hành Quyết định này. Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - VP BCĐ TW về phòng, chống tham nhũng; - HĐND, UBND các tỉnh, thành phố trực thuộc TW; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện Kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN; Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, KTTH (5b). THỦ TƯỚNG Nguyễn Tấn Dũng",
+        "THỦ TƯỚNG CHÍNH PHỦ -------",
+        "Số: 16/2009/QĐ-TTg",
+        "Hà Nội, ngày 21 tháng 01 năm 2009",
+        "QUYẾT ĐỊNH",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "QUYẾT ĐỊNH:",
+        "THỦ TƯỚNG Nguyễn Tấn Dũng"
+      ]
+    },
+    "attachments": []
+  }
+}

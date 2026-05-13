@@ -1,0 +1,418 @@
+{
+  "document_info": {
+    "title": "Quyết định 23/2011/QĐ-TTg phê duyệt hạng đất tính thuế sử dụng đất nông nghiệp tại tỉnh Đắk Lắk do Thủ tướng Chính phủ ban hành",
+    "so_hieu": "23/2011/QĐ-TTg",
+    "loai_van_ban": "Quyết định",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Quyet-dinh-23-2011-QD-TTg-phe-duyet-hang-dat-tinh-thue-su-dung-dat-nong-nghiep-122224.aspx",
+    "ngay_ban_hanh": "15/04/2011",
+    "noi_ban_hanh": "Thủ tướng Chính phủ",
+    "tinh_trang": "Đã biết"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Quyết định 23/2011/QĐ-TTg phê duyệt hạng đất tính thuế sử dụng đất nông nghiệp tại tỉnh Đắk Lắk do Thủ tướng Chính phủ ban hành",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Phê duyệt hạng đất tính thuế sử dụng đất nông nghiệp tại tỉnh Đắk Lắk theo các Phụ lục I, II ban hành kèm theo Quyết định này.",
+          "html_id": "dieu_1"
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Hạng đất tính thuế sử dụng đất nông nghiệp quy định tại Điều 1 Quyết định này được sử dụng ổn định trong thời gian 10 năm, từ năm 2011 đến hết năm 2020 .",
+          "html_id": "dieu_2",
+          "content": "Trong thời hạn ổn định hạng đất tính thuế, đối với vùng Nhà nước có đầu tư lớn về giao thông, thủy lợi, cải tạo đất và các biện pháp khác đem lại hiệu quả kinh tế cao, Ủy ban nhân dân tỉnh điều chỉnh hạng đất tính thuế trình Thủ tướng Chính phủ phê duyệt."
+        },
+        {
+          "type": "article",
+          "title": "Điều 3. Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk căn cứ vào hạng đất tính thuế sử dụng đất nông nghiệp quy định tại Điều 1 Quyết định này chỉ đạo, hướng dẫn việc tính thuế và lập sổ bộ thuế đến từng hộ nộp thuế ở địa phương.",
+          "html_id": "dieu_3"
+        },
+        {
+          "type": "article",
+          "title": "Điều 4. Quyết định này có hiệu lực từ ngày 01 tháng 6 năm 2011, áp dụng cho kỳ tính thuế từ năm 2011 trở đi và thay thế quy định về phân hạng đất tính thuế sử dụng đất nông nghiệp của tỉnh Đắk Lắk tại Quyết định số 326/TTg ngày 18 tháng 5 năm 1996 của Thủ tướng Chính phủ.",
+          "html_id": "dieu_4"
+        },
+        {
+          "type": "article",
+          "title": "Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk chịu trách nhiệm thi hành Quyết định này.",
+          "html_id": "dieu_5",
+          "content": "PHỤ LỤC I\nTỔNG HỢP DIỆN TÍCH ĐẤT THEO PHÂN CẤP ĐỊA HÌNH (Ban hành kèm theo Quyết định số 23/2011/QĐ-TTg ngày 15 tháng 4 năm 2011 của Thủ tướng Chính phủ)\nĐVT: ha\nĐơn vị hành chính\nToàn tỉnh\nCây lúa\nDiện tích lúa toàn tỉnh",
+          "children": [
+            {
+              "type": "point",
+              "title": "D. tích lúa phân cấp",
+              "content": "Chuyên lúa\nLúa còn lại\nTổng lúa"
+            },
+            {
+              "type": "point",
+              "title": "B. Vàn"
+            },
+            {
+              "type": "point",
+              "title": "C. Trũng",
+              "content": "Tổng cộng\n477.563,90\n25.077,43\n29.302,13\n54.379,55\n14.849,36\n39.530,20"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "TP. Buôn Ma Thuột\n26.729,12\n1.939,34\n399,65\n2.338,99\n0,00\n2.338,99"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Thị xã Buôn Hồ\n23.410,96\n756,45\n519,16\n1.275,61\n667,70\n607,91"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Huyện Ea Hleo\n57.206,65\n373,59\n981,85\n1.355,45\n1.355,45\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Huyện Ea Súp\n26.539,65\n1.624,49\n6.031,33\n7.655,82\n1.889,79\n5.766,03"
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Huyện Krông Năng\n38.007,49\n1.029,34\n643,62\n1.672,96\n-0,80\n1.673,76"
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "Huyện Krông Búk\n28.690,02\n119,26\n261,58\n380,84\n75,22\n305,62"
+            },
+            {
+              "type": "clause",
+              "title": "7",
+              "content": "Huyện Bôn Đôn\n17.858,13\n1.199,27\n1.094,74\n2.294,01\n4,01\n2.290,00"
+            },
+            {
+              "type": "clause",
+              "title": "8",
+              "content": "Huyện Cư M'Gar\n60.145,00\n1.774,77\n513,94\n2.288,71\n0,00\n2.288,71"
+            },
+            {
+              "type": "clause",
+              "title": "9",
+              "content": "Huyện Ea Kar\n47.200,48\n3.329,17\n1.301,23\n4.630,40\n1.684,22\n2.946,18"
+            },
+            {
+              "type": "clause",
+              "title": "10",
+              "content": "Huyện M'Đrăk\n24.754,68\n1.489,08\n1.009,84\n2.498,92\n214,20\n2.284,72"
+            },
+            {
+              "type": "clause",
+              "title": "11",
+              "content": "Huyện Krông Pắc\n41.962,92\n4.152,10\n3.417,55\n7.569,65\n526,59\n7.043,06"
+            },
+            {
+              "type": "clause",
+              "title": "12",
+              "content": "Huyện Krông Bông\n25.562,35\n1.511,29\n2.772,33\n4.283,62\n2.876,05\n1.407,57"
+            },
+            {
+              "type": "clause",
+              "title": "13",
+              "content": "Huyện Krông Ana\n22.457,56\n2.050,74\n3.450,18\n5.500,93\n1.163,71\n4.337,22"
+            },
+            {
+              "type": "clause",
+              "title": "14",
+              "content": "Huyện Lăk\n15.613,79\n2.818,37\n4.850,23\n7.668,61\n2.370,11\n5.298,50"
+            },
+            {
+              "type": "clause",
+              "title": "15",
+              "content": "Huyện Cư Kuin\n21.605,48\n910,16\n2.054,89\n2.965,02\n2.023,12\n941,93\nĐơn vị hành chính\nToàn tỉnh\nCây hàng năm khác\nTổng cộng\nCấp I\nCấp II\nCấp III\n(0-8)\n(8-15)\n(15-25)\nTổng cộng\n477.563,90\n151.354,00\n93.160,35\n39.642,32\n18.569,33"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "TP. Buôn Ma Thuột\n26.729,12\n5.092,89\n4.951,46\n141,43\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Thị xã Buôn Hồ\n23.410,96\n4.581,64\n1.255,69\n3.020,70\n305,25"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Huyện Ea Hleo\n57.206,64\n21.381,64\n9.934,94\n6.515,30\n4.931,40"
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Huyện Ea Súp\n26.539,27\n3.995,84\n3.995,84\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Huyện Krông Năng\n38.007,49\n7.948,47\n1.417,94\n4.062,89\n2.467,64"
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "Huyện Krông Búk\n28.690,02\n4.107,55\n22,66\n1.779,32\n2.305,57"
+            },
+            {
+              "type": "clause",
+              "title": "7",
+              "content": "Huyện Bôn Đôn\n17.858,13\n7.753,10\n7.122,09\n458,70\n172,31"
+            },
+            {
+              "type": "clause",
+              "title": "8",
+              "content": "Huyện Cư M'Gar\n60.145,00\n9.551,08\n6.106,91\n2.076,02\n1.368,15"
+            },
+            {
+              "type": "clause",
+              "title": "9",
+              "content": "Huyện Ea Kar\n47.200,48\n27.461,19\n19.416,73\n7.183,67\n860,79"
+            },
+            {
+              "type": "clause",
+              "title": "10",
+              "content": "Huyện M'Đrăk\n24.754,68\n16.054,56\n9.210,37\n5.558,05\n1.286,14"
+            },
+            {
+              "type": "clause",
+              "title": "11",
+              "content": "Huyện Krông Pắc\n41.962,92\n11.959,19\n9.232,89\n2.414,35\n311,95"
+            },
+            {
+              "type": "clause",
+              "title": "12",
+              "content": "Huyện Krông Bông\n25.562,35\n17.154,25\n11.629,73\n2.858,57\n2.665,95"
+            },
+            {
+              "type": "clause",
+              "title": "13",
+              "content": "Huyện Krông Ana\n22.457,57\n5.472,53\n4.499,07\n739,06\n234,40"
+            },
+            {
+              "type": "clause",
+              "title": "14",
+              "content": "Huyện Lăk\n15.613,79\n5.677,43\n2.753,56\n1.461,55\n1.462,32"
+            },
+            {
+              "type": "clause",
+              "title": "15",
+              "content": "Huyện Cư Kuin\n21.605,48\n3.162,65\n1.610,48\n1.354,71\n197,46\nĐơn vị hành chính\nToàn tỉnh\nCây lâu năm\nTổng cộng\nCấp I\nCấp II\nCấp III\n(0-8)\n(8-15)\n(15-25)\nTổng cộng\n477.563,90\n271.830,36\n137.188,50\n75.723,33\n30.350,84"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "TP. Buôn Ma Thuột\n26.729,12\n19.297,24\n14.308,24\n4.853,56\n135,44"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Thị xã Buôn Hồ\n23.410,96\n17.553,71\n4.873,11\n9.902,50\n2.778,10"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Huyện Ea Hleo\n57.206,65\n34.289,56\n10.522,96\n18.628,70\n5.137,90"
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Huyện Ea Súp\n26.539,27\n14.887,61\n14.615,29\n272,32\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Huyện Krông Năng\n38.007,49\n28.386,06\n11.302,49\n11.753,05\n5348,52"
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "Huyện Krông Búk\n28.690,02\n24.201,63\n2.283,23\n12.586,41\n9.331,99"
+            },
+            {
+              "type": "clause",
+              "title": "7",
+              "content": "Huyện Bôn Đôn\n17.858,13\n7.811,02\n6.811,52\n609,20\n390,30"
+            },
+            {
+              "type": "clause",
+              "title": "8",
+              "content": "Huyện Cư M'Gar\n60.145,00\n48.305,22\n31.539,78\n10.157,37\n6.788,06"
+            },
+            {
+              "type": "clause",
+              "title": "9",
+              "content": "Huyện Ea Kar\n47.200,48\n15.108,89\n12.518,41\n1.558,04\n1.032,44"
+            },
+            {
+              "type": "clause",
+              "title": "10",
+              "content": "Huyện M'Đrăk\n24.754,68\n6.201,20\n3.316,74\n1.681,69\n1.202,77"
+            },
+            {
+              "type": "clause",
+              "title": "11",
+              "content": "Huyện Krông Pắc\n41.962,92\n22.434,08\n14.665,33\n5.356,50\n2.412,25"
+            },
+            {
+              "type": "clause",
+              "title": "12",
+              "content": "Huyện Krông Bông\n25.562,35\n4.124,48\n2.638,73\n1.149,05\n336,70"
+            },
+            {
+              "type": "clause",
+              "title": "13",
+              "content": "Huyện Krông Ana\n22.457,56\n11.484,11\n6.697,93\n3.744,00\n1.042,18"
+            },
+            {
+              "type": "clause",
+              "title": "14",
+              "content": "Huyện Lăk\n15.613,79\n2.267,76\n1.411,09\n513,59\n343,08"
+            },
+            {
+              "type": "clause",
+              "title": "15",
+              "content": "Huyện Cư Kuin\n21.605,48\n15.477,79\n6.561,58\n8.454,40\n461,81\nPHỤ LỤC II\nCƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP (Ban hành kèm theo Quyết định số 23/2011/QĐ-TTg ngày 15 tháng 4 năm 2011 của Thủ tướng Chính phủ)",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "I. CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP THEO ĐỊA BÀN",
+                  "content": "(Đơn vị tính: %)\nLoại cây trồng và hạng đất\nToàn tỉnh\nBuôn Ma Thuột\nHuyện Buôn Hồ\nHuyện Ea Hleo\nHuyện Ea Súp"
+                },
+                {
+                  "type": "point",
+                  "title": "I. ĐẤT CÂY HÀNG NĂM"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đất chuyên trồng lúa nước\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n14,01\n6,93\n18,64\n0,00\n100,00\nHạng II\n40,77\n60,94\n64,73\n23,25\n0,00\nHạng III\n31,43\n19,38\n16,63\n76,75\n0,00\nHạng IV\n9,43\n12,75\n0,00\n0,00\n0,00\nHạng V\n3,17\n0,00\n0,00\n0,00\n0,00\nHạng VI\n1,19\n0,00\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đất trồng lúa còn lại\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,59\n3,60\n0,00\n0,00\n0,00\nHạng II\n22,17\n21,89\n0,58\n6,02\n27,42\nHạng III\n47,10\n51,38\n9,96\n40,46\n54,53\nHạng IV\n24,09\n23,13\n89,46\n53,53\n18,05\nHạng V\n4,41\n0,00\n0,00\n0,00\n0,00\nHạng VI\n1,63\n0,00\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Đất trồng cây hàng năm khác\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,40\n0,00\n0,00\n0,00\n0,00\nHạng II\n16,40\n71,46\n2,18\n9,42\n38,87\nHạng III\n49,36\n28,54\n92,15\n65,38\n61,13\nHạng IV\n23,60\n0,00\n5,67\n23,30\n0,00\nHạng V\n9,46\n0,00\n0,00\n1,90\n0,00\nHạng VI\n0,77\n0,00\n0,00\n0,00\n0,00\nII. ĐẤT CÂY LÂU NĂM"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đất trồng cà phê\n100,00\n100,00\n100,00\n100,00\n0,00\nHạng I\n45,80\n59,65\n46,75\n15,43\n0,00\nHạng II\n33,98\n32,03\n33,22\n59,75\nHạng III\n17,05\n8,33\n20,03\n22,98\nHạng IV\n2,60\n0,00\n0,00\n1,84\nHạng V\n0,56\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đất trồng cao su\n100,00\n100,00\n100,00\n100,00\n0,00\nHạng I\n28,22\n77,15\n38,05\n12,78\n0,00\nHạng II\n59,35\n22,85\n58,36\n73,95\nHạng III\n10,46\n0,00\n3,59\n13,28\nHạng IV\n1,97\n0,00\n0,00\n0,00\nHạng V\n0,00\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Đất trồng cây lâu năm khác\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n1,32\n17,98\n0,00\n2,71\n0,00\nHạng II\n21,43\n73,83\n29,47\n51,81\n0,00\nHạng III\n37,74\n8,19\n70,53\n30,70\n13,64\nHạng IV\n38,23\n0,00\n0,00\n14,30\n85,74\nHạng V\n1,29\n0,00\n0,00\n0,47\n0,62\nLoại cây trồng và hạng đất\nHuyện Krông Năng\nHuyện Krông Búk\nHuyện Buôn Đôn\nHuyện CưM'gar\nHuyện Ea Kar",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "I. ĐẤT CÂY HÀNG NĂM"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đất chuyên trồng lúa nước\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n0,00\n5,28\nHạng II\n27,78\n39,34\n8,76\n41,64\n23,60\nHạng III\n72,22\n60,66\n69,14\n56,89\n31,15\nHạng IV\n0,00\n0,00\n22,10\n1,47\n13,76\nHạng V\n0,00\n0,00\n0,00\n0,00\n17,49\nHạng VI\n0,00\n0,00\n0,00\n0,00\n8,72"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đất trồng lúa còn lại\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n0,00\n0,00\nHạng II\n0,00\n5,35\n1,94\n0,00\n0,00\nHạng III\n55,30\n3,29\n33,06\n0,00\n20,77\nHạng IV\n44,70\n16,06\n65,00\n100,00\n51,56\nHạng V\n0,00\n75,30\n0,00\n0,00\n25,82\nHạng VI\n0,00\n0,00\n0,00\n1,85"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Đất trồng cây hàng năm khác\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n1,00\n0,00\nHạng II\n0,00\n0,00\n35,92\n9,58\n1,17\nHạng III\n10,77\n74,48\n64,08\n86,08\n22,01\nHạng IV\n41,88\n54,50\n0,00\n3,33\n54,84\nHạng V\n47,35\n1,02\n0,00\n0,00\n20,94\nHạng VI\n0,00\n0,00\n0,00\n0,00\n1,04\nII. ĐẤT CÂY LÂU NĂM"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đất trồng cà phê\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n40,40\n41,01\n0,00\n68,22\n28,79\nHạng II\n28,04\n39,88\n14,65\n22,35\n33,95\nHạng III\n17,96\n19,11\n72,60\n9,43\n37,26\nHạng IV\n9,84\n0,00\n12,75\n0,00\n0,00\nHạng V\n3,76\n0,00\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đất trồng cao su\n100,00\n100,00\n0,00\n100,00\n0,00\nHạng I\n0,00\n0,00\n0,00\n56,60\n0,00\nHạng II\n75,59\n73,47\n40,63\nHạng III\n16,74\n26,53\n2,77\nHạng IV\n7,68\n0,00\n0,00\nHạng V\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Đất trồng cây lâu năm khác\n100,00\n100,00\n100,00\n100,00\nHạng I\n1,58\n0,00\n0,00\n0,00\n0,00\nHạng II\n0,00\n44,35\n0,78\n67,63\n4,17\nHạng III\n3,49\n55,65\n47,33\n32,37\n73,04\nHạng IV\n87,00\n0,00\n50,65\n0,00\n22,79\nHạng V\n7,92\n0,00\n1,24\n0,00\n0,00\nLoại cây trồng và hạng đất\nHuyện M'Đrắk\nHuyện Krông Pắc\nHuyện Krông Bông\nHuyện Krông Ana\nHuyện H.Lắk\nHuyện Cư Kuin",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "I. ĐẤT CÂY HÀNG NĂM"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đất chuyên trồng lúa nước\n100,00\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n9,70\n0,00\n3,54\n16,98\n53,16\nHạng II\n8,50\n86,46\n57,34\n30,64\n39,54\n19,43\nHạng III\n8,91\n3,84\n42,66\n48,94\n43,48\n25,81\nHạng IV\n67,68\n0,00\n0,00\n16,87\n0,00\n1,59\nHạng V\n14,32\n0,00\n0,00\n0,00\n0,00\n0,00\nHạng VI\n0,59\n0,00\n0,00\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đất trồng lúa còn lại\n100,00\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n0,21\n0,04\n7,30\nHạng II\n0,00\n5,60\n39,15\n19,72\n32,14\n55,59\nHạng III\n0,00\n86,66\n45,71\n35,56\n60,52\n22,93\nHạng IV\n5,05\n7,74\n15,14\n37,07\n7,31\n14,19\nHạng V\n49,90\n0,00\n0,00\n7,44\n0,00\n0,00\nHạng VI\n45,05\n0,00\n0,00\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Đất trồng cây hàng năm khác\n100,00\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n0,33\n0,00\n15,40\nHạng II\n1,70\n74,51\n2,11\n15,72\n32,06\n39,95\nHạng III\n31,00\n23,42\n76,05\n75,40\n57,17\n40,32\nHạng IV\n39,71\n2,07\n17,07\n8,54\n10,77\n4,33\nHạng V\n22,07\n0,00\n4,76\n0,00\n0,00\n0,00\nHạng VI\n5,52\n0,00\n0,00\n0,00\n0,00\n0,00\nII. ĐẤT CÂY LÂU NĂM"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đất trồng cà phê\n100,00\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n49,56\n0,00\n62,70\n0,00\n60,92\nHạng II\n0,00\n45,56\n13,45\n35,90\n1,11\n38,55\nHạng III\n63,74\n4,88\n64,92\n1,40\n81,46\n0,53\nHạng IV\n31,44\n0,00\n21,57\n0,00\n17,44\n0,00\nHạng V\n4,82\n0,00\n0,06\n0,00\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Đất trồng cao su\n0,00\n100,00\n0,00\n0,00\n0,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n0,00\n0,00\n18,16\nHạng II\n0,00\n81,84\nHạng III\n42,96\n0,00\nHạng IV\n57,04\n0,00\nHạng V\n0,00\n0,00"
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Đất trồng cây lâu năm\n100,00\n100,00\n100,00\n100,00\n100,00\n100,00\nHạng I\n0,00\n0,00\n0,00\n5,11\n0,00\n5,30\nHạng II\n0,00\n7,29\n0,25\n40,93\n5,41\n33,63\nHạng III\n10,50\n53,14\n66,75\n47,13\n63,74\n53,00\nHạng IV\n72,83\n39,57\n33,00\n6,83\n30,85\n8,08\nHạng V\n16,67\n0,00\n0,00\n0,00\n0,00\n0,00\nII. CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP CỦA CÁC DOANH NGHIỆP THEO ĐỊA BÀN.\nTT\nPhân loại cây trồng theo các doanh nghiệp\nCơ cấu hạng đất (%)\nH1\nH2\nH3\nH4\nH5\nI\nBuôn Ma Thuột\n1\nĐất chuyên trồng lúa nước\nTrại lúa Hòa Xuân\n100\nCông ty Đray Hlinh\n100\n2\nĐất lúa nước còn lại\nCông ty Đray Hlinh\n100\n3\nĐất cây hàng năm khác\nCông ty Đray Hlinh\n72,66\n27,34\nCông ty cà phê Buôn Mê Thuột\n100\n4\nĐất trồng cà phê\nCông ty cà phê Buôn Mê Thuột\n64,33\n35,67\nCông ty cà phê Đoàn Kết\n24,62\n75,38\nCông ty cà phê Thắng Lợi\n100\nViện KHNLN Tây Nguyên\n50\n50\nCông ty cà phê Việt Thắng\n62,83\n37,17\nCông ty cà phê Đray Hlinh\n64,6\n35,4\n5\nĐất trồng cao su\nCông ty cao su Đắk Lắk\n83,62\n16,38\nViện KHNLN Tây Nguyên\n100\nII\nThị xã Buôn Hồ\n1\nĐất trồng cà phê\nCông ty cà phê Buôn Hồ\n100\nNông trường cao su Cư Bao\n100\n2\nĐất trồng cao su\nNông trường cao su Cư Bao\n39,47\n60,53\nNông trường cao su Phú Xuân\n100\nIII\nHuyện Ea Hleo\n1\nĐất lúa nước còn lại\nCông ty Lâm nghiệp Ea Wy\n100\nCông ty Lâm nghiệp Ea Hleo\n100\nCông ty Lâm nghiệp Thuần Mẫn\n100\n2\nĐất cây hàng năm khác\nCông ty LN Thuận Mẫn\n12,77\n66,24\n20,99\nCông ty cao su Chư Pal\n100\nCông ty lâm nghiệp Ea Wy\n1,73\n49,99\n48,28\nCông ty LN Ea Hleo\n62,85\n37,15\nNông trường Hồ Lâm\n100\n3\nĐất trồng cà phê\nCông ty cà phê Thuần Mẫn\n93,17\n6,83\nCty cà phê Phước An\n71,68\n26,20\n2,12\nCông ty LN Ea Wy\n30,77\n69,23\nNông trường Hồ Lâm\n100\n4\nĐất trồng cao su\nCông ty cao su Ea Hleo\n14,46\n72,41\n13,13\nCông ty lâm nghiệp Thuần Mẫn\n100\n5\nĐất trồng cây lâu năm khác\nCông ty lâm nghiệp Thuần Mẫn\n6,64\n75,57\n17,79\nCông ty lâm nghiệp Ea Wy\n61,86\n26,61\n11,53\nCông ty lâm nghiệp Ea Hleo\n18,74\n81,26\nCông ty lâm nghiệp Chư Pal\n100\nIV\nHuyện Ea Súp\n1\nĐất chuyên trồng lúa nước\nCông ty lâm nghiệp Cư Mlanh\n100,00\nCông ty lâm nghiệp Rừng Xanh\n100,00\n2\nĐất lúa nước còn lại\nCông ty lâm nghiệp Cư Mlanh\n100,00\nCông ty lâm nghiệp Rừng Xanh\n100,00\nTrung Đoàn 736\n100,00\n3\nĐất cây hàng năm khác\nCông ty lâm nghiệp Cư Mlanh\n73,55\n26,45\nCông ty lâm nghiệp Rừng Xanh\n74,63\n25,37\nCông ty lâm nghiệp Ya Lốp\n100\n4\nĐất trồng cây lâu năm khác\nCông ty lâm nghiệp Cư Mlanh\n22,08\n77,92\nCông ty lâm nghiệp Rừng Xanh\n100,00\nTrung Đoàn 725\n100,00\nTrung Đoàn 736\n100,00\nTrung Đoàn 737\n97,16\n2,84\nTrung Đoàn 739\n100,00\n0\nV\nHuyện Krông Năng\n1\nĐất chuyên trồng lúa nước\nCông ty cao su Krông Buk\n100,00\n2\nĐất cây hàng năm khác\nCông ty Cao su Krông Buk\n26,29\n73,71\nBan QLDA - Rừng PHĐN\n36,43\n63,57\nCông ty cà phê 49\n63,24\n36,76\n3\nĐất trồng cà phê\nCông ty Cao su Krông Bul\n22,66\n30,63\n25,47\n11,46\n9,77\nNông trường Cà phê Đliêza\n20,49\n51,22\n28,29\nBan QLDA - Rừng PHĐN\n71,84\n28,16\nCông ty Cà phê 49\n61,08\n33,67\n5,25\n4\nĐất trồng cao su\nCông ty Cao su Krông Buk\n79,15\n12,60\n8,24\nVI\nHuyện Krông Búk\n1\nĐất lúa nước còn lại\nNông trường cao su Chư Kbô\n33,33\n66,67\n2\nĐất trồng cà phê\nCông ty cà phê An Thuận\n38,38\n51,52\n10,1\nNông trường Cao su Chư Kbô\n88,91\n11,09\nCông ty cà phê Buôn Hồ\n56,03\n43,97\n3\nĐất trồng cao su\nNông trường Cao su Chư Kbô\n67,50\n32,50\nVII\nHuyện Buôn Đôn\n1\nĐất lúa nước còn lại\nVườn Quốc gia Yok Đôn\n60,08\n39,92\n2\nĐất cây hàng năm khác\nVườn Quốc gia Yok Đôn\n31,3\n68,7\nCông ty cao su Đắk Lắk\n100\n3\nĐất trồng cây lâu năm khác\nVườn Quốc gia Yok Đôn\n100,00\nCông ty cao su Đắk Lắk\n100,00\nVIII\nHuyện Cư M'gar\n1\nĐất chuyên trồng lúa nước\nCông ty Cà phê Ea Pôk\n100,00\n2\nĐất cây hàng năm khác\nCông ty Cà phê Ea Pôk\n41,38\n58,62\n3\nĐất trồng cà phê\nCông ty Cà phê Ea Pôk\n94,96\n5,04\nCông ty 53\n100,00\nCông ty Cà phê Ea Tul\n54,77\n45,23\nCông ty Cà phê Đrao\n83,65\n16,35\nCông ty 15\n90,23\n9,77\n4\nĐất trồng cao su\nNông trường Cao su Cuôr Đăng\n60,22\n39,78\nNông trường Cao su Cư M'Gar\n39,30\n59,61\n1,08\nCông ty LN Buôn Wing\n24,71\n75,29\nCông ty LN Buôn Ya Wam\n100,00\nTT ĐTPT CS Ea H'Đinh\n58,90\n41,10\nCông ty 15\n100,00\nNông trường Cao su Phú Xuân\n86,59\n13,41\nNông trường Cao su 30/4\n100,00\nIX\nHuyện Ea Kar\n1\nĐất chuyên trồng lúa nước\nCông ty cà phê 720\n45,61\n28,02\n26,37\nCông ty cà phê 721\n5,27\n82,07\n12,66\nCông ty cà phê 716\n16,52\n70,65\n12,83\n2\nĐất cây hàng năm khác\nCông ty Lâm nghiệp EaKar\n95,45\n4,55\n3\nĐất trồng cà phê\nCông ty cà phê 49\n54,28\n45,72\nCông ty cà phê 52\n57,25\n42,75\nCông ty cà phê 720\n58,41\n41,59\nCông ty cà phê 721\n17,62\n58,83\n23,55\nCông ty XNK-CF 722\n100,00\nCông ty cà phê 716\n25,38\n38,50\n36,12\n4\nĐất trồng cây lâu năm khác\nCông ty cà phê 52\n100,00\nCông ty cà phê 716\n68,60\n31,40\nX\nHuyện M'Đrắk\n1\nĐất chuyên trồng lúa nước\nCông ty cà phê 715A\n44,23\n53,33\n2,44\n2\nĐất lúa nước còn lại\nCông ty cà phê 715A\n100,00\n3\nĐất cây hàng năm khác\nCông ty cà phê 715B\n49,46\n21,86\n28,67\nCông ty Lâm nghiệp M'Đrắk\n94,06\n5,94\nCông ty cà phê 715C\n29,91\n35,28\n34,81\nCông ty cà phê 715A\n67,22\n12,91\n19,87\n4\nĐất trồng cà phê\nCông ty cà phê 715A\n69,11\n30,89\nCông ty cà phê 715B\n100,00\nCông ty cà phê 715C\n93,29\n6,71\n5\nĐất trồng cây lâu năm khác\nCông ty cà phê 715A\n70,29\n29,71\nX\nHuyện Krông Pắc\n1\nĐất chuyên trồng lúa nước\nCông ty cà phê 719\n88,15\n11,85\nC180\n100,00\n2\nĐất trồng cà phê\nCông ty cà phê Tháng 10\n72,11\n27,89\nCông ty cà phê 719\n68,34\n31,66\nCông ty 53\n65,82\n34,18\nCông ty cà phê Thắng Lợi\n77,33\n22,67\nCông ty cà phê Cư Pul\n79,37\n20,63\nCông ty cà phê Phước An\n100,00\nCông ty LN Phước An\n74,42\n25,58\nCông ty cà phê 720\n65,00\n35,00\nC180\n100,00\nTrung tâm Giáo dục việc làm\n100,00\n3\nĐất trồng cao su\nCông ty LN Phước An\n100,00\n4\nĐất trồng cây lâu năm khác\nCông ty cà phê 719\n100,00\nCông ty cà phê Tháng 10\n100,00\nCông ty cà phê Cư Pul\n100,00\nĐan viên Thiên Hòa\n100,00\nXII\nHuyện Krông Ana\n1\nĐất trồng cà phê\nCông ty CF Krông Ana\n78,84\n21,15\n0,01\nCông ty SX và KDTH Krông Ana\n64,89\n35,11\nXIII\nHuyện Cư Kuin\n1\nĐất trồng cà phê\nCông ty cà phê Việt Đức\n76,01\n19,64\n4,35\nCông ty cà phê Việt Thắng\n72,87\n27,13\nCông ty cà phê Ea Tiêu\n75,47\n24,53\nCông ty cà phê Ea Sim\n72,5\n27,5\nCông ty cà phê Ea Hning\n62,63\n37,37\nCông ty cà phê Ea Ktur\n75,79\n24,21\nCông ty cà phê Chư Quynh\n63,59\n36,41\n2\nĐất trồng cao su\nCông ty cà phê Việt Đức\n100,00\nNông trường cao su 19/8\n20,79\n79,21\n3\nĐất trồng cây lâu năm khác\nCông ty cà phê Ea Ktur\n100,00\nCông ty cà phê Chư Quynh\n24,26\n75,74\nXIV\nHuyện Lắk\n1\nĐất chuyên trồng lúa nước\nBQL LSMT Hồ Lắk\n100\nBQL rừng đặc dụng Nam Ka\n100\n2\nĐất lúa nước còn lại\nBQL LSMT Hồ Lắk\n42,00\n58,00\nCông ty Lâm nghiệp Lắk\n6,90\n36,88\n56,22\nBQL rừng đặc dụng Nam Ka\n77,10\n22,90\n3\nĐất cây hàng năm khác\nBQL LSMT Hồ Lắk\n9,82\n48,14\n42,04\nCông ty Lâm nghiệp Lắk\n4,24\n85,54\n10,21\nBQL rừng đặc dụng Nam Ka\n39,72\n56,49\n3,79\n4\nĐất trồng cà phê\nBQL rừng đặc dụng Nam Ka\n57,02\n42,98\n5\nĐất trồng cây lâu năm khác\nCông ty Lâm nghiệp Lắk\n100"
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP; - VP BCĐ TW về phòng, chống tham nhũng; - HĐND, UBND tỉnh Đắk Lắk; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN, Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, KTTH (5b)"
+      ],
+      "signers": [
+        "THỦ TƯỚNG CHÍNH PHỦ ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 23/2011/QĐ-TTg Hà Nội, ngày 15 tháng 04 năm 2011 QUYẾT ĐỊNH VỀ VIỆC PHÊ DUYỆT HẠNG ĐẤT TÍNH THUẾ SỬ DỤNG ĐẤT NÔNG NGHIỆP TẠI TỈNH ĐẮK LẮK THỦ TƯỚNG CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Căn cứ Luật Thuế sử dụng đất nông nghiệp ngày 10 tháng 7 năm 1993; Căn cứ Nghị định số 73/CP ngày 25 tháng 10 năm 1993 của Chính phủ quy định chi tiết việc phân hạng tính thuế sử dụng đất nông nghiệp; Xét đề nghị của Bộ trưởng Bộ Tài chính, QUYẾT ĐỊNH: Điều 1. Phê duyệt hạng đất tính thuế sử dụng đất nông nghiệp tại tỉnh Đắk Lắk theo các Phụ lục I, II ban hành kèm theo Quyết định này. Điều 2. Hạng đất tính thuế sử dụng đất nông nghiệp quy định tại Điều 1 Quyết định này được sử dụng ổn định trong thời gian 10 năm, từ năm 2011 đến hết năm 2020 . Trong thời hạn ổn định hạng đất tính thuế, đối với vùng Nhà nước có đầu tư lớn về giao thông, thủy lợi, cải tạo đất và các biện pháp khác đem lại hiệu quả kinh tế cao, Ủy ban nhân dân tỉnh điều chỉnh hạng đất tính thuế trình Thủ tướng Chính phủ phê duyệt. Điều 3. Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk căn cứ vào hạng đất tính thuế sử dụng đất nông nghiệp quy định tại Điều 1 Quyết định này chỉ đạo, hướng dẫn việc tính thuế và lập sổ bộ thuế đến từng hộ nộp thuế ở địa phương. Điều 4. Quyết định này có hiệu lực từ ngày 01 tháng 6 năm 2011, áp dụng cho kỳ tính thuế từ năm 2011 trở đi và thay thế quy định về phân hạng đất tính thuế sử dụng đất nông nghiệp của tỉnh Đắk Lắk tại Quyết định số 326/TTg ngày 18 tháng 5 năm 1996 của Thủ tướng Chính phủ. Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk chịu trách nhiệm thi hành Quyết định này. Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP; - VP BCĐ TW về phòng, chống tham nhũng; - HĐND, UBND tỉnh Đắk Lắk; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN, Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, KTTH (5b) THỦ TƯỚNG Nguyễn Tấn Dũng PHỤ LỤC I TỔNG HỢP DIỆN TÍCH ĐẤT THEO PHÂN CẤP ĐỊA HÌNH (Ban hành kèm theo Quyết định số 23/2011/QĐ-TTg ngày 15 tháng 4 năm 2011 của Thủ tướng Chính phủ) ĐVT: ha Đơn vị hành chính Toàn tỉnh Cây lúa Diện tích lúa toàn tỉnh D. tích lúa phân cấp Chuyên lúa Lúa còn lại Tổng lúa B. Vàn C. Trũng Tổng cộng 477.563,90 25.077,43 29.302,13 54.379,55 14.849,36 39.530,20 1. TP. Buôn Ma Thuột 26.729,12 1.939,34 399,65 2.338,99 0,00 2.338,99 2. Thị xã Buôn Hồ 23.410,96 756,45 519,16 1.275,61 667,70 607,91 3. Huyện Ea Hleo 57.206,65 373,59 981,85 1.355,45 1.355,45 0,00 4. Huyện Ea Súp 26.539,65 1.624,49 6.031,33 7.655,82 1.889,79 5.766,03 5. Huyện Krông Năng 38.007,49 1.029,34 643,62 1.672,96 -0,80 1.673,76 6. Huyện Krông Búk 28.690,02 119,26 261,58 380,84 75,22 305,62 7. Huyện Bôn Đôn 17.858,13 1.199,27 1.094,74 2.294,01 4,01 2.290,00 8. Huyện Cư M'Gar 60.145,00 1.774,77 513,94 2.288,71 0,00 2.288,71 9. Huyện Ea Kar 47.200,48 3.329,17 1.301,23 4.630,40 1.684,22 2.946,18 10. Huyện M'Đrăk 24.754,68 1.489,08 1.009,84 2.498,92 214,20 2.284,72 11. Huyện Krông Pắc 41.962,92 4.152,10 3.417,55 7.569,65 526,59 7.043,06 12. Huyện Krông Bông 25.562,35 1.511,29 2.772,33 4.283,62 2.876,05 1.407,57 13. Huyện Krông Ana 22.457,56 2.050,74 3.450,18 5.500,93 1.163,71 4.337,22 14. Huyện Lăk 15.613,79 2.818,37 4.850,23 7.668,61 2.370,11 5.298,50 15. Huyện Cư Kuin 21.605,48 910,16 2.054,89 2.965,02 2.023,12 941,93 Đơn vị hành chính Toàn tỉnh Cây hàng năm khác Tổng cộng Cấp I Cấp II Cấp III (0-8) (8-15) (15-25) Tổng cộng 477.563,90 151.354,00 93.160,35 39.642,32 18.569,33 1. TP. Buôn Ma Thuột 26.729,12 5.092,89 4.951,46 141,43 0,00 2. Thị xã Buôn Hồ 23.410,96 4.581,64 1.255,69 3.020,70 305,25 3. Huyện Ea Hleo 57.206,64 21.381,64 9.934,94 6.515,30 4.931,40 4. Huyện Ea Súp 26.539,27 3.995,84 3.995,84 0,00 0,00 5. Huyện Krông Năng 38.007,49 7.948,47 1.417,94 4.062,89 2.467,64 6. Huyện Krông Búk 28.690,02 4.107,55 22,66 1.779,32 2.305,57 7. Huyện Bôn Đôn 17.858,13 7.753,10 7.122,09 458,70 172,31 8. Huyện Cư M'Gar 60.145,00 9.551,08 6.106,91 2.076,02 1.368,15 9. Huyện Ea Kar 47.200,48 27.461,19 19.416,73 7.183,67 860,79 10. Huyện M'Đrăk 24.754,68 16.054,56 9.210,37 5.558,05 1.286,14 11. Huyện Krông Pắc 41.962,92 11.959,19 9.232,89 2.414,35 311,95 12. Huyện Krông Bông 25.562,35 17.154,25 11.629,73 2.858,57 2.665,95 13. Huyện Krông Ana 22.457,57 5.472,53 4.499,07 739,06 234,40 14. Huyện Lăk 15.613,79 5.677,43 2.753,56 1.461,55 1.462,32 15. Huyện Cư Kuin 21.605,48 3.162,65 1.610,48 1.354,71 197,46 Đơn vị hành chính Toàn tỉnh Cây lâu năm Tổng cộng Cấp I Cấp II Cấp III (0-8) (8-15) (15-25) Tổng cộng 477.563,90 271.830,36 137.188,50 75.723,33 30.350,84 1. TP. Buôn Ma Thuột 26.729,12 19.297,24 14.308,24 4.853,56 135,44 2. Thị xã Buôn Hồ 23.410,96 17.553,71 4.873,11 9.902,50 2.778,10 3. Huyện Ea Hleo 57.206,65 34.289,56 10.522,96 18.628,70 5.137,90 4. Huyện Ea Súp 26.539,27 14.887,61 14.615,29 272,32 0,00 5. Huyện Krông Năng 38.007,49 28.386,06 11.302,49 11.753,05 5348,52 6. Huyện Krông Búk 28.690,02 24.201,63 2.283,23 12.586,41 9.331,99 7. Huyện Bôn Đôn 17.858,13 7.811,02 6.811,52 609,20 390,30 8. Huyện Cư M'Gar 60.145,00 48.305,22 31.539,78 10.157,37 6.788,06 9. Huyện Ea Kar 47.200,48 15.108,89 12.518,41 1.558,04 1.032,44 10. Huyện M'Đrăk 24.754,68 6.201,20 3.316,74 1.681,69 1.202,77 11. Huyện Krông Pắc 41.962,92 22.434,08 14.665,33 5.356,50 2.412,25 12. Huyện Krông Bông 25.562,35 4.124,48 2.638,73 1.149,05 336,70 13. Huyện Krông Ana 22.457,56 11.484,11 6.697,93 3.744,00 1.042,18 14. Huyện Lăk 15.613,79 2.267,76 1.411,09 513,59 343,08 15. Huyện Cư Kuin 21.605,48 15.477,79 6.561,58 8.454,40 461,81 PHỤ LỤC II CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP (Ban hành kèm theo Quyết định số 23/2011/QĐ-TTg ngày 15 tháng 4 năm 2011 của Thủ tướng Chính phủ) I. CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP THEO ĐỊA BÀN (Đơn vị tính: %) Loại cây trồng và hạng đất Toàn tỉnh Buôn Ma Thuột Huyện Buôn Hồ Huyện Ea Hleo Huyện Ea Súp I. ĐẤT CÂY HÀNG NĂM 1. Đất chuyên trồng lúa nước 100,00 100,00 100,00 100,00 100,00 Hạng I 14,01 6,93 18,64 0,00 100,00 Hạng II 40,77 60,94 64,73 23,25 0,00 Hạng III 31,43 19,38 16,63 76,75 0,00 Hạng IV 9,43 12,75 0,00 0,00 0,00 Hạng V 3,17 0,00 0,00 0,00 0,00 Hạng VI 1,19 0,00 0,00 0,00 0,00 2. Đất trồng lúa còn lại 100,00 100,00 100,00 100,00 100,00 Hạng I 0,59 3,60 0,00 0,00 0,00 Hạng II 22,17 21,89 0,58 6,02 27,42 Hạng III 47,10 51,38 9,96 40,46 54,53 Hạng IV 24,09 23,13 89,46 53,53 18,05 Hạng V 4,41 0,00 0,00 0,00 0,00 Hạng VI 1,63 0,00 0,00 0,00 0,00 3. Đất trồng cây hàng năm khác 100,00 100,00 100,00 100,00 100,00 Hạng I 0,40 0,00 0,00 0,00 0,00 Hạng II 16,40 71,46 2,18 9,42 38,87 Hạng III 49,36 28,54 92,15 65,38 61,13 Hạng IV 23,60 0,00 5,67 23,30 0,00 Hạng V 9,46 0,00 0,00 1,90 0,00 Hạng VI 0,77 0,00 0,00 0,00 0,00 II. ĐẤT CÂY LÂU NĂM 1. Đất trồng cà phê 100,00 100,00 100,00 100,00 0,00 Hạng I 45,80 59,65 46,75 15,43 0,00 Hạng II 33,98 32,03 33,22 59,75 Hạng III 17,05 8,33 20,03 22,98 Hạng IV 2,60 0,00 0,00 1,84 Hạng V 0,56 0,00 0,00 0,00 2. Đất trồng cao su 100,00 100,00 100,00 100,00 0,00 Hạng I 28,22 77,15 38,05 12,78 0,00 Hạng II 59,35 22,85 58,36 73,95 Hạng III 10,46 0,00 3,59 13,28 Hạng IV 1,97 0,00 0,00 0,00 Hạng V 0,00 0,00 0,00 0,00 3. Đất trồng cây lâu năm khác 100,00 100,00 100,00 100,00 100,00 Hạng I 1,32 17,98 0,00 2,71 0,00 Hạng II 21,43 73,83 29,47 51,81 0,00 Hạng III 37,74 8,19 70,53 30,70 13,64 Hạng IV 38,23 0,00 0,00 14,30 85,74 Hạng V 1,29 0,00 0,00 0,47 0,62 Loại cây trồng và hạng đất Huyện Krông Năng Huyện Krông Búk Huyện Buôn Đôn Huyện CưM'gar Huyện Ea Kar I. ĐẤT CÂY HÀNG NĂM 1. Đất chuyên trồng lúa nước 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,00 5,28 Hạng II 27,78 39,34 8,76 41,64 23,60 Hạng III 72,22 60,66 69,14 56,89 31,15 Hạng IV 0,00 0,00 22,10 1,47 13,76 Hạng V 0,00 0,00 0,00 0,00 17,49 Hạng VI 0,00 0,00 0,00 0,00 8,72 2. Đất trồng lúa còn lại 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,00 0,00 Hạng II 0,00 5,35 1,94 0,00 0,00 Hạng III 55,30 3,29 33,06 0,00 20,77 Hạng IV 44,70 16,06 65,00 100,00 51,56 Hạng V 0,00 75,30 0,00 0,00 25,82 Hạng VI 0,00 0,00 0,00 1,85 3. Đất trồng cây hàng năm khác 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 1,00 0,00 Hạng II 0,00 0,00 35,92 9,58 1,17 Hạng III 10,77 74,48 64,08 86,08 22,01 Hạng IV 41,88 54,50 0,00 3,33 54,84 Hạng V 47,35 1,02 0,00 0,00 20,94 Hạng VI 0,00 0,00 0,00 0,00 1,04 II. ĐẤT CÂY LÂU NĂM 1. Đất trồng cà phê 100,00 100,00 100,00 100,00 100,00 Hạng I 40,40 41,01 0,00 68,22 28,79 Hạng II 28,04 39,88 14,65 22,35 33,95 Hạng III 17,96 19,11 72,60 9,43 37,26 Hạng IV 9,84 0,00 12,75 0,00 0,00 Hạng V 3,76 0,00 0,00 0,00 0,00 2. Đất trồng cao su 100,00 100,00 0,00 100,00 0,00 Hạng I 0,00 0,00 0,00 56,60 0,00 Hạng II 75,59 73,47 40,63 Hạng III 16,74 26,53 2,77 Hạng IV 7,68 0,00 0,00 Hạng V 0,00 0,00 0,00 3. Đất trồng cây lâu năm khác 100,00 100,00 100,00 100,00 Hạng I 1,58 0,00 0,00 0,00 0,00 Hạng II 0,00 44,35 0,78 67,63 4,17 Hạng III 3,49 55,65 47,33 32,37 73,04 Hạng IV 87,00 0,00 50,65 0,00 22,79 Hạng V 7,92 0,00 1,24 0,00 0,00 Loại cây trồng và hạng đất Huyện M'Đrắk Huyện Krông Pắc Huyện Krông Bông Huyện Krông Ana Huyện H.Lắk Huyện Cư Kuin I. ĐẤT CÂY HÀNG NĂM 1. Đất chuyên trồng lúa nước 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 9,70 0,00 3,54 16,98 53,16 Hạng II 8,50 86,46 57,34 30,64 39,54 19,43 Hạng III 8,91 3,84 42,66 48,94 43,48 25,81 Hạng IV 67,68 0,00 0,00 16,87 0,00 1,59 Hạng V 14,32 0,00 0,00 0,00 0,00 0,00 Hạng VI 0,59 0,00 0,00 0,00 0,00 0,00 2. Đất trồng lúa còn lại 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,21 0,04 7,30 Hạng II 0,00 5,60 39,15 19,72 32,14 55,59 Hạng III 0,00 86,66 45,71 35,56 60,52 22,93 Hạng IV 5,05 7,74 15,14 37,07 7,31 14,19 Hạng V 49,90 0,00 0,00 7,44 0,00 0,00 Hạng VI 45,05 0,00 0,00 0,00 0,00 0,00 3. Đất trồng cây hàng năm khác 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,33 0,00 15,40 Hạng II 1,70 74,51 2,11 15,72 32,06 39,95 Hạng III 31,00 23,42 76,05 75,40 57,17 40,32 Hạng IV 39,71 2,07 17,07 8,54 10,77 4,33 Hạng V 22,07 0,00 4,76 0,00 0,00 0,00 Hạng VI 5,52 0,00 0,00 0,00 0,00 0,00 II. ĐẤT CÂY LÂU NĂM 1. Đất trồng cà phê 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 49,56 0,00 62,70 0,00 60,92 Hạng II 0,00 45,56 13,45 35,90 1,11 38,55 Hạng III 63,74 4,88 64,92 1,40 81,46 0,53 Hạng IV 31,44 0,00 21,57 0,00 17,44 0,00 Hạng V 4,82 0,00 0,06 0,00 0,00 0,00 2. Đất trồng cao su 0,00 100,00 0,00 0,00 0,00 100,00 Hạng I 0,00 0,00 0,00 0,00 0,00 18,16 Hạng II 0,00 81,84 Hạng III 42,96 0,00 Hạng IV 57,04 0,00 Hạng V 0,00 0,00 3. Đất trồng cây lâu năm 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 5,11 0,00 5,30 Hạng II 0,00 7,29 0,25 40,93 5,41 33,63 Hạng III 10,50 53,14 66,75 47,13 63,74 53,00 Hạng IV 72,83 39,57 33,00 6,83 30,85 8,08 Hạng V 16,67 0,00 0,00 0,00 0,00 0,00 II. CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP CỦA CÁC DOANH NGHIỆP THEO ĐỊA BÀN. TT Phân loại cây trồng theo các doanh nghiệp Cơ cấu hạng đất (%) H1 H2 H3 H4 H5 I Buôn Ma Thuột 1 Đất chuyên trồng lúa nước Trại lúa Hòa Xuân 100 Công ty Đray Hlinh 100 2 Đất lúa nước còn lại Công ty Đray Hlinh 100 3 Đất cây hàng năm khác Công ty Đray Hlinh 72,66 27,34 Công ty cà phê Buôn Mê Thuột 100 4 Đất trồng cà phê Công ty cà phê Buôn Mê Thuột 64,33 35,67 Công ty cà phê Đoàn Kết 24,62 75,38 Công ty cà phê Thắng Lợi 100 Viện KHNLN Tây Nguyên 50 50 Công ty cà phê Việt Thắng 62,83 37,17 Công ty cà phê Đray Hlinh 64,6 35,4 5 Đất trồng cao su Công ty cao su Đắk Lắk 83,62 16,38 Viện KHNLN Tây Nguyên 100 II Thị xã Buôn Hồ 1 Đất trồng cà phê Công ty cà phê Buôn Hồ 100 Nông trường cao su Cư Bao 100 2 Đất trồng cao su Nông trường cao su Cư Bao 39,47 60,53 Nông trường cao su Phú Xuân 100 III Huyện Ea Hleo 1 Đất lúa nước còn lại Công ty Lâm nghiệp Ea Wy 100 Công ty Lâm nghiệp Ea Hleo 100 Công ty Lâm nghiệp Thuần Mẫn 100 2 Đất cây hàng năm khác Công ty LN Thuận Mẫn 12,77 66,24 20,99 Công ty cao su Chư Pal 100 Công ty lâm nghiệp Ea Wy 1,73 49,99 48,28 Công ty LN Ea Hleo 62,85 37,15 Nông trường Hồ Lâm 100 3 Đất trồng cà phê Công ty cà phê Thuần Mẫn 93,17 6,83 Cty cà phê Phước An 71,68 26,20 2,12 Công ty LN Ea Wy 30,77 69,23 Nông trường Hồ Lâm 100 4 Đất trồng cao su Công ty cao su Ea Hleo 14,46 72,41 13,13 Công ty lâm nghiệp Thuần Mẫn 100 5 Đất trồng cây lâu năm khác Công ty lâm nghiệp Thuần Mẫn 6,64 75,57 17,79 Công ty lâm nghiệp Ea Wy 61,86 26,61 11,53 Công ty lâm nghiệp Ea Hleo 18,74 81,26 Công ty lâm nghiệp Chư Pal 100 IV Huyện Ea Súp 1 Đất chuyên trồng lúa nước Công ty lâm nghiệp Cư Mlanh 100,00 Công ty lâm nghiệp Rừng Xanh 100,00 2 Đất lúa nước còn lại Công ty lâm nghiệp Cư Mlanh 100,00 Công ty lâm nghiệp Rừng Xanh 100,00 Trung Đoàn 736 100,00 3 Đất cây hàng năm khác Công ty lâm nghiệp Cư Mlanh 73,55 26,45 Công ty lâm nghiệp Rừng Xanh 74,63 25,37 Công ty lâm nghiệp Ya Lốp 100 4 Đất trồng cây lâu năm khác Công ty lâm nghiệp Cư Mlanh 22,08 77,92 Công ty lâm nghiệp Rừng Xanh 100,00 Trung Đoàn 725 100,00 Trung Đoàn 736 100,00 Trung Đoàn 737 97,16 2,84 Trung Đoàn 739 100,00 0 V Huyện Krông Năng 1 Đất chuyên trồng lúa nước Công ty cao su Krông Buk 100,00 2 Đất cây hàng năm khác Công ty Cao su Krông Buk 26,29 73,71 Ban QLDA - Rừng PHĐN 36,43 63,57 Công ty cà phê 49 63,24 36,76 3 Đất trồng cà phê Công ty Cao su Krông Bul 22,66 30,63 25,47 11,46 9,77 Nông trường Cà phê Đliêza 20,49 51,22 28,29 Ban QLDA - Rừng PHĐN 71,84 28,16 Công ty Cà phê 49 61,08 33,67 5,25 4 Đất trồng cao su Công ty Cao su Krông Buk 79,15 12,60 8,24 VI Huyện Krông Búk 1 Đất lúa nước còn lại Nông trường cao su Chư Kbô 33,33 66,67 2 Đất trồng cà phê Công ty cà phê An Thuận 38,38 51,52 10,1 Nông trường Cao su Chư Kbô 88,91 11,09 Công ty cà phê Buôn Hồ 56,03 43,97 3 Đất trồng cao su Nông trường Cao su Chư Kbô 67,50 32,50 VII Huyện Buôn Đôn 1 Đất lúa nước còn lại Vườn Quốc gia Yok Đôn 60,08 39,92 2 Đất cây hàng năm khác Vườn Quốc gia Yok Đôn 31,3 68,7 Công ty cao su Đắk Lắk 100 3 Đất trồng cây lâu năm khác Vườn Quốc gia Yok Đôn 100,00 Công ty cao su Đắk Lắk 100,00 VIII Huyện Cư M'gar 1 Đất chuyên trồng lúa nước Công ty Cà phê Ea Pôk 100,00 2 Đất cây hàng năm khác Công ty Cà phê Ea Pôk 41,38 58,62 3 Đất trồng cà phê Công ty Cà phê Ea Pôk 94,96 5,04 Công ty 53 100,00 Công ty Cà phê Ea Tul 54,77 45,23 Công ty Cà phê Đrao 83,65 16,35 Công ty 15 90,23 9,77 4 Đất trồng cao su Nông trường Cao su Cuôr Đăng 60,22 39,78 Nông trường Cao su Cư M'Gar 39,30 59,61 1,08 Công ty LN Buôn Wing 24,71 75,29 Công ty LN Buôn Ya Wam 100,00 TT ĐTPT CS Ea H'Đinh 58,90 41,10 Công ty 15 100,00 Nông trường Cao su Phú Xuân 86,59 13,41 Nông trường Cao su 30/4 100,00 IX Huyện Ea Kar 1 Đất chuyên trồng lúa nước Công ty cà phê 720 45,61 28,02 26,37 Công ty cà phê 721 5,27 82,07 12,66 Công ty cà phê 716 16,52 70,65 12,83 2 Đất cây hàng năm khác Công ty Lâm nghiệp EaKar 95,45 4,55 3 Đất trồng cà phê Công ty cà phê 49 54,28 45,72 Công ty cà phê 52 57,25 42,75 Công ty cà phê 720 58,41 41,59 Công ty cà phê 721 17,62 58,83 23,55 Công ty XNK-CF 722 100,00 Công ty cà phê 716 25,38 38,50 36,12 4 Đất trồng cây lâu năm khác Công ty cà phê 52 100,00 Công ty cà phê 716 68,60 31,40 X Huyện M'Đrắk 1 Đất chuyên trồng lúa nước Công ty cà phê 715A 44,23 53,33 2,44 2 Đất lúa nước còn lại Công ty cà phê 715A 100,00 3 Đất cây hàng năm khác Công ty cà phê 715B 49,46 21,86 28,67 Công ty Lâm nghiệp M'Đrắk 94,06 5,94 Công ty cà phê 715C 29,91 35,28 34,81 Công ty cà phê 715A 67,22 12,91 19,87 4 Đất trồng cà phê Công ty cà phê 715A 69,11 30,89 Công ty cà phê 715B 100,00 Công ty cà phê 715C 93,29 6,71 5 Đất trồng cây lâu năm khác Công ty cà phê 715A 70,29 29,71 X Huyện Krông Pắc 1 Đất chuyên trồng lúa nước Công ty cà phê 719 88,15 11,85 C180 100,00 2 Đất trồng cà phê Công ty cà phê Tháng 10 72,11 27,89 Công ty cà phê 719 68,34 31,66 Công ty 53 65,82 34,18 Công ty cà phê Thắng Lợi 77,33 22,67 Công ty cà phê Cư Pul 79,37 20,63 Công ty cà phê Phước An 100,00 Công ty LN Phước An 74,42 25,58 Công ty cà phê 720 65,00 35,00 C180 100,00 Trung tâm Giáo dục việc làm 100,00 3 Đất trồng cao su Công ty LN Phước An 100,00 4 Đất trồng cây lâu năm khác Công ty cà phê 719 100,00 Công ty cà phê Tháng 10 100,00 Công ty cà phê Cư Pul 100,00 Đan viên Thiên Hòa 100,00 XII Huyện Krông Ana 1 Đất trồng cà phê Công ty CF Krông Ana 78,84 21,15 0,01 Công ty SX và KDTH Krông Ana 64,89 35,11 XIII Huyện Cư Kuin 1 Đất trồng cà phê Công ty cà phê Việt Đức 76,01 19,64 4,35 Công ty cà phê Việt Thắng 72,87 27,13 Công ty cà phê Ea Tiêu 75,47 24,53 Công ty cà phê Ea Sim 72,5 27,5 Công ty cà phê Ea Hning 62,63 37,37 Công ty cà phê Ea Ktur 75,79 24,21 Công ty cà phê Chư Quynh 63,59 36,41 2 Đất trồng cao su Công ty cà phê Việt Đức 100,00 Nông trường cao su 19/8 20,79 79,21 3 Đất trồng cây lâu năm khác Công ty cà phê Ea Ktur 100,00 Công ty cà phê Chư Quynh 24,26 75,74 XIV Huyện Lắk 1 Đất chuyên trồng lúa nước BQL LSMT Hồ Lắk 100 BQL rừng đặc dụng Nam Ka 100 2 Đất lúa nước còn lại BQL LSMT Hồ Lắk 42,00 58,00 Công ty Lâm nghiệp Lắk 6,90 36,88 56,22 BQL rừng đặc dụng Nam Ka 77,10 22,90 3 Đất cây hàng năm khác BQL LSMT Hồ Lắk 9,82 48,14 42,04 Công ty Lâm nghiệp Lắk 4,24 85,54 10,21 BQL rừng đặc dụng Nam Ka 39,72 56,49 3,79 4 Đất trồng cà phê BQL rừng đặc dụng Nam Ka 57,02 42,98 5 Đất trồng cây lâu năm khác Công ty Lâm nghiệp Lắk 100",
+        "THỦ TƯỚNG CHÍNH PHỦ ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 23/2011/QĐ-TTg Hà Nội, ngày 15 tháng 04 năm 2011 QUYẾT ĐỊNH VỀ VIỆC PHÊ DUYỆT HẠNG ĐẤT TÍNH THUẾ SỬ DỤNG ĐẤT NÔNG NGHIỆP TẠI TỈNH ĐẮK LẮK THỦ TƯỚNG CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 25 tháng 12 năm 2001; Căn cứ Luật Thuế sử dụng đất nông nghiệp ngày 10 tháng 7 năm 1993; Căn cứ Nghị định số 73/CP ngày 25 tháng 10 năm 1993 của Chính phủ quy định chi tiết việc phân hạng tính thuế sử dụng đất nông nghiệp; Xét đề nghị của Bộ trưởng Bộ Tài chính, QUYẾT ĐỊNH: Điều 1. Phê duyệt hạng đất tính thuế sử dụng đất nông nghiệp tại tỉnh Đắk Lắk theo các Phụ lục I, II ban hành kèm theo Quyết định này. Điều 2. Hạng đất tính thuế sử dụng đất nông nghiệp quy định tại Điều 1 Quyết định này được sử dụng ổn định trong thời gian 10 năm, từ năm 2011 đến hết năm 2020 . Trong thời hạn ổn định hạng đất tính thuế, đối với vùng Nhà nước có đầu tư lớn về giao thông, thủy lợi, cải tạo đất và các biện pháp khác đem lại hiệu quả kinh tế cao, Ủy ban nhân dân tỉnh điều chỉnh hạng đất tính thuế trình Thủ tướng Chính phủ phê duyệt. Điều 3. Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk căn cứ vào hạng đất tính thuế sử dụng đất nông nghiệp quy định tại Điều 1 Quyết định này chỉ đạo, hướng dẫn việc tính thuế và lập sổ bộ thuế đến từng hộ nộp thuế ở địa phương. Điều 4. Quyết định này có hiệu lực từ ngày 01 tháng 6 năm 2011, áp dụng cho kỳ tính thuế từ năm 2011 trở đi và thay thế quy định về phân hạng đất tính thuế sử dụng đất nông nghiệp của tỉnh Đắk Lắk tại Quyết định số 326/TTg ngày 18 tháng 5 năm 1996 của Thủ tướng Chính phủ. Điều 5. Các Bộ trưởng, Thủ trưởng cơ quan ngang Bộ, Thủ trưởng cơ quan thuộc Chính phủ, Chủ tịch Ủy ban nhân dân tỉnh Đắk Lắk chịu trách nhiệm thi hành Quyết định này. Nơi nhận: - Ban Bí thư Trung ương Đảng; - Thủ tướng, các Phó Thủ tướng Chính phủ; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc CP; - VP BCĐ TW về phòng, chống tham nhũng; - HĐND, UBND tỉnh Đắk Lắk; - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Chủ tịch nước; - Hội đồng Dân tộc và các Ủy ban của Quốc hội; - Văn phòng Quốc hội; - Tòa án nhân dân tối cao; - Viện kiểm sát nhân dân tối cao; - Kiểm toán Nhà nước; - Ủy ban Giám sát tài chính Quốc gia; - Ngân hàng Chính sách Xã hội; - Ngân hàng Phát triển Việt Nam; - UBTW Mặt trận Tổ quốc Việt Nam; - Cơ quan Trung ương của các đoàn thể; - VPCP: BTCN, các PCN, Cổng TTĐT, các Vụ, Cục, đơn vị trực thuộc, Công báo; - Lưu: Văn thư, KTTH (5b) THỦ TƯỚNG Nguyễn Tấn Dũng PHỤ LỤC I TỔNG HỢP DIỆN TÍCH ĐẤT THEO PHÂN CẤP ĐỊA HÌNH (Ban hành kèm theo Quyết định số 23/2011/QĐ-TTg ngày 15 tháng 4 năm 2011 của Thủ tướng Chính phủ) ĐVT: ha Đơn vị hành chính Toàn tỉnh Cây lúa Diện tích lúa toàn tỉnh D. tích lúa phân cấp Chuyên lúa Lúa còn lại Tổng lúa B. Vàn C. Trũng Tổng cộng 477.563,90 25.077,43 29.302,13 54.379,55 14.849,36 39.530,20 1. TP. Buôn Ma Thuột 26.729,12 1.939,34 399,65 2.338,99 0,00 2.338,99 2. Thị xã Buôn Hồ 23.410,96 756,45 519,16 1.275,61 667,70 607,91 3. Huyện Ea Hleo 57.206,65 373,59 981,85 1.355,45 1.355,45 0,00 4. Huyện Ea Súp 26.539,65 1.624,49 6.031,33 7.655,82 1.889,79 5.766,03 5. Huyện Krông Năng 38.007,49 1.029,34 643,62 1.672,96 -0,80 1.673,76 6. Huyện Krông Búk 28.690,02 119,26 261,58 380,84 75,22 305,62 7. Huyện Bôn Đôn 17.858,13 1.199,27 1.094,74 2.294,01 4,01 2.290,00 8. Huyện Cư M'Gar 60.145,00 1.774,77 513,94 2.288,71 0,00 2.288,71 9. Huyện Ea Kar 47.200,48 3.329,17 1.301,23 4.630,40 1.684,22 2.946,18 10. Huyện M'Đrăk 24.754,68 1.489,08 1.009,84 2.498,92 214,20 2.284,72 11. Huyện Krông Pắc 41.962,92 4.152,10 3.417,55 7.569,65 526,59 7.043,06 12. Huyện Krông Bông 25.562,35 1.511,29 2.772,33 4.283,62 2.876,05 1.407,57 13. Huyện Krông Ana 22.457,56 2.050,74 3.450,18 5.500,93 1.163,71 4.337,22 14. Huyện Lăk 15.613,79 2.818,37 4.850,23 7.668,61 2.370,11 5.298,50 15. Huyện Cư Kuin 21.605,48 910,16 2.054,89 2.965,02 2.023,12 941,93 Đơn vị hành chính Toàn tỉnh Cây hàng năm khác Tổng cộng Cấp I Cấp II Cấp III (0-8) (8-15) (15-25) Tổng cộng 477.563,90 151.354,00 93.160,35 39.642,32 18.569,33 1. TP. Buôn Ma Thuột 26.729,12 5.092,89 4.951,46 141,43 0,00 2. Thị xã Buôn Hồ 23.410,96 4.581,64 1.255,69 3.020,70 305,25 3. Huyện Ea Hleo 57.206,64 21.381,64 9.934,94 6.515,30 4.931,40 4. Huyện Ea Súp 26.539,27 3.995,84 3.995,84 0,00 0,00 5. Huyện Krông Năng 38.007,49 7.948,47 1.417,94 4.062,89 2.467,64 6. Huyện Krông Búk 28.690,02 4.107,55 22,66 1.779,32 2.305,57 7. Huyện Bôn Đôn 17.858,13 7.753,10 7.122,09 458,70 172,31 8. Huyện Cư M'Gar 60.145,00 9.551,08 6.106,91 2.076,02 1.368,15 9. Huyện Ea Kar 47.200,48 27.461,19 19.416,73 7.183,67 860,79 10. Huyện M'Đrăk 24.754,68 16.054,56 9.210,37 5.558,05 1.286,14 11. Huyện Krông Pắc 41.962,92 11.959,19 9.232,89 2.414,35 311,95 12. Huyện Krông Bông 25.562,35 17.154,25 11.629,73 2.858,57 2.665,95 13. Huyện Krông Ana 22.457,57 5.472,53 4.499,07 739,06 234,40 14. Huyện Lăk 15.613,79 5.677,43 2.753,56 1.461,55 1.462,32 15. Huyện Cư Kuin 21.605,48 3.162,65 1.610,48 1.354,71 197,46 Đơn vị hành chính Toàn tỉnh Cây lâu năm Tổng cộng Cấp I Cấp II Cấp III (0-8) (8-15) (15-25) Tổng cộng 477.563,90 271.830,36 137.188,50 75.723,33 30.350,84 1. TP. Buôn Ma Thuột 26.729,12 19.297,24 14.308,24 4.853,56 135,44 2. Thị xã Buôn Hồ 23.410,96 17.553,71 4.873,11 9.902,50 2.778,10 3. Huyện Ea Hleo 57.206,65 34.289,56 10.522,96 18.628,70 5.137,90 4. Huyện Ea Súp 26.539,27 14.887,61 14.615,29 272,32 0,00 5. Huyện Krông Năng 38.007,49 28.386,06 11.302,49 11.753,05 5348,52 6. Huyện Krông Búk 28.690,02 24.201,63 2.283,23 12.586,41 9.331,99 7. Huyện Bôn Đôn 17.858,13 7.811,02 6.811,52 609,20 390,30 8. Huyện Cư M'Gar 60.145,00 48.305,22 31.539,78 10.157,37 6.788,06 9. Huyện Ea Kar 47.200,48 15.108,89 12.518,41 1.558,04 1.032,44 10. Huyện M'Đrăk 24.754,68 6.201,20 3.316,74 1.681,69 1.202,77 11. Huyện Krông Pắc 41.962,92 22.434,08 14.665,33 5.356,50 2.412,25 12. Huyện Krông Bông 25.562,35 4.124,48 2.638,73 1.149,05 336,70 13. Huyện Krông Ana 22.457,56 11.484,11 6.697,93 3.744,00 1.042,18 14. Huyện Lăk 15.613,79 2.267,76 1.411,09 513,59 343,08 15. Huyện Cư Kuin 21.605,48 15.477,79 6.561,58 8.454,40 461,81 PHỤ LỤC II CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP (Ban hành kèm theo Quyết định số 23/2011/QĐ-TTg ngày 15 tháng 4 năm 2011 của Thủ tướng Chính phủ) I. CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP THEO ĐỊA BÀN (Đơn vị tính: %) Loại cây trồng và hạng đất Toàn tỉnh Buôn Ma Thuột Huyện Buôn Hồ Huyện Ea Hleo Huyện Ea Súp I. ĐẤT CÂY HÀNG NĂM 1. Đất chuyên trồng lúa nước 100,00 100,00 100,00 100,00 100,00 Hạng I 14,01 6,93 18,64 0,00 100,00 Hạng II 40,77 60,94 64,73 23,25 0,00 Hạng III 31,43 19,38 16,63 76,75 0,00 Hạng IV 9,43 12,75 0,00 0,00 0,00 Hạng V 3,17 0,00 0,00 0,00 0,00 Hạng VI 1,19 0,00 0,00 0,00 0,00 2. Đất trồng lúa còn lại 100,00 100,00 100,00 100,00 100,00 Hạng I 0,59 3,60 0,00 0,00 0,00 Hạng II 22,17 21,89 0,58 6,02 27,42 Hạng III 47,10 51,38 9,96 40,46 54,53 Hạng IV 24,09 23,13 89,46 53,53 18,05 Hạng V 4,41 0,00 0,00 0,00 0,00 Hạng VI 1,63 0,00 0,00 0,00 0,00 3. Đất trồng cây hàng năm khác 100,00 100,00 100,00 100,00 100,00 Hạng I 0,40 0,00 0,00 0,00 0,00 Hạng II 16,40 71,46 2,18 9,42 38,87 Hạng III 49,36 28,54 92,15 65,38 61,13 Hạng IV 23,60 0,00 5,67 23,30 0,00 Hạng V 9,46 0,00 0,00 1,90 0,00 Hạng VI 0,77 0,00 0,00 0,00 0,00 II. ĐẤT CÂY LÂU NĂM 1. Đất trồng cà phê 100,00 100,00 100,00 100,00 0,00 Hạng I 45,80 59,65 46,75 15,43 0,00 Hạng II 33,98 32,03 33,22 59,75 Hạng III 17,05 8,33 20,03 22,98 Hạng IV 2,60 0,00 0,00 1,84 Hạng V 0,56 0,00 0,00 0,00 2. Đất trồng cao su 100,00 100,00 100,00 100,00 0,00 Hạng I 28,22 77,15 38,05 12,78 0,00 Hạng II 59,35 22,85 58,36 73,95 Hạng III 10,46 0,00 3,59 13,28 Hạng IV 1,97 0,00 0,00 0,00 Hạng V 0,00 0,00 0,00 0,00 3. Đất trồng cây lâu năm khác 100,00 100,00 100,00 100,00 100,00 Hạng I 1,32 17,98 0,00 2,71 0,00 Hạng II 21,43 73,83 29,47 51,81 0,00 Hạng III 37,74 8,19 70,53 30,70 13,64 Hạng IV 38,23 0,00 0,00 14,30 85,74 Hạng V 1,29 0,00 0,00 0,47 0,62 Loại cây trồng và hạng đất Huyện Krông Năng Huyện Krông Búk Huyện Buôn Đôn Huyện CưM'gar Huyện Ea Kar I. ĐẤT CÂY HÀNG NĂM 1. Đất chuyên trồng lúa nước 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,00 5,28 Hạng II 27,78 39,34 8,76 41,64 23,60 Hạng III 72,22 60,66 69,14 56,89 31,15 Hạng IV 0,00 0,00 22,10 1,47 13,76 Hạng V 0,00 0,00 0,00 0,00 17,49 Hạng VI 0,00 0,00 0,00 0,00 8,72 2. Đất trồng lúa còn lại 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,00 0,00 Hạng II 0,00 5,35 1,94 0,00 0,00 Hạng III 55,30 3,29 33,06 0,00 20,77 Hạng IV 44,70 16,06 65,00 100,00 51,56 Hạng V 0,00 75,30 0,00 0,00 25,82 Hạng VI 0,00 0,00 0,00 1,85 3. Đất trồng cây hàng năm khác 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 1,00 0,00 Hạng II 0,00 0,00 35,92 9,58 1,17 Hạng III 10,77 74,48 64,08 86,08 22,01 Hạng IV 41,88 54,50 0,00 3,33 54,84 Hạng V 47,35 1,02 0,00 0,00 20,94 Hạng VI 0,00 0,00 0,00 0,00 1,04 II. ĐẤT CÂY LÂU NĂM 1. Đất trồng cà phê 100,00 100,00 100,00 100,00 100,00 Hạng I 40,40 41,01 0,00 68,22 28,79 Hạng II 28,04 39,88 14,65 22,35 33,95 Hạng III 17,96 19,11 72,60 9,43 37,26 Hạng IV 9,84 0,00 12,75 0,00 0,00 Hạng V 3,76 0,00 0,00 0,00 0,00 2. Đất trồng cao su 100,00 100,00 0,00 100,00 0,00 Hạng I 0,00 0,00 0,00 56,60 0,00 Hạng II 75,59 73,47 40,63 Hạng III 16,74 26,53 2,77 Hạng IV 7,68 0,00 0,00 Hạng V 0,00 0,00 0,00 3. Đất trồng cây lâu năm khác 100,00 100,00 100,00 100,00 Hạng I 1,58 0,00 0,00 0,00 0,00 Hạng II 0,00 44,35 0,78 67,63 4,17 Hạng III 3,49 55,65 47,33 32,37 73,04 Hạng IV 87,00 0,00 50,65 0,00 22,79 Hạng V 7,92 0,00 1,24 0,00 0,00 Loại cây trồng và hạng đất Huyện M'Đrắk Huyện Krông Pắc Huyện Krông Bông Huyện Krông Ana Huyện H.Lắk Huyện Cư Kuin I. ĐẤT CÂY HÀNG NĂM 1. Đất chuyên trồng lúa nước 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 9,70 0,00 3,54 16,98 53,16 Hạng II 8,50 86,46 57,34 30,64 39,54 19,43 Hạng III 8,91 3,84 42,66 48,94 43,48 25,81 Hạng IV 67,68 0,00 0,00 16,87 0,00 1,59 Hạng V 14,32 0,00 0,00 0,00 0,00 0,00 Hạng VI 0,59 0,00 0,00 0,00 0,00 0,00 2. Đất trồng lúa còn lại 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,21 0,04 7,30 Hạng II 0,00 5,60 39,15 19,72 32,14 55,59 Hạng III 0,00 86,66 45,71 35,56 60,52 22,93 Hạng IV 5,05 7,74 15,14 37,07 7,31 14,19 Hạng V 49,90 0,00 0,00 7,44 0,00 0,00 Hạng VI 45,05 0,00 0,00 0,00 0,00 0,00 3. Đất trồng cây hàng năm khác 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 0,33 0,00 15,40 Hạng II 1,70 74,51 2,11 15,72 32,06 39,95 Hạng III 31,00 23,42 76,05 75,40 57,17 40,32 Hạng IV 39,71 2,07 17,07 8,54 10,77 4,33 Hạng V 22,07 0,00 4,76 0,00 0,00 0,00 Hạng VI 5,52 0,00 0,00 0,00 0,00 0,00 II. ĐẤT CÂY LÂU NĂM 1. Đất trồng cà phê 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 49,56 0,00 62,70 0,00 60,92 Hạng II 0,00 45,56 13,45 35,90 1,11 38,55 Hạng III 63,74 4,88 64,92 1,40 81,46 0,53 Hạng IV 31,44 0,00 21,57 0,00 17,44 0,00 Hạng V 4,82 0,00 0,06 0,00 0,00 0,00 2. Đất trồng cao su 0,00 100,00 0,00 0,00 0,00 100,00 Hạng I 0,00 0,00 0,00 0,00 0,00 18,16 Hạng II 0,00 81,84 Hạng III 42,96 0,00 Hạng IV 57,04 0,00 Hạng V 0,00 0,00 3. Đất trồng cây lâu năm 100,00 100,00 100,00 100,00 100,00 100,00 Hạng I 0,00 0,00 0,00 5,11 0,00 5,30 Hạng II 0,00 7,29 0,25 40,93 5,41 33,63 Hạng III 10,50 53,14 66,75 47,13 63,74 53,00 Hạng IV 72,83 39,57 33,00 6,83 30,85 8,08 Hạng V 16,67 0,00 0,00 0,00 0,00 0,00 II. CƠ CẤU HẠNG ĐẤT SẢN XUẤT NÔNG NGHIỆP CỦA CÁC DOANH NGHIỆP THEO ĐỊA BÀN. TT Phân loại cây trồng theo các doanh nghiệp Cơ cấu hạng đất (%) H1 H2 H3 H4 H5 I Buôn Ma Thuột 1 Đất chuyên trồng lúa nước Trại lúa Hòa Xuân 100 Công ty Đray Hlinh 100 2 Đất lúa nước còn lại Công ty Đray Hlinh 100 3 Đất cây hàng năm khác Công ty Đray Hlinh 72,66 27,34 Công ty cà phê Buôn Mê Thuột 100 4 Đất trồng cà phê Công ty cà phê Buôn Mê Thuột 64,33 35,67 Công ty cà phê Đoàn Kết 24,62 75,38 Công ty cà phê Thắng Lợi 100 Viện KHNLN Tây Nguyên 50 50 Công ty cà phê Việt Thắng 62,83 37,17 Công ty cà phê Đray Hlinh 64,6 35,4 5 Đất trồng cao su Công ty cao su Đắk Lắk 83,62 16,38 Viện KHNLN Tây Nguyên 100 II Thị xã Buôn Hồ 1 Đất trồng cà phê Công ty cà phê Buôn Hồ 100 Nông trường cao su Cư Bao 100 2 Đất trồng cao su Nông trường cao su Cư Bao 39,47 60,53 Nông trường cao su Phú Xuân 100 III Huyện Ea Hleo 1 Đất lúa nước còn lại Công ty Lâm nghiệp Ea Wy 100 Công ty Lâm nghiệp Ea Hleo 100 Công ty Lâm nghiệp Thuần Mẫn 100 2 Đất cây hàng năm khác Công ty LN Thuận Mẫn 12,77 66,24 20,99 Công ty cao su Chư Pal 100 Công ty lâm nghiệp Ea Wy 1,73 49,99 48,28 Công ty LN Ea Hleo 62,85 37,15 Nông trường Hồ Lâm 100 3 Đất trồng cà phê Công ty cà phê Thuần Mẫn 93,17 6,83 Cty cà phê Phước An 71,68 26,20 2,12 Công ty LN Ea Wy 30,77 69,23 Nông trường Hồ Lâm 100 4 Đất trồng cao su Công ty cao su Ea Hleo 14,46 72,41 13,13 Công ty lâm nghiệp Thuần Mẫn 100 5 Đất trồng cây lâu năm khác Công ty lâm nghiệp Thuần Mẫn 6,64 75,57 17,79 Công ty lâm nghiệp Ea Wy 61,86 26,61 11,53 Công ty lâm nghiệp Ea Hleo 18,74 81,26 Công ty lâm nghiệp Chư Pal 100 IV Huyện Ea Súp 1 Đất chuyên trồng lúa nước Công ty lâm nghiệp Cư Mlanh 100,00 Công ty lâm nghiệp Rừng Xanh 100,00 2 Đất lúa nước còn lại Công ty lâm nghiệp Cư Mlanh 100,00 Công ty lâm nghiệp Rừng Xanh 100,00 Trung Đoàn 736 100,00 3 Đất cây hàng năm khác Công ty lâm nghiệp Cư Mlanh 73,55 26,45 Công ty lâm nghiệp Rừng Xanh 74,63 25,37 Công ty lâm nghiệp Ya Lốp 100 4 Đất trồng cây lâu năm khác Công ty lâm nghiệp Cư Mlanh 22,08 77,92 Công ty lâm nghiệp Rừng Xanh 100,00 Trung Đoàn 725 100,00 Trung Đoàn 736 100,00 Trung Đoàn 737 97,16 2,84 Trung Đoàn 739 100,00 0 V Huyện Krông Năng 1 Đất chuyên trồng lúa nước Công ty cao su Krông Buk 100,00 2 Đất cây hàng năm khác Công ty Cao su Krông Buk 26,29 73,71 Ban QLDA - Rừng PHĐN 36,43 63,57 Công ty cà phê 49 63,24 36,76 3 Đất trồng cà phê Công ty Cao su Krông Bul 22,66 30,63 25,47 11,46 9,77 Nông trường Cà phê Đliêza 20,49 51,22 28,29 Ban QLDA - Rừng PHĐN 71,84 28,16 Công ty Cà phê 49 61,08 33,67 5,25 4 Đất trồng cao su Công ty Cao su Krông Buk 79,15 12,60 8,24 VI Huyện Krông Búk 1 Đất lúa nước còn lại Nông trường cao su Chư Kbô 33,33 66,67 2 Đất trồng cà phê Công ty cà phê An Thuận 38,38 51,52 10,1 Nông trường Cao su Chư Kbô 88,91 11,09 Công ty cà phê Buôn Hồ 56,03 43,97 3 Đất trồng cao su Nông trường Cao su Chư Kbô 67,50 32,50 VII Huyện Buôn Đôn 1 Đất lúa nước còn lại Vườn Quốc gia Yok Đôn 60,08 39,92 2 Đất cây hàng năm khác Vườn Quốc gia Yok Đôn 31,3 68,7 Công ty cao su Đắk Lắk 100 3 Đất trồng cây lâu năm khác Vườn Quốc gia Yok Đôn 100,00 Công ty cao su Đắk Lắk 100,00 VIII Huyện Cư M'gar 1 Đất chuyên trồng lúa nước Công ty Cà phê Ea Pôk 100,00 2 Đất cây hàng năm khác Công ty Cà phê Ea Pôk 41,38 58,62 3 Đất trồng cà phê Công ty Cà phê Ea Pôk 94,96 5,04 Công ty 53 100,00 Công ty Cà phê Ea Tul 54,77 45,23 Công ty Cà phê Đrao 83,65 16,35 Công ty 15 90,23 9,77 4 Đất trồng cao su Nông trường Cao su Cuôr Đăng 60,22 39,78 Nông trường Cao su Cư M'Gar 39,30 59,61 1,08 Công ty LN Buôn Wing 24,71 75,29 Công ty LN Buôn Ya Wam 100,00 TT ĐTPT CS Ea H'Đinh 58,90 41,10 Công ty 15 100,00 Nông trường Cao su Phú Xuân 86,59 13,41 Nông trường Cao su 30/4 100,00 IX Huyện Ea Kar 1 Đất chuyên trồng lúa nước Công ty cà phê 720 45,61 28,02 26,37 Công ty cà phê 721 5,27 82,07 12,66 Công ty cà phê 716 16,52 70,65 12,83 2 Đất cây hàng năm khác Công ty Lâm nghiệp EaKar 95,45 4,55 3 Đất trồng cà phê Công ty cà phê 49 54,28 45,72 Công ty cà phê 52 57,25 42,75 Công ty cà phê 720 58,41 41,59 Công ty cà phê 721 17,62 58,83 23,55 Công ty XNK-CF 722 100,00 Công ty cà phê 716 25,38 38,50 36,12 4 Đất trồng cây lâu năm khác Công ty cà phê 52 100,00 Công ty cà phê 716 68,60 31,40 X Huyện M'Đrắk 1 Đất chuyên trồng lúa nước Công ty cà phê 715A 44,23 53,33 2,44 2 Đất lúa nước còn lại Công ty cà phê 715A 100,00 3 Đất cây hàng năm khác Công ty cà phê 715B 49,46 21,86 28,67 Công ty Lâm nghiệp M'Đrắk 94,06 5,94 Công ty cà phê 715C 29,91 35,28 34,81 Công ty cà phê 715A 67,22 12,91 19,87 4 Đất trồng cà phê Công ty cà phê 715A 69,11 30,89 Công ty cà phê 715B 100,00 Công ty cà phê 715C 93,29 6,71 5 Đất trồng cây lâu năm khác Công ty cà phê 715A 70,29 29,71 X Huyện Krông Pắc 1 Đất chuyên trồng lúa nước Công ty cà phê 719 88,15 11,85 C180 100,00 2 Đất trồng cà phê Công ty cà phê Tháng 10 72,11 27,89 Công ty cà phê 719 68,34 31,66 Công ty 53 65,82 34,18 Công ty cà phê Thắng Lợi 77,33 22,67 Công ty cà phê Cư Pul 79,37 20,63 Công ty cà phê Phước An 100,00 Công ty LN Phước An 74,42 25,58 Công ty cà phê 720 65,00 35,00 C180 100,00 Trung tâm Giáo dục việc làm 100,00 3 Đất trồng cao su Công ty LN Phước An 100,00 4 Đất trồng cây lâu năm khác Công ty cà phê 719 100,00 Công ty cà phê Tháng 10 100,00 Công ty cà phê Cư Pul 100,00 Đan viên Thiên Hòa 100,00 XII Huyện Krông Ana 1 Đất trồng cà phê Công ty CF Krông Ana 78,84 21,15 0,01 Công ty SX và KDTH Krông Ana 64,89 35,11 XIII Huyện Cư Kuin 1 Đất trồng cà phê Công ty cà phê Việt Đức 76,01 19,64 4,35 Công ty cà phê Việt Thắng 72,87 27,13 Công ty cà phê Ea Tiêu 75,47 24,53 Công ty cà phê Ea Sim 72,5 27,5 Công ty cà phê Ea Hning 62,63 37,37 Công ty cà phê Ea Ktur 75,79 24,21 Công ty cà phê Chư Quynh 63,59 36,41 2 Đất trồng cao su Công ty cà phê Việt Đức 100,00 Nông trường cao su 19/8 20,79 79,21 3 Đất trồng cây lâu năm khác Công ty cà phê Ea Ktur 100,00 Công ty cà phê Chư Quynh 24,26 75,74 XIV Huyện Lắk 1 Đất chuyên trồng lúa nước BQL LSMT Hồ Lắk 100 BQL rừng đặc dụng Nam Ka 100 2 Đất lúa nước còn lại BQL LSMT Hồ Lắk 42,00 58,00 Công ty Lâm nghiệp Lắk 6,90 36,88 56,22 BQL rừng đặc dụng Nam Ka 77,10 22,90 3 Đất cây hàng năm khác BQL LSMT Hồ Lắk 9,82 48,14 42,04 Công ty Lâm nghiệp Lắk 4,24 85,54 10,21 BQL rừng đặc dụng Nam Ka 39,72 56,49 3,79 4 Đất trồng cà phê BQL rừng đặc dụng Nam Ka 57,02 42,98 5 Đất trồng cây lâu năm khác Công ty Lâm nghiệp Lắk 100",
+        "THỦ TƯỚNG CHÍNH PHỦ -------",
+        "Số: 23/2011/QĐ-TTg",
+        "Hà Nội, ngày 15 tháng 04 năm 2011",
+        "QUYẾT ĐỊNH",
+        "THỦ TƯỚNG CHÍNH PHỦ",
+        "QUYẾT ĐỊNH:",
+        "THỦ TƯỚNG Nguyễn Tấn Dũng"
+      ]
+    },
+    "attachments": []
+  }
+}

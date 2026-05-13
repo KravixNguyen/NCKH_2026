@@ -1,0 +1,132 @@
+{
+  "document_info": {
+    "title": "Thông tư 177/2009/TT-BTC hướng dẫn xác định thu nhập chịu thuế đối với chênh lệch tỷ giá của các khoản nợ phải trả bằng ngoại tệ do Bộ Tài chính ban hành",
+    "so_hieu": "177/2009/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-177-2009-TT-BTC-xac-dinh-thu-nhap-chiu-thue-chenh-lech-ty-gia-khoan-no-phai-tra-bang-ngoai-te-94415.aspx",
+    "ngay_ban_hanh": "10/09/2009",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "25/10/2009",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "10/09/2009",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "177/2009/TT-BTC",
+        "source_item_id": 23657,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=23657",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "25/10/2009",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "177/2009/TT-BTC",
+        "source_item_id": 23657,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=23657",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "27/03/2011",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "18/2011/TT-BTC",
+        "source_item_id": 26201,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=26201",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "10/09/2012",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "177/2009/TT-BTC",
+        "source_item_id": 23657,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=23657",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "10/09/2012",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "123/2012/TT-BTC",
+        "source_item_id": 46367,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=46367",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 23657,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=23657",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=23657"
+    ],
+    "enriched_at": "2026-02-08T18:14:39.394422"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 177/2009/TT-BTC hướng dẫn xác định thu nhập chịu thuế đối với chênh lệch tỷ giá của các khoản nợ phải trả bằng ngoại tệ do Bộ Tài chính ban hành",
+      "content": "BỘ TÀI CHÍNH ------- CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------- Số: 177/2009/TT-BTC Hà Nội, ngày 10 tháng 9 năm 2009 THÔNG TƯ HƯỚNG DẪN XÁC ĐỊNH THU NHẬP CHỊU THUẾ ĐỐI VỚI CHÊNH LỆCH TỶ GIÁ CỦA CÁC KHOẢN NỢ PHẢI TRẢ BẰNG NGOẠI TỆ Căn cứ Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 ngày 03 tháng 6 năm 2008; Căn cứ Nghị định số 124/2008/NĐ-CP ngày 11 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp; Căn cứ Nghị định số 09/2009/NĐ-CP ngày 5/2/2009 của Chính phủ quy định về Quy chế quản lý tài chính của công ty Nhà nước và quản lý vốn Nhà nước đầu tư vào doanh nghiệp khác; Căn cứ Nghị định số 118/2008/NĐ-CP ngày 27/11/2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Thực hiện ý kiến của Thủ tướng Chính phủ tại công văn số 2225/VPCP-KTTH ngày 9/4/2009 của Văn phòng Chính phủ về việc xử lý chênh lệch tỷ giá ngoại tệ, Bộ Tài chính hướng dẫn cụ thể việc xác định thu nhập chịu thuế thu nhập doanh nghiệp đối với khoản chênh lệch tỷ giá của các khoản nợ phải trả bằng ngoại tệ như sau: Điều 1. Đối tượng, phạm vi áp dụng. 1. Đối tượng áp dụng là các tổ chức hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ có thu nhập chịu thuế theo quy định của Luật thuế thu nhập doanh nghiệp (sau đây gọi là doanh nghiệp). 2. Phạm vi áp dụng là chênh lệch tỷ giá của các khoản nợ phải trả có gốc ngoại tệ của doanh nghiệp. Điều 2. Căn cứ tính thuế. Các doanh nghiệp có các khoản nợ phải trả bằng ngoại tệ thì các khoản lỗ, lãi chênh lệch tỷ giá phát sinh trong kỳ và lỗ, lãi chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả bằng ngoại tệ cuối năm tài chính được tính vào chi phí hoặc thu nhập khi xác định thu nhập chịu thuế thu nhập doanh nghiệp trong kỳ. Trường hợp chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả bằng ngoại tệ tính vào chi phí làm cho kết quả kinh doanh của doanh nghiệp bị lỗ thì có thể phân bổ một phần chênh lệch tỷ giá cho năm sau để doanh nghiệp không bị lỗ nhưng phải đảm bảo phần chênh lệch tỷ giá tính vào chi phí trong năm ít nhất cũng phải bằng chênh lệch tỷ giá của số ngoại tệ đến hạn phải trả trong năm đó. Điều 3. Tổ chức thực hiện. 1. Thông tư này có hiệu lực sau 45 ngày kể từ ngày ký và áp dụng từ kỳ tính thuế năm 2009. 2. Các nội dung không hướng dẫn tại Thông tư này và các nội dung không trái với hướng dẫn tại Thông tư này được thực hiện theo quy định tại Thông tư số 130/2008/TT-BTC ngày 26/12/2008 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp và hướng dẫn thi hành Nghị định số 124/2008/NĐ-CP ngày 11/12/2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp. Trường hợp nước Cộng hoà Xã hội Chủ nghĩa Việt Nam có tham gia ký kết Hiệp định hoặc Điều ước quốc tế mà Hiệp định hoặc Điều ước quốc tế đó có quy định về xử lý chênh lệch tỷ giá của các khoản nợ phải trả có gốc ngoại tệ khác với nội dung hướng dẫn tại Thông tư này thì thực hiện theo quy định của Điều ước quốc tế đó. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các đơn vị phản ánh về Bộ Tài chính để được hướng dẫn giải quyết kịp thời./. Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Văn phòng BCĐ phòng chống tham nhũng trung ương; - Toà án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - Cơ quan Trung ương của các đoàn thể; - Hội đồng nhân dân, Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Website Chính phủ; - Website Bộ Tài chính; - Website Tổng cục Thuế; - Các đơn vị thuộc Bộ Tài chính; - Lưu: VT, TCT (VT, CS).Mai KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn\nBỘ TÀI CHÍNH ------- CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------- Số: 177/2009/TT-BTC Hà Nội, ngày 10 tháng 9 năm 2009 THÔNG TƯ HƯỚNG DẪN XÁC ĐỊNH THU NHẬP CHỊU THUẾ ĐỐI VỚI CHÊNH LỆCH TỶ GIÁ CỦA CÁC KHOẢN NỢ PHẢI TRẢ BẰNG NGOẠI TỆ Căn cứ Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 ngày 03 tháng 6 năm 2008; Căn cứ Nghị định số 124/2008/NĐ-CP ngày 11 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp; Căn cứ Nghị định số 09/2009/NĐ-CP ngày 5/2/2009 của Chính phủ quy định về Quy chế quản lý tài chính của công ty Nhà nước và quản lý vốn Nhà nước đầu tư vào doanh nghiệp khác; Căn cứ Nghị định số 118/2008/NĐ-CP ngày 27/11/2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Thực hiện ý kiến của Thủ tướng Chính phủ tại công văn số 2225/VPCP-KTTH ngày 9/4/2009 của Văn phòng Chính phủ về việc xử lý chênh lệch tỷ giá ngoại tệ, Bộ Tài chính hướng dẫn cụ thể việc xác định thu nhập chịu thuế thu nhập doanh nghiệp đối với khoản chênh lệch tỷ giá của các khoản nợ phải trả bằng ngoại tệ như sau: Điều 1. Đối tượng, phạm vi áp dụng. 1. Đối tượng áp dụng là các tổ chức hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ có thu nhập chịu thuế theo quy định của Luật thuế thu nhập doanh nghiệp (sau đây gọi là doanh nghiệp). 2. Phạm vi áp dụng là chênh lệch tỷ giá của các khoản nợ phải trả có gốc ngoại tệ của doanh nghiệp. Điều 2. Căn cứ tính thuế. Các doanh nghiệp có các khoản nợ phải trả bằng ngoại tệ thì các khoản lỗ, lãi chênh lệch tỷ giá phát sinh trong kỳ và lỗ, lãi chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả bằng ngoại tệ cuối năm tài chính được tính vào chi phí hoặc thu nhập khi xác định thu nhập chịu thuế thu nhập doanh nghiệp trong kỳ. Trường hợp chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả bằng ngoại tệ tính vào chi phí làm cho kết quả kinh doanh của doanh nghiệp bị lỗ thì có thể phân bổ một phần chênh lệch tỷ giá cho năm sau để doanh nghiệp không bị lỗ nhưng phải đảm bảo phần chênh lệch tỷ giá tính vào chi phí trong năm ít nhất cũng phải bằng chênh lệch tỷ giá của số ngoại tệ đến hạn phải trả trong năm đó. Điều 3. Tổ chức thực hiện. 1. Thông tư này có hiệu lực sau 45 ngày kể từ ngày ký và áp dụng từ kỳ tính thuế năm 2009. 2. Các nội dung không hướng dẫn tại Thông tư này và các nội dung không trái với hướng dẫn tại Thông tư này được thực hiện theo quy định tại Thông tư số 130/2008/TT-BTC ngày 26/12/2008 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp và hướng dẫn thi hành Nghị định số 124/2008/NĐ-CP ngày 11/12/2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp. Trường hợp nước Cộng hoà Xã hội Chủ nghĩa Việt Nam có tham gia ký kết Hiệp định hoặc Điều ước quốc tế mà Hiệp định hoặc Điều ước quốc tế đó có quy định về xử lý chênh lệch tỷ giá của các khoản nợ phải trả có gốc ngoại tệ khác với nội dung hướng dẫn tại Thông tư này thì thực hiện theo quy định của Điều ước quốc tế đó. Trong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các đơn vị phản ánh về Bộ Tài chính để được hướng dẫn giải quyết kịp thời./. Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Văn phòng BCĐ phòng chống tham nhũng trung ương; - Toà án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - Cơ quan Trung ương của các đoàn thể; - Hội đồng nhân dân, Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Website Chính phủ; - Website Bộ Tài chính; - Website Tổng cục Thuế; - Các đơn vị thuộc Bộ Tài chính; - Lưu: VT, TCT (VT, CS).Mai KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn\nBỘ TÀI CHÍNH ------- CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------- Số: 177/2009/TT-BTC Hà Nội, ngày 10 tháng 9 năm 2009\nBỘ TÀI CHÍNH -------\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------\nSố: 177/2009/TT-BTC\nHà Nội, ngày 10 tháng 9 năm 2009\nTHÔNG TƯ\nTHÔNG TƯ\nHƯỚNG DẪN XÁC ĐỊNH THU NHẬP CHỊU THUẾ ĐỐI VỚI CHÊNH LỆCH TỶ GIÁ CỦA CÁC KHOẢN NỢ PHẢI TRẢ BẰNG NGOẠI TỆ\nCăn cứ Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 ngày 03 tháng 6 năm 2008; Căn cứ Nghị định số 124/2008/NĐ-CP ngày 11 tháng 12 năm 2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật Thuế thu nhập doanh nghiệp; Căn cứ Nghị định số 09/2009/NĐ-CP ngày 5/2/2009 của Chính phủ quy định về Quy chế quản lý tài chính của công ty Nhà nước và quản lý vốn Nhà nước đầu tư vào doanh nghiệp khác; Căn cứ Nghị định số 118/2008/NĐ-CP ngày 27/11/2008 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nThực hiện ý kiến của Thủ tướng Chính phủ tại công văn số 2225/VPCP-KTTH ngày 9/4/2009 của Văn phòng Chính phủ về việc xử lý chênh lệch tỷ giá ngoại tệ, Bộ Tài chính hướng dẫn cụ thể việc xác định thu nhập chịu thuế thu nhập doanh nghiệp đối với khoản chênh lệch tỷ giá của các khoản nợ phải trả bằng ngoại tệ như sau:",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Đối tượng, phạm vi áp dụng.",
+          "html_id": "dieu_1",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Đối tượng áp dụng là các tổ chức hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ có thu nhập chịu thuế theo quy định của Luật thuế thu nhập doanh nghiệp (sau đây gọi là doanh nghiệp)."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Phạm vi áp dụng là chênh lệch tỷ giá của các khoản nợ phải trả có gốc ngoại tệ của doanh nghiệp."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Căn cứ tính thuế.",
+          "html_id": "dieu_2",
+          "content": "Các doanh nghiệp có các khoản nợ phải trả bằng ngoại tệ thì các khoản lỗ, lãi chênh lệch tỷ giá phát sinh trong kỳ và lỗ, lãi chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả bằng ngoại tệ cuối năm tài chính được tính vào chi phí hoặc thu nhập khi xác định thu nhập chịu thuế thu nhập doanh nghiệp trong kỳ. Trường hợp chênh lệch tỷ giá do đánh giá lại các khoản nợ phải trả bằng ngoại tệ tính vào chi phí làm cho kết quả kinh doanh của doanh nghiệp bị lỗ thì có thể phân bổ một phần chênh lệch tỷ giá cho năm sau để doanh nghiệp không bị lỗ nhưng phải đảm bảo phần chênh lệch tỷ giá tính vào chi phí trong năm ít nhất cũng phải bằng chênh lệch tỷ giá của số ngoại tệ đến hạn phải trả trong năm đó."
+        },
+        {
+          "type": "article",
+          "title": "Điều 3. Tổ chức thực hiện.",
+          "html_id": "dieu_3",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thông tư này có hiệu lực sau 45 ngày kể từ ngày ký và áp dụng từ kỳ tính thuế năm 2009."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Các nội dung không hướng dẫn tại Thông tư này và các nội dung không trái với hướng dẫn tại Thông tư này được thực hiện theo quy định tại Thông tư số 130/2008/TT-BTC ngày 26/12/2008 của Bộ Tài chính hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp và hướng dẫn thi hành Nghị định số 124/2008/NĐ-CP ngày 11/12/2008 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật thuế thu nhập doanh nghiệp.\nTrường hợp nước Cộng hoà Xã hội Chủ nghĩa Việt Nam có tham gia ký kết Hiệp định hoặc Điều ước quốc tế mà Hiệp định hoặc Điều ước quốc tế đó có quy định về xử lý chênh lệch tỷ giá của các khoản nợ phải trả có gốc ngoại tệ khác với nội dung hướng dẫn tại Thông tư này thì thực hiện theo quy định của Điều ước quốc tế đó.\nTrong quá trình thực hiện, nếu có khó khăn, vướng mắc, đề nghị các đơn vị phản ánh về Bộ Tài chính để được hướng dẫn giải quyết kịp thời./."
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Văn phòng BCĐ phòng chống tham nhũng trung ương; - Toà án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - Cơ quan Trung ương của các đoàn thể; - Hội đồng nhân dân, Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Website Chính phủ; - Website Bộ Tài chính; - Website Tổng cục Thuế; - Các đơn vị thuộc Bộ Tài chính; - Lưu: VT, TCT (VT, CS).Mai KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn",
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Văn phòng BCĐ phòng chống tham nhũng trung ương; - Toà án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - Cơ quan Trung ương của các đoàn thể; - Hội đồng nhân dân, Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Website Chính phủ; - Website Bộ Tài chính; - Website Tổng cục Thuế; - Các đơn vị thuộc Bộ Tài chính; - Lưu: VT, TCT (VT, CS).Mai",
+        "- Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Văn phòng BCĐ phòng chống tham nhũng trung ương; - Toà án nhân dân tối cao; - Kiểm toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ, - Cơ quan Trung ương của các đoàn thể; - Hội đồng nhân dân, Uỷ ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Công báo; - Cục Kiểm tra văn bản (Bộ Tư pháp); - Website Chính phủ; - Website Bộ Tài chính; - Website Tổng cục Thuế; - Các đơn vị thuộc Bộ Tài chính; - Lưu: VT, TCT (VT, CS).Mai"
+      ],
+      "signers": [
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Đỗ Hoàng Anh Tuấn"
+      ]
+    },
+    "attachments": []
+  }
+}

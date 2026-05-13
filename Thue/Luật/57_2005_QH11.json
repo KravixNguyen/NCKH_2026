@@ -1,0 +1,217 @@
+{
+  "document_info": {
+    "title": "Luật Thuế tiêu thụ đặc biệt và Luật Thuế giá trị gia tăng sửa đổi 2005",
+    "so_hieu": "57/2005/QH11",
+    "loai_van_ban": "Luật",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-Thue-tieu-thu-dac-biet-va-Luat-Thue-gia-tri-gia-tang-2005-sua-doi-57-2005-QH11-6917.aspx",
+    "ngay_ban_hanh": "29/11/2005",
+    "noi_ban_hanh": "Quốc hội",
+    "tinh_trang": "Hết hiệu lực một phần",
+    "ngay_hieu_luc": "01/01/2006",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "29/11/2005",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "57/2005/QH11",
+        "source_item_id": 17065,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=17065",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2006",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "57/2005/QH11",
+        "source_item_id": 17065,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=17065",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2009",
+        "action_raw": "Bị bãi bỏ 1 phần",
+        "action_type": "partial_abolish",
+        "source_doc": "13/2008/QH12",
+        "source_item_id": 12806,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12806",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2009",
+        "action_raw": "Được bổ sung",
+        "action_type": "supplemented",
+        "source_doc": "13/2008/QH12",
+        "source_item_id": 12806,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12806",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/04/2009",
+        "action_raw": "Bị bãi bỏ 1 phần",
+        "action_type": "partial_abolish",
+        "source_doc": "27/2008/QH12",
+        "source_item_id": 12324,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12324",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 17065,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=17065",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=17065"
+    ],
+    "enriched_at": "2026-02-08T17:22:56.993490"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Luật Thuế tiêu thụ đặc biệt và Luật Thuế giá trị gia tăng sửa đổi 2005",
+      "content": "QUỐC HỘI ****** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 57/2005/QH11 Hà Nội, ngày 29 tháng 11 năm 2005 QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Khoá XI, kỳ họp thứ 8 (Từ ngày 18 tháng 10 đến ngày 29 tháng 11 năm 2005) LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT VÀ LUẬT THUẾ GIÁ TRỊ GIA TĂNG Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10; Luật này sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 20 tháng 5 năm 1998 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 17 tháng 06 năm 2003 và Luật thuế giá trị gia tăng ngày 10 tháng 5 năm 1997 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng ngày 17 tháng 06 năm 2003. Điều 1 : Sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt 1. Khoản 6, Điều 6 được sửa đổi, bổ sung nh­ư sau: \"Điều 6. Giá tính thuế 6. Đối với rượu, bia, kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót, kinh doanh gôn, giá tính thuế tiêu thụ đặc biệt do Chính phủ quy định cụ thể. Giá tính thuế TTĐB đối với hàng hóa, dịch vụ quy định tại Điều này bao gồm cả khoản thu thêm mà cơ sở kinh doanh được hưởng. Trường hợp đối tượng nộp thuế có doanh số mua, bán bằng ngoại tệ thì phải quy đổi ngoại tệ ra đồng Việt Nam theo tỷ giá hối đoái do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm phát sinh doanh số để xác định giá tính thuế.” 2. Điều 7 được sửa đổi, bổ sung như sau: \" Điều 7. Thuế suất Thuế suất thuế tiêu thụ đặc biệt đối với hàng hoá, dịch vụ được quy định theo Biểuthuế tiêu thụ đặc biệt sau đây: BIỂU THUẾ TIÊU THỤ ĐẶC BIỆT STT Hàng hoá, dịch vụ Thuế suất (%) I - Hàng hoá 1. Thuốc lá điếu, xì gà a) Xì gà 65 b) Thuốc lá điếu - Năm 2006-2007 55 - Từ năm 2008 65 2. Rượu a) Rượu từ 40 độ trở lên 65 b) Rượu từ 20 độ đến dưới 40 độ 30 c) Rượu dưới 20 độ, rượu hoa quả, rượu thuốc 20 3. Bia a) Bia chai, bia hép 75 b) Bia hơi, bia tươi - Năm 2006-2007 30 - Từ năm 2008 40 4. Ô tô a) Ô tô từ 5 chỗ ngồi trở xuống 50 b) Ô tô từ 6 đến 15 chỗ ngồi 30 c) Ô tô từ 16 đến dưới 24 chỗ ngồi 15 5. Xăng các loại, nap-ta (naptha), chế phẩm tái hợp và các chế phẩm khác dùng để pha chế xăng 10 6. Điều hoà nhiệt độ công suất từ 90.000 BTU trở xuống 15 7. Bài lá 40 8. Vàng mã, hàng mã 70 II - Dịch vụ 1. Kinh doanh vũ trường, mát-xa, ka-ra-ô-kê 30 2. Kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót 25 3. Kinh doanh giải trí có đặt cược 25 4. Kinh doanh gôn: bán thẻ hội viên, vé chơi gôn 10 5. Kinh doanh xổ số 15 3. Điều 16 được sửa đổi, bổ sung như sau: “ Điều 16. Những trường hợp được xét giảm thuế, miễn thuế tiêu thụ đặc biệt Cơ sở sản xuất hàng hoá thuộc diện chịu thuế tiêu thụ đặc biệt gặp khó khăn do thiên tai, địch hoạ, tai nạn bất ngờ thì được xét giảm thuế, miễn thuế. Chính phủ qui định cụ thể việc giảm thuế, miễn thuế qui định tại Điều này.” Điều 2: Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng 1. Khoản 1, Điều 4 được sửa đổi, bổ sung như sau: \" Điều 4. Đối tượng không thuộc diện chịu thuế giá trị gia tăng Hàng hoá, dịch vụ dưới đây không thuộc diện chịu thuế giá trị gia tăng: 1. Sản phẩm trồng trọt, chăn nuôi, thuỷ sản, hải sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu. 2 . Điểm k khoản 2 Điều 8 đã được sửa thành điểm ℓ khoản 2 Điều 8 theo Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng ngày 17 tháng 6 năm 2003 được sửa đổi, bổ sung như­ sau: “ Điều 8. Thuế suất ... 2. Mức thuế suất 5 % đối với hàng hoá, dịch vụ: ... ℓ) Bông sơ chế; ...” Điều 3: Luật này có hiệu lực thi hành từ ngày 01 tháng 01năm 2006. Điều 4: Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này. Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 8 thông qua ngày 29 tháng 11 năm 2005. CHỦ TỊCH QUỐC HỘI Nguyễn Văn An\nQUỐC HỘI ****** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 57/2005/QH11 Hà Nội, ngày 29 tháng 11 năm 2005 QUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Khoá XI, kỳ họp thứ 8 (Từ ngày 18 tháng 10 đến ngày 29 tháng 11 năm 2005) LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT VÀ LUẬT THUẾ GIÁ TRỊ GIA TĂNG Căn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10; Luật này sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 20 tháng 5 năm 1998 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 17 tháng 06 năm 2003 và Luật thuế giá trị gia tăng ngày 10 tháng 5 năm 1997 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng ngày 17 tháng 06 năm 2003. Điều 1 : Sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt 1. Khoản 6, Điều 6 được sửa đổi, bổ sung nh­ư sau: \"Điều 6. Giá tính thuế 6. Đối với rượu, bia, kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót, kinh doanh gôn, giá tính thuế tiêu thụ đặc biệt do Chính phủ quy định cụ thể. Giá tính thuế TTĐB đối với hàng hóa, dịch vụ quy định tại Điều này bao gồm cả khoản thu thêm mà cơ sở kinh doanh được hưởng. Trường hợp đối tượng nộp thuế có doanh số mua, bán bằng ngoại tệ thì phải quy đổi ngoại tệ ra đồng Việt Nam theo tỷ giá hối đoái do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm phát sinh doanh số để xác định giá tính thuế.” 2. Điều 7 được sửa đổi, bổ sung như sau: \" Điều 7. Thuế suất Thuế suất thuế tiêu thụ đặc biệt đối với hàng hoá, dịch vụ được quy định theo Biểuthuế tiêu thụ đặc biệt sau đây: BIỂU THUẾ TIÊU THỤ ĐẶC BIỆT STT Hàng hoá, dịch vụ Thuế suất (%) I - Hàng hoá 1. Thuốc lá điếu, xì gà a) Xì gà 65 b) Thuốc lá điếu - Năm 2006-2007 55 - Từ năm 2008 65 2. Rượu a) Rượu từ 40 độ trở lên 65 b) Rượu từ 20 độ đến dưới 40 độ 30 c) Rượu dưới 20 độ, rượu hoa quả, rượu thuốc 20 3. Bia a) Bia chai, bia hép 75 b) Bia hơi, bia tươi - Năm 2006-2007 30 - Từ năm 2008 40 4. Ô tô a) Ô tô từ 5 chỗ ngồi trở xuống 50 b) Ô tô từ 6 đến 15 chỗ ngồi 30 c) Ô tô từ 16 đến dưới 24 chỗ ngồi 15 5. Xăng các loại, nap-ta (naptha), chế phẩm tái hợp và các chế phẩm khác dùng để pha chế xăng 10 6. Điều hoà nhiệt độ công suất từ 90.000 BTU trở xuống 15 7. Bài lá 40 8. Vàng mã, hàng mã 70 II - Dịch vụ 1. Kinh doanh vũ trường, mát-xa, ka-ra-ô-kê 30 2. Kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót 25 3. Kinh doanh giải trí có đặt cược 25 4. Kinh doanh gôn: bán thẻ hội viên, vé chơi gôn 10 5. Kinh doanh xổ số 15 3. Điều 16 được sửa đổi, bổ sung như sau: “ Điều 16. Những trường hợp được xét giảm thuế, miễn thuế tiêu thụ đặc biệt Cơ sở sản xuất hàng hoá thuộc diện chịu thuế tiêu thụ đặc biệt gặp khó khăn do thiên tai, địch hoạ, tai nạn bất ngờ thì được xét giảm thuế, miễn thuế. Chính phủ qui định cụ thể việc giảm thuế, miễn thuế qui định tại Điều này.” Điều 2: Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng 1. Khoản 1, Điều 4 được sửa đổi, bổ sung như sau: \" Điều 4. Đối tượng không thuộc diện chịu thuế giá trị gia tăng Hàng hoá, dịch vụ dưới đây không thuộc diện chịu thuế giá trị gia tăng: 1. Sản phẩm trồng trọt, chăn nuôi, thuỷ sản, hải sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu. 2 . Điểm k khoản 2 Điều 8 đã được sửa thành điểm ℓ khoản 2 Điều 8 theo Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng ngày 17 tháng 6 năm 2003 được sửa đổi, bổ sung như­ sau: “ Điều 8. Thuế suất ... 2. Mức thuế suất 5 % đối với hàng hoá, dịch vụ: ... ℓ) Bông sơ chế; ...” Điều 3: Luật này có hiệu lực thi hành từ ngày 01 tháng 01năm 2006. Điều 4: Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này. Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 8 thông qua ngày 29 tháng 11 năm 2005. CHỦ TỊCH QUỐC HỘI Nguyễn Văn An\nQUỐC HỘI ****** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 57/2005/QH11 Hà Nội, ngày 29 tháng 11 năm 2005\nQUỐC HỘI ******\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 57/2005/QH11\nHà Nội, ngày 29 tháng 11 năm 2005\nQUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nQUỐC HỘI NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM\nKhoá XI, kỳ họp thứ 8 (Từ ngày 18 tháng 10 đến ngày 29 tháng 11 năm 2005)\nLUẬT\nLUẬT\nSỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ TIÊU THỤ ĐẶC BIỆT VÀ LUẬT THUẾ GIÁ TRỊ GIA TĂNG\nCăn cứ vào Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam năm 1992 đã được sửa đổi, bổ sung theo Nghị quyết số 51/2001/QH10 ngày 25 tháng 12 năm 2001 của Quốc hội khoá X, kỳ họp thứ 10; Luật này sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 20 tháng 5 năm 1998 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt ngày 17 tháng 06 năm 2003 và Luật thuế giá trị gia tăng ngày 10 tháng 5 năm 1997 đã được sửa đổi, bổ sung theo Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng ngày 17 tháng 06 năm 2003.",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "Điều 1 : Sửa đổi, bổ sung một số điều của Luật thuế tiêu thụ đặc biệt",
+          "html_id": "chuong_1",
+          "children": [
+            {
+              "type": "article",
+              "title": "1. Khoản 6, Điều 6 được sửa đổi, bổ sung nh­ư sau:",
+              "html_id": "dieu_1",
+              "content": "\"Điều 6. Giá tính thuế",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "6",
+                  "content": "Đối với rượu, bia, kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót, kinh doanh gôn, giá tính thuế tiêu thụ đặc biệt do Chính phủ quy định cụ thể.\nGiá tính thuế TTĐB đối với hàng hóa, dịch vụ quy định tại Điều này bao gồm cả khoản thu thêm mà cơ sở kinh doanh được hưởng.\nTrường hợp đối tượng nộp thuế có doanh số mua, bán bằng ngoại tệ thì phải quy đổi ngoại tệ ra đồng Việt Nam theo tỷ giá hối đoái do Ngân hàng Nhà nước Việt Nam công bố tại thời điểm phát sinh doanh số để xác định giá tính thuế.”"
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "2. Điều 7 được sửa đổi, bổ sung như sau:",
+              "html_id": "dieu_2",
+              "content": "\" Điều 7. Thuế suất\nThuế suất thuế tiêu thụ đặc biệt đối với hàng hoá, dịch vụ được quy định theo Biểuthuế tiêu thụ đặc biệt sau đây:\nBIỂU THUẾ TIÊU THỤ ĐẶC BIỆT\nBIỂU THUẾ TIÊU THỤ ĐẶC BIỆT\nSTT Hàng hoá, dịch vụ Thuế suất (%) I - Hàng hoá 1. Thuốc lá điếu, xì gà a) Xì gà 65 b) Thuốc lá điếu - Năm 2006-2007 55 - Từ năm 2008 65 2. Rượu a) Rượu từ 40 độ trở lên 65 b) Rượu từ 20 độ đến dưới 40 độ 30 c) Rượu dưới 20 độ, rượu hoa quả, rượu thuốc 20 3. Bia a) Bia chai, bia hép 75 b) Bia hơi, bia tươi - Năm 2006-2007 30 - Từ năm 2008 40 4. Ô tô a) Ô tô từ 5 chỗ ngồi trở xuống 50 b) Ô tô từ 6 đến 15 chỗ ngồi 30 c) Ô tô từ 16 đến dưới 24 chỗ ngồi 15 5. Xăng các loại, nap-ta (naptha), chế phẩm tái hợp và các chế phẩm khác dùng để pha chế xăng 10 6. Điều hoà nhiệt độ công suất từ 90.000 BTU trở xuống 15 7. Bài lá 40 8. Vàng mã, hàng mã 70 II - Dịch vụ 1. Kinh doanh vũ trường, mát-xa, ka-ra-ô-kê 30 2. Kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót 25 3. Kinh doanh giải trí có đặt cược 25 4. Kinh doanh gôn: bán thẻ hội viên, vé chơi gôn 10 5. Kinh doanh xổ số 15\nSTT Hàng hoá, dịch vụ Thuế suất (%) I - Hàng hoá 1. Thuốc lá điếu, xì gà a) Xì gà 65 b) Thuốc lá điếu - Năm 2006-2007 55 - Từ năm 2008 65 2. Rượu a) Rượu từ 40 độ trở lên 65 b) Rượu từ 20 độ đến dưới 40 độ 30 c) Rượu dưới 20 độ, rượu hoa quả, rượu thuốc 20 3. Bia a) Bia chai, bia hép 75 b) Bia hơi, bia tươi - Năm 2006-2007 30 - Từ năm 2008 40 4. Ô tô a) Ô tô từ 5 chỗ ngồi trở xuống 50 b) Ô tô từ 6 đến 15 chỗ ngồi 30 c) Ô tô từ 16 đến dưới 24 chỗ ngồi 15 5. Xăng các loại, nap-ta (naptha), chế phẩm tái hợp và các chế phẩm khác dùng để pha chế xăng 10 6. Điều hoà nhiệt độ công suất từ 90.000 BTU trở xuống 15 7. Bài lá 40 8. Vàng mã, hàng mã 70 II - Dịch vụ 1. Kinh doanh vũ trường, mát-xa, ka-ra-ô-kê 30 2. Kinh doanh ca-si-nô, trò chơi bằng máy giắc-pót 25 3. Kinh doanh giải trí có đặt cược 25 4. Kinh doanh gôn: bán thẻ hội viên, vé chơi gôn 10 5. Kinh doanh xổ số 15\nSTT\nHàng hoá, dịch vụ\nThuế suất (%)\nI -\nHàng hoá\n1.\nThuốc lá điếu, xì gà",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Xì gà",
+                  "content": "65"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Thuốc lá điếu",
+                  "content": "- Năm 2006-2007\n55\n- Từ năm 2008\n65\n2.\nRượu"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Rượu từ 40 độ trở lên",
+                  "content": "65"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Rượu từ 20 độ đến dưới 40 độ",
+                  "content": "30"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Rượu dưới 20 độ, rượu hoa quả, rượu thuốc",
+                  "content": "20\n3.\nBia"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Bia chai, bia hép",
+                  "content": "75"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Bia hơi, bia tươi",
+                  "content": "- Năm 2006-2007\n30\n- Từ năm 2008\n40\n4.\nÔ tô"
+                },
+                {
+                  "type": "point",
+                  "title": "a) Ô tô từ 5 chỗ ngồi trở xuống",
+                  "content": "50"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Ô tô từ 6 đến 15 chỗ ngồi",
+                  "content": "30"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Ô tô từ 16 đến dưới 24 chỗ ngồi",
+                  "content": "15\n5.\nXăng các loại, nap-ta (naptha), chế phẩm tái hợp và các chế phẩm khác dùng để pha chế xăng\n10\n6.\nĐiều hoà nhiệt độ công suất từ 90.000 BTU trở xuống\n15\n7.\nBài lá\n40\n8.\nVàng mã, hàng mã\n70\nII -\nDịch vụ\n1.\nKinh doanh vũ trường, mát-xa, ka-ra-ô-kê\n30\n2.\nKinh doanh ca-si-nô, trò chơi bằng máy giắc-pót\n25\n3.\nKinh doanh giải trí có đặt cược\n25\n4.\nKinh doanh gôn: bán thẻ hội viên, vé chơi gôn\n10\n5.\nKinh doanh xổ số\n15"
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "3. Điều 16 được sửa đổi, bổ sung như sau:",
+              "html_id": "dieu_3",
+              "content": "“ Điều 16. Những trường hợp được xét giảm thuế, miễn thuế tiêu thụ đặc biệt\nCơ sở sản xuất hàng hoá thuộc diện chịu thuế tiêu thụ đặc biệt gặp khó khăn do thiên tai, địch hoạ, tai nạn bất ngờ thì được xét giảm thuế, miễn thuế.\nChính phủ qui định cụ thể việc giảm thuế, miễn thuế qui định tại Điều này.”"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Điều 2: Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng",
+          "html_id": "chuong_2",
+          "children": [
+            {
+              "type": "article",
+              "title": "1. Khoản 1, Điều 4 được sửa đổi, bổ sung như sau:",
+              "html_id": "dieu_1_1",
+              "content": "\" Điều 4. Đối tượng không thuộc diện chịu thuế giá trị gia tăng\nHàng hoá, dịch vụ dưới đây không thuộc diện chịu thuế giá trị gia tăng:",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "1",
+                  "content": "Sản phẩm trồng trọt, chăn nuôi, thuỷ sản, hải sản nuôi trồng, đánh bắt chưa chế biến thành các sản phẩm khác hoặc chỉ qua sơ chế thông thường của tổ chức, cá nhân tự sản xuất, đánh bắt bán ra và ở khâu nhập khẩu."
+                }
+              ]
+            },
+            {
+              "type": "article",
+              "title": "2 . Điểm k khoản 2 Điều 8 đã được sửa thành điểm ℓ khoản 2 Điều 8 theo Luật sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng ngày 17 tháng 6 năm 2003 được sửa đổi, bổ sung như­ sau:",
+              "html_id": "dieu_2_1",
+              "content": "“ Điều 8. Thuế suất\n...",
+              "children": [
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Mức thuế suất 5 % đối với hàng hoá, dịch vụ:\n...\nℓ) Bông sơ chế;\n...”"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "Điều 3: Luật này có hiệu lực thi hành từ ngày 01 tháng 01năm 2006.",
+          "html_id": "chuong_3"
+        },
+        {
+          "type": "chapter",
+          "title": "Điều 4: Chính phủ quy định chi tiết và hướng dẫn thi hành Luật này.",
+          "html_id": "chuong_4",
+          "content": "Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XI, kỳ họp thứ 8 thông qua ngày 29 tháng 11 năm 2005."
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": [
+        "CHỦ TỊCH QUỐC HỘI Nguyễn Văn An",
+        "CHỦ TỊCH QUỐC HỘI Nguyễn Văn An"
+      ]
+    },
+    "attachments": []
+  }
+}

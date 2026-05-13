@@ -1,0 +1,121 @@
+{
+  "document_info": {
+    "title": "Thông tư 113/2017/TT-BTC về sửa đổi Thông tư 202/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm do Bộ trưởng Bộ Tài chính ban hành",
+    "so_hieu": "113/2017/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-113-2017-TT-BTC-sua-doi-202-2016-TT-BTC-su-dung-phi-dang-ky-giao-dich-bao-dam-360856.aspx",
+    "ngay_ban_hanh": "20/10/2017",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "11/12/2017",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "20/10/2017",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "113/2017/TT-BTC",
+        "source_item_id": 125714,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=125714",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "11/12/2017",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "113/2017/TT-BTC",
+        "source_item_id": 125714,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=125714",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "15/11/2023",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "113/2017/TT-BTC",
+        "source_item_id": 125714,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=125714",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "15/11/2023",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "61/2023/TT-BTC",
+        "source_item_id": 163738,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=163738",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 125714,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=125714",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=125714"
+    ],
+    "enriched_at": "2026-02-08T17:54:05.292151"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 113/2017/TT-BTC về sửa đổi Thông tư 202/2016/TT-BTC quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm do Bộ trưởng Bộ Tài chính ban hành",
+      "content": "BỘ TÀI CHÍNH ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 113/2017/TT-BTC Hà Nội, ngày 20 tháng 10 năm 2017 THÔNG TƯ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 202/2016/TT-BTC NGÀY 09 THÁNG 11 NĂM 2016 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ TRONG LĨNH VỰC ĐĂNG KÝ GIAO DỊCH BẢO ĐẢM Căn cứ Luật phí và lệ phí ngày 25 tháng 11 năm 2015; Căn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí; Căn cứ Nghị định số 87/2017/NĐ-CP ngày 26 tháng 6 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Thực hiện Nghị quyết số 75/NQ-CP ngày 09 tháng 8 năm 2017 của Chính phủ về phiên họp Chính phủ thường kỳ tháng 7 năm 2017; Theo đề nghị của Vụ trưởng Vụ Chính sách thuế, Bộ trưởng Bộ Tài chính ban hành Thông tư s ử a đổi, bổ sung một số điều của Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm. Điều 1. Sửa đổi bổ sung điểm c, điểm đ mục 1 Điều 4 Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau: Số TT Nội dung Mức thu 1 Phí đăng ký giao dịch bảo đảm c Đăng ký văn bản thông báo về việc xử lý tài sản bảo đảm 30.000 đồng/hồ sơ đ Cấp bản sao văn bản chứng nhận nội dung đăng ký giao dịch bảo đảm 25.000 đồng/trường hợp Điều 2. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 11 tháng 12 năm 2017. 2. Trong quá trình triển khai thực hiện, nêu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính đ ể nghiên cứu, giải quyết./ . Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Ki ể m toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ươ n g của các đoàn th ể ; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Ủy ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổ ng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai\nBỘ TÀI CHÍNH ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 113/2017/TT-BTC Hà Nội, ngày 20 tháng 10 năm 2017 THÔNG TƯ SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 202/2016/TT-BTC NGÀY 09 THÁNG 11 NĂM 2016 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ TRONG LĨNH VỰC ĐĂNG KÝ GIAO DỊCH BẢO ĐẢM Căn cứ Luật phí và lệ phí ngày 25 tháng 11 năm 2015; Căn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí; Căn cứ Nghị định số 87/2017/NĐ-CP ngày 26 tháng 6 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính; Thực hiện Nghị quyết số 75/NQ-CP ngày 09 tháng 8 năm 2017 của Chính phủ về phiên họp Chính phủ thường kỳ tháng 7 năm 2017; Theo đề nghị của Vụ trưởng Vụ Chính sách thuế, Bộ trưởng Bộ Tài chính ban hành Thông tư s ử a đổi, bổ sung một số điều của Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm. Điều 1. Sửa đổi bổ sung điểm c, điểm đ mục 1 Điều 4 Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau: Số TT Nội dung Mức thu 1 Phí đăng ký giao dịch bảo đảm c Đăng ký văn bản thông báo về việc xử lý tài sản bảo đảm 30.000 đồng/hồ sơ đ Cấp bản sao văn bản chứng nhận nội dung đăng ký giao dịch bảo đảm 25.000 đồng/trường hợp Điều 2. Điều khoản thi hành 1. Thông tư này có hiệu lực thi hành kể từ ngày 11 tháng 12 năm 2017. 2. Trong quá trình triển khai thực hiện, nêu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính đ ể nghiên cứu, giải quyết./ . Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Ki ể m toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ươ n g của các đoàn th ể ; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Ủy ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổ ng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai\nBỘ TÀI CHÍNH ------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Số: 113/2017/TT-BTC Hà Nội, ngày 20 tháng 10 năm 2017\nBỘ TÀI CHÍNH -------\nBỘ TÀI CHÍNH -------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nSố: 113/2017/TT-BTC\nSố: 113/2017/TT-BTC\nHà Nội, ngày 20 tháng 10 năm 2017\nHà Nội, ngày 20 tháng 10 năm 2017\nTHÔNG TƯ\nTHÔNG TƯ\nSỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 202/2016/TT-BTC NGÀY 09 THÁNG 11 NĂM 2016 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ TRONG LĨNH VỰC ĐĂNG KÝ GIAO DỊCH BẢO ĐẢM\nSỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA THÔNG TƯ SỐ 202/2016/TT-BTC NGÀY 09 THÁNG 11 NĂM 2016 CỦA BỘ TRƯỞNG BỘ TÀI CHÍNH QUY ĐỊNH MỨC THU, CHẾ ĐỘ THU, NỘP, QUẢN LÝ VÀ SỬ DỤNG PHÍ TRONG LĨNH VỰC ĐĂNG KÝ GIAO DỊCH BẢO ĐẢM\nCăn cứ Luật phí và lệ phí ngày 25 tháng 11 năm 2015;\nCăn cứ Luật phí và lệ phí ngày 25 tháng 11 năm 2015;\nCăn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí;\nCăn cứ Nghị định số 120/2016/NĐ-CP ngày 23 tháng 8 năm 2016 của Chính phủ quy định chi tiết và hướng dẫn thi hành một số điều của Luật phí và lệ phí;\nCăn cứ Nghị định số 87/2017/NĐ-CP ngày 26 tháng 6 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nCăn cứ Nghị định số 87/2017/NĐ-CP ngày 26 tháng 6 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Tài chính;\nThực hiện Nghị quyết số 75/NQ-CP ngày 09 tháng 8 năm 2017 của Chính phủ về phiên họp Chính phủ thường kỳ tháng 7 năm 2017;\nThực hiện Nghị quyết số 75/NQ-CP ngày 09 tháng 8 năm 2017 của Chính phủ về phiên họp Chính phủ thường kỳ tháng 7 năm 2017;\nTheo đề nghị của Vụ trưởng Vụ Chính sách thuế,\nTheo đề nghị của Vụ trưởng Vụ Chính sách thuế,\nBộ trưởng Bộ Tài chính ban hành Thông tư s ử a đổi, bổ sung một số điều của Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính quy định mức thu, chế độ thu, nộp, quản lý và sử dụng phí trong lĩnh vực đăng ký giao dịch bảo đảm.",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Sửa đổi bổ sung điểm c, điểm đ mục 1 Điều 4 Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau:",
+          "html_id": "dieu_1",
+          "content": "Sửa đổi bổ sung điểm c, điểm đ mục 1 Điều 4 Thông tư số 202/2016/TT-BTC ngày 09 tháng 11 năm 2016 của Bộ trưởng Bộ Tài chính như sau:\nSố TT Nội dung Mức thu 1 Phí đăng ký giao dịch bảo đảm c Đăng ký văn bản thông báo về việc xử lý tài sản bảo đảm 30.000 đồng/hồ sơ đ Cấp bản sao văn bản chứng nhận nội dung đăng ký giao dịch bảo đảm 25.000 đồng/trường hợp\nSố TT\nSố TT\nNội dung\nNội dung\nMức thu\nMức thu\n1\n1\nPhí đăng ký giao dịch bảo đảm\nPhí đăng ký giao dịch bảo đảm\nc\nc\nĐăng ký văn bản thông báo về việc xử lý tài sản bảo đảm\nĐăng ký văn bản thông báo về việc xử lý tài sản bảo đảm",
+          "children": [
+            {
+              "type": "clause",
+              "title": "30.000",
+              "content": "đồng/hồ sơ\nđồng/hồ sơ\nđ\nđ\nCấp bản sao văn bản chứng nhận nội dung đăng ký giao dịch bảo đảm\nCấp bản sao văn bản chứng nhận nội dung đăng ký giao dịch bảo đảm"
+            },
+            {
+              "type": "clause",
+              "title": "25.000",
+              "content": "đồng/trường hợp\nđồng/trường hợp"
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Điều khoản thi hành",
+          "html_id": "dieu_2",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thông tư này có hiệu lực thi hành kể từ ngày 11 tháng 12 năm 2017.\nThông tư này có hiệu lực thi hành kể từ ngày 11 tháng 12 năm 2017."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Trong quá trình triển khai thực hiện, nêu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính đ ể nghiên cứu, giải quyết./ .\nTrong quá trình triển khai thực hiện, nêu có vướng mắc, đề nghị các tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính đ\nnghiên cứu, giải quyết./"
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Ki ể m toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ươ n g của các đoàn th ể ; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Ủy ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổ ng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5). KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai",
+        "Nơi nhận: - Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Ki ể m toán nhà nước; - Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ; - Cơ quan Trung ươ n g của các đoàn th ể ; - Công báo; - Cục kiểm tra văn bản (Bộ Tư pháp); - Ủy ban nhân dân, Sở Tài chính, Cục Thuế, Kho bạc nhà nước các tỉnh, thành phố trực thuộc Trung ương; - Các đơn vị thuộc Bộ Tài chính; - Cổng thông tin điện tử Chính phủ; - Cổ ng thông tin điện tử Bộ Tài chính; - Lưu VT, CST (CST 5).",
+        "Nơi nhận:",
+        "- Văn phòng Trung ương và các Ban của Đảng; - Văn phòng Tổng Bí thư; - Văn phòng Quốc hội; - Văn phòng Chủ tịch nước; - Viện Kiểm sát nhân dân tối cao; - Tòa án nhân dân tối cao; - Ki"
+      ],
+      "signers": [
+        "Bộ trưởng Bộ Tài chính ban hành Thông tư s",
+        "Cổ",
+        "- Lưu VT, CST (CST 5).",
+        "KT. BỘ TRƯỞNG THỨ TRƯỞNG Vũ Thị Mai"
+      ]
+    },
+    "attachments": []
+  }
+}

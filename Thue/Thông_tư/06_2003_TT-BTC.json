@@ -1,0 +1,135 @@
+{
+  "document_info": {
+    "title": "Thông tư 06/2003/TT-BTC quy định chế độ thu, nộp và quản lý sử dụng lệ phí kiểm soát băng đĩa có chương trình do Bộ Tài Chính ban hành",
+    "so_hieu": "06/2003/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-06-2003-TT-BTC-quy-dinh-che-do-thu-nop-va-quan-ly-su-dung-le-phi-kiem-soat-bang-dia-co-chuong-trinh-50448.aspx",
+    "ngay_ban_hanh": "13/01/2003",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "28/01/2003",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "13/01/2003",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "06/2003/TT-BTC",
+        "source_item_id": 21794,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=21794",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "28/01/2003",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "06/2003/TT-BTC",
+        "source_item_id": 21794,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=21794",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "21/03/2009",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "06/2003/TT-BTC",
+        "source_item_id": 21794,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=21794",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "21/03/2009",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "21/2009/TT-BTC",
+        "source_item_id": 12510,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=12510",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 21794,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=21794",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=21794"
+    ],
+    "enriched_at": "2026-02-08T17:44:26.533924"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 06/2003/TT-BTC quy định chế độ thu, nộp và quản lý sử dụng lệ phí kiểm soát băng đĩa có chương trình do Bộ Tài Chính ban hành",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 06/2003/TT-BTC Hà Nội, ngày 13 tháng 1 năm 2003 THÔNG TƯ CỦA BỘ TÀI CHÍNH SỐ 06/2003/TT-BTC NGÀY 13 THÁNG 1 NĂM 2003 QUY ĐỊNH CHẾ ĐỘ THU, NỘP VÀ QUẢN LÝ SỬ DỤNG LỆ PHÍ KIỂM SOÁT BĂNG ĐĨA CÓ CHƯƠNG TRÌNH Căn cứ Pháp lệnh Phí và lệ phí ngày 28/8/2001 và Nghị định số 57/2002/NĐ - CP ngày 3/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Căn cứ Nghị định số 87/CP ngày 12/12/1995 của Chính phủ về tăng cường quản lý các hoạt động văn hoá và dịch vụ văn hoá, đẩy mạnh bài trừ một số tệ nạn xã hội nghiêm trọng; Để thực hiện quản lý nhà nước về kiểm soát băng đĩa có chương trình, sau khi có ý kiến của Bộ Văn hoá - Thông tin, Bộ Tài chính quy định chế độ thu, nộp và quản lý sử dụng lệ phí kiểm soát băng đĩa có chương trình như sau: I- ĐỐI TƯỢNG THU VÀ MỨC THU: 1. Tổ chức, cá nhân khi được cơ quan nhà nước có thẩm quyền thực hiện kiểm soát và cấp, dán tem vào băng đĩa có chương trình theo quy định tại Điều 4 Chương II Quy chế Lưu hành, kinh doanh phim, băng đĩa hình, băng đĩa nhạc; bán, cho thuê xuất bản phẩm; hoạt động văn hoá và dịch vụ văn hoá nơi công cộng; quảng cáo, viết, đặt biển hiệu ban hành kèm theo Nghị định số 87/CP ngày 12/12/1995 của Chính phủ về tăng cường quản lý các hoạt động văn hoá và dịch vụ văn hoá, đẩy mạnh bài trừ một số tệ nạn xã hội nghiêm trọng phải nộp lệ phí theo quy định tại Thông tư này. Trường hợp điều ước quốc tế và nước Cộng hoà xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác thì thực hiện theo quy định đó. 2. Mức thu lệ phí kiểm soát băng đĩa có chương trình cụ thể như sau: - Băng hình: 250 đồng/1băng - Đĩa tiếng, đĩa hình (CD, VCD, DVD): 150 đồng/1đĩa. Căn cứ mức thu quy định tại điểm này, cơ quan kiểm soát băng, đĩa có chương trình phối hợp với Cục Thuế địa phương nơi đóng trụ sở chính, thực hiện in tem theo mệnh giá tương ứng với mức thu để cấp và dán tem vào băng, đĩa có chương trình đã được kiểm soát. II- TỔ CHỨC THU, NỘP VÀ QUẢN LÝ SỬ DỤNG: 1. Cơ quan thu lệ phí kiểm soát băng, đĩa có chương trình thực hiện: a) Niêm yết công khai mức thu lệ phí (mệnh giá tem) tại trụ sở cơ quan nơi thu lệ phí. b) Khi thu tiền lệ phí, cơ quan thu phải cấp và dán loại tem tương ứng vào băng, đĩa đã kiểm soát. Cơ quan thu có tránh nhiệm quản lý tem theo chế độ quản lý biên lai thu tiền phí, lệ phí do Bộ Tài chính quy định. c) Thực hiện đăng ký, kê khai, thu, nộp, quyết toán tiền lệ phí theo quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí, lệ phí. 2. Cơ quan thu lệ phí kiểm soát băng đĩa có chương trình được trích để lại 90% trên tổng số tiền lệ phí thực thu được trước khi nộp vào ngân sách nhà nước để chi phí cho công việc thu lệ phí, theo nội dung cụ thể sau đây: - Chi tiền giấy, tiền mực, tiền công in tem. - Chi phí phục vụ trực tiếp cho việc thu lệ phí như: văn phòng phẩm, vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí theo tiêu chuẩn, định mức hiện hành; - Chi gia công, đóng gói, đóng dấu, kiểm đếm, vận chuyển tem. - Chi mua sắm vật tư, nguyên liệu và các khoản chi khác liên quan trực tiếp đến việc thu lệ phí; - Trích quỹ khen thưởng, quỹ phúc lợi cho cán bộ, nhân viên trực tiếp thu lệ phí trong đơn vị. Tổng mức trích lập hai quỹ khen thưởng và quỹ phúc lợi bình quân một năm, một người tối đã không quá ba tháng lương thực hiện nếu số thu cao hơn năm trước hoặc bằng hai tháng lương thực hiện nếu số thu năm thực hiện thấp hơn hoặc bằng năm trước. Toàn bộ số tiền lệ phí được trích theo qui định trên đây, cơ quan thu lệ phí phải sử dụng đúng mục đích, có chứng từ hợp pháp theo chế độ qui định và quyết toán năm; nếu sử dụng không hết thì được chuyển sang năm sau để tiếp tục chi theo chế độ qui định. 3. Tổng số tiền lệ phí kiểm soát băng đĩa có chương trình thu được sau khi trừ số được trích để lại theo tỷ lệ 90% quy định tại điểm 2 mục này, số còn lại 10% cơ quan thu lệ phí cấp và dán tem kiểm soát băng đĩa có chương trình phải nộp vào ngân sách nhà nước theo chương, loại, khoản tương ứng, mục 046 Mục lục ngân sách nhà nước hiện hành theo thủ tục và thời hạn qui định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các qui định pháp luật về phí và lệ phí. 4. Hàng năm, căn cứ mức thu lệ phí kiểm soát băng đĩa có chương trình, nội dung chi hướng dẫn tại Thông tư này và chế độ chi tiêu tài chính hiện hành, cơ quan thu lệ phí kiểm soát băng đĩa có chương trình lập dự toán thu - chi tiền lệ phí chi tiết theo mục lục ngân sách nhà nước hiện hành, gửi cơ quan chủ quản xét duyệt, tổng hợp gửi cơ quan Tài chính đồng cấp có thẩm quyền phê duyệt. 5. Thực hiện quyết toán lệ phí cùng thời gian với việc quyết toán ngân sách nhà nước. Hàng năm cơ quan thu lệ phí thực hiện quyết toán việc sử dụng biên lai thu lệ phí, số tiền lệ phí thu được, số để lại cho đơn vị, số phải nộp ngân sách, số đã nộp và số còn phải nộp Ngân sách nhà nước với cơ quan Thuế; quyết toán việc sử dụng số tiền được trích để lại với cơ quan tài chính đồng cấp theo đúng quy định. III. TỔ CHỨC THỰC HIỆN: 1. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Các quy định về lệ phí cấp và dán tem kiểm soát băng đĩa có chương trình trái với Thông tư này đều bãi bỏ. 2. Sở Tài chính Vật giá, Cục Thuế các tỉnh, thành phố, cơ quan thu lệ phí kiểm soát băng đĩa có chương trình và đối tượng nộp lệ phí có trách nhiệm thực hiện đúng quy định tại Thông tư này. Trong quá trình thực hiện, nếu có vướng mắc đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung. Trương Chí Trung (Đã ký)",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 06/2003/TT-BTC Hà Nội, ngày 13 tháng 1 năm 2003\nBỘ TÀI CHÍNH ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 06/2003/TT-BTC\nHà Nội, ngày 13 tháng 1 năm 2003\nTHÔNG TƯ\nTHÔNG TƯ\nCỦA BỘ TÀI CHÍNH SỐ 06/2003/TT-BTC NGÀY 13 THÁNG 1 NĂM 2003 QUY ĐỊNH CHẾ ĐỘ THU, NỘP VÀ QUẢN LÝ SỬ DỤNG LỆ PHÍ KIỂM SOÁT BĂNG ĐĨA CÓ CHƯƠNG TRÌNH\nCăn cứ Pháp lệnh Phí và lệ phí ngày 28/8/2001 và Nghị định số 57/2002/NĐ - CP ngày 3/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí; Căn cứ Nghị định số 87/CP ngày 12/12/1995 của Chính phủ về tăng cường quản lý các hoạt động văn hoá và dịch vụ văn hoá, đẩy mạnh bài trừ một số tệ nạn xã hội nghiêm trọng; Để thực hiện quản lý nhà nước về kiểm soát băng đĩa có chương trình, sau khi có ý kiến của Bộ Văn hoá - Thông tin, Bộ Tài chính quy định chế độ thu, nộp và quản lý sử dụng lệ phí kiểm soát băng đĩa có chương trình như sau:",
+          "children": [
+            {
+              "type": "section",
+              "title": "I- ĐỐI TƯỢNG THU VÀ MỨC THU:",
+              "html_id": "muc_1",
+              "content": "I- ĐỐI TƯỢNG THU VÀ MỨC THU:\n1. Tổ chức, cá nhân khi được cơ quan nhà nước có thẩm quyền thực hiện kiểm soát và cấp, dán tem vào băng đĩa có chương trình theo quy định tại Điều 4 Chương II Quy chế Lưu hành, kinh doanh phim, băng đĩa hình, băng đĩa nhạc; bán, cho thuê xuất bản phẩm; hoạt động văn hoá và dịch vụ văn hoá nơi công cộng; quảng cáo, viết, đặt biển hiệu ban hành kèm theo Nghị định số 87/CP ngày 12/12/1995 của Chính phủ về tăng cường quản lý các hoạt động văn hoá và dịch vụ văn hoá, đẩy mạnh bài trừ một số tệ nạn xã hội nghiêm trọng phải nộp lệ phí theo quy định tại Thông tư này.\n1. Tổ chức, cá nhân khi được cơ quan nhà nước có thẩm quyền thực hiện kiểm soát và cấp, dán tem vào băng đĩa có chương trình theo quy định tại Điều 4 Chương II Quy chế Lưu hành, kinh doanh phim, băng đĩa hình, băng đĩa nhạc; bán, cho thuê xuất bản phẩm; hoạt động văn hoá và dịch vụ văn hoá nơi công cộng; quảng cáo, viết, đặt biển hiệu ban hành kèm theo Nghị định số 87/CP ngày 12/12/1995 của Chính phủ về tăng cường quản lý các hoạt động văn hoá và dịch vụ văn hoá, đẩy mạnh bài trừ một số tệ nạn xã hội nghiêm trọng phải nộp lệ phí theo quy định tại Thông tư này.\nTrường hợp điều ước quốc tế và nước Cộng hoà xã hội chủ nghĩa Việt Nam ký kết hoặc tham gia có quy định khác thì thực hiện theo quy định đó.\n2. Mức thu lệ phí kiểm soát băng đĩa có chương trình cụ thể như sau:\n2. Mức thu lệ phí kiểm soát băng đĩa có chương trình cụ thể như sau:\n- Băng hình: 250 đồng/1băng\n- Đĩa tiếng, đĩa hình (CD, VCD, DVD): 150 đồng/1đĩa.\nCăn cứ mức thu quy định tại điểm này, cơ quan kiểm soát băng, đĩa có chương trình phối hợp với Cục Thuế địa phương nơi đóng trụ sở chính, thực hiện in tem theo mệnh giá tương ứng với mức thu để cấp và dán tem vào băng, đĩa có chương trình đã được kiểm soát."
+            },
+            {
+              "type": "section",
+              "title": "II- TỔ CHỨC THU, NỘP VÀ QUẢN LÝ SỬ DỤNG:",
+              "html_id": "muc_2",
+              "content": "II- TỔ CHỨC THU, NỘP VÀ QUẢN LÝ SỬ DỤNG:\n1. Cơ quan thu lệ phí kiểm soát băng, đĩa có chương trình thực hiện:\n1. Cơ quan thu lệ phí kiểm soát băng, đĩa có chương trình thực hiện:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Niêm yết công khai mức thu lệ phí (mệnh giá tem) tại trụ sở cơ quan nơi thu lệ phí."
+                },
+                {
+                  "type": "point",
+                  "title": "b) Khi thu tiền lệ phí, cơ quan thu phải cấp và dán loại tem tương ứng vào băng, đĩa đã kiểm soát. Cơ quan thu có tránh nhiệm quản lý tem theo chế độ quản lý biên lai thu tiền phí, lệ phí do Bộ Tài chính quy định."
+                },
+                {
+                  "type": "point",
+                  "title": "c) Thực hiện đăng ký, kê khai, thu, nộp, quyết toán tiền lệ phí theo quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí, lệ phí."
+                },
+                {
+                  "type": "clause",
+                  "title": "2",
+                  "content": "Cơ quan thu lệ phí kiểm soát băng đĩa có chương trình được trích để lại 90% trên tổng số tiền lệ phí thực thu được trước khi nộp vào ngân sách nhà nước để chi phí cho công việc thu lệ phí, theo nội dung cụ thể sau đây:\n- Chi tiền giấy, tiền mực, tiền công in tem.\n- Chi phí phục vụ trực tiếp cho việc thu lệ phí như: văn phòng phẩm, vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí theo tiêu chuẩn, định mức hiện hành;\n- Chi gia công, đóng gói, đóng dấu, kiểm đếm, vận chuyển tem.\n- Chi mua sắm vật tư, nguyên liệu và các khoản chi khác liên quan trực tiếp đến việc thu lệ phí;\n- Trích quỹ khen thưởng, quỹ phúc lợi cho cán bộ, nhân viên trực tiếp thu lệ phí trong đơn vị. Tổng mức trích lập hai quỹ khen thưởng và quỹ phúc lợi bình quân một năm, một người tối đã không quá ba tháng lương thực hiện nếu số thu cao hơn năm trước hoặc bằng hai tháng lương thực hiện nếu số thu năm thực hiện thấp hơn hoặc bằng năm trước.\nToàn bộ số tiền lệ phí được trích theo qui định trên đây, cơ quan thu lệ phí phải sử dụng đúng mục đích, có chứng từ hợp pháp theo chế độ qui định và quyết toán năm; nếu sử dụng không hết thì được chuyển sang năm sau để tiếp tục chi theo chế độ qui định."
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Tổng số tiền lệ phí kiểm soát băng đĩa có chương trình thu được sau khi trừ số được trích để lại theo tỷ lệ 90% quy định tại điểm 2 mục này, số còn lại 10% cơ quan thu lệ phí cấp và dán tem kiểm soát băng đĩa có chương trình phải nộp vào ngân sách nhà nước theo chương, loại, khoản tương ứng, mục 046 Mục lục ngân sách nhà nước hiện hành theo thủ tục và thời hạn qui định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các qui định pháp luật về phí và lệ phí."
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Hàng năm, căn cứ mức thu lệ phí kiểm soát băng đĩa có chương trình, nội dung chi hướng dẫn tại Thông tư này và chế độ chi tiêu tài chính hiện hành, cơ quan thu lệ phí kiểm soát băng đĩa có chương trình lập dự toán thu - chi tiền lệ phí chi tiết theo mục lục ngân sách nhà nước hiện hành, gửi cơ quan chủ quản xét duyệt, tổng hợp gửi cơ quan Tài chính đồng cấp có thẩm quyền phê duyệt."
+                },
+                {
+                  "type": "clause",
+                  "title": "5",
+                  "content": "Thực hiện quyết toán lệ phí cùng thời gian với việc quyết toán ngân sách nhà nước. Hàng năm cơ quan thu lệ phí thực hiện quyết toán việc sử dụng biên lai thu lệ phí, số tiền lệ phí thu được, số để lại cho đơn vị, số phải nộp ngân sách, số đã nộp và số còn phải nộp Ngân sách nhà nước với cơ quan Thuế; quyết toán việc sử dụng số tiền được trích để lại với cơ quan tài chính đồng cấp theo đúng quy định."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "III. TỔ CHỨC THỰC HIỆN:",
+              "html_id": "muc_3",
+              "content": "1. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Các quy định về lệ phí cấp và dán tem kiểm soát băng đĩa có chương trình trái với Thông tư này đều bãi bỏ.\n1. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày ký. Các quy định về lệ phí cấp và dán tem kiểm soát băng đĩa có chương trình trái với Thông tư này đều bãi bỏ.\n2. Sở Tài chính Vật giá, Cục Thuế các tỉnh, thành phố, cơ quan thu lệ phí kiểm soát băng đĩa có chương trình và đối tượng nộp lệ phí có trách nhiệm thực hiện đúng quy định tại Thông tư này.\n2. Sở Tài chính Vật giá, Cục Thuế các tỉnh, thành phố, cơ quan thu lệ phí kiểm soát băng đĩa có chương trình và đối tượng nộp lệ phí có trách nhiệm thực hiện đúng quy định tại Thông tư này.\nTrong quá trình thực hiện, nếu có vướng mắc đề nghị các cơ quan, tổ chức, cá nhân phản ánh kịp thời về Bộ Tài chính để nghiên cứu, hướng dẫn bổ sung.\nTrương Chí Trung (Đã ký)\nTrương Chí Trung\n(Đã ký)"
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

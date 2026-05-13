@@ -1,0 +1,525 @@
+{
+  "document_info": {
+    "title": "Luật sửa đổi các Luật về thuế 2014",
+    "so_hieu": "71/2014/QH13",
+    "loai_van_ban": "Luật",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Luat-sua-doi-cac-Luat-ve-thue-2014-259208.aspx",
+    "ngay_ban_hanh": "26/11/2014",
+    "noi_ban_hanh": "Quốc hội",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "01/01/2015",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "26/11/2014",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "71/2014/QH13",
+        "source_item_id": 40742,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=40742",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2015",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "71/2014/QH13",
+        "source_item_id": 40742,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=40742",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2021",
+        "action_raw": "Được sửa đổi",
+        "action_type": "amended",
+        "source_doc": "61/2020/QH14",
+        "source_item_id": 142867,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=142867",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/2025",
+        "action_raw": "Được sửa đổi",
+        "action_type": "amended",
+        "source_doc": "56/2024/QH15",
+        "source_item_id": 173331,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=173331",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/07/2025",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "71/2014/QH13",
+        "source_item_id": 40742,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=40742",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/07/2025",
+        "action_raw": "Bị hết hiệu lực",
+        "action_type": "expired_by",
+        "source_doc": "48/2024/QH15",
+        "source_item_id": 174917,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=174917",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 40742,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=40742",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=40742"
+    ],
+    "enriched_at": "2026-02-08T17:24:22.313247"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Luật sửa đổi các Luật về thuế 2014",
+      "content": "QUỐC HỘI -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Luật số: 71/2014/QH13 Hà Nội, ngày 26 tháng 11 năm 2014 LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT VỀ THUẾ Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam ; Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 , Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 , Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13 , Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 , Luật thuế tài nguyên số 45/2009/QH12 , Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 , Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11 , Luật hải quan số 54/2013/QH13 . Điều 1 Sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13. 1. Sửa đổi khoản 2 Điều 3 như sau: “2. Thu nhập khác bao gồm: thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản; thu nhập từ quyền sử dụng tài sản, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xoá nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác. Doanh nghiệp Việt Nam đầu tư ở nước ngoài chuyển phần thu nhập sau khi đã nộp thuế thu nhập doanh nghiệp ở nước ngoài của doanh nghiệp về Việt Nam thì đối với các nước mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần thì thực hiện theo quy định của Hiệp định; đối với các nước mà Việt Nam chưa ký Hiệp định tránh đánh thuế hai lần thì trường hợp thuế thu nhập doanh nghiệp ở các nước mà doanh nghiệp chuyển về có mức thuế suất thuế thu nhập doanh nghiệp thấp hơn thì thu phần chênh lệch so với số thuế thu nhập doanh nghiệp tính theo Luật thuế thu nhập doanh nghiệp của Việt Nam.”. 2. Sửa đổi, bổ sung khoản 1 Điều 4 như sau: “ 1 . T h u n h ập t ừ t r ồn g t r ọt , c h ă n n uô i , n u ô i t r ồ n g, chế biến nông sản, t hủ y s ả n , s ản x u ất m uố i c ủ a h ợp t á c x ã ; t h u n h ậ p c ủ a h ợp t á c x ã h o ạt đ ộn g t r on g l ĩn h vự c n ô n g ng hi ệ p , l âm nghi ệ p , n g ư n g hi ệ p , d i êm ngh i ệp ở đ ị a b àn c ó điều k i ện k in h t ế - x ã h ộ i k h ó k h ăn h o ặc ở đ ị a b à n có điều k i ệ n k i n h t ế - x ã hộ i đ ặc b i ệ t k h ó k h ă n ; t h u n h ậ p c ủ a d o a n h n g h i ệ p t ừ t r ồn g t r ọ t , c h ă n nu ôi , n uô i t r ồn g, chế biến nông sản, th ủ y s ản ở đ ị a b à n c ó điều ki ệ n k in h tế - x ã h ộ i đặc bi ệ t k h ó k h ă n ; t h u n h ậ p từ h o ạ t đ ộ n g đ á n h b ắ t h ải s ả n.”. 3. Sửa đổi, bổ sung điểm a khoản 1 Điều 9 như sau: “a) Khoản chi thực tế phát sinh liên quan đến hoạt động sản xuất, kinh doanh của doanh nghiệp; khoản chi cho hoạt động giáo dục nghề nghiệp; khoản chi thực hiện nhiệm vụ quốc phòng, an ninh của doanh nghiệp theo quy định của pháp luật;”. 4. Bãi bỏ điểm m khoản 2 Điều 9 . 5. Bổ sung điểm đ và điểm e vào khoản 1 Điều 13 như sau: “đ) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới sản xuất sản phẩm thuộc Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển đáp ứng một trong các tiêu chí sau: - Sản phẩm công nghiệp hỗ trợ cho công nghệ cao theo quy định của Luật công nghệ cao ; - Sản phẩm công nghiệp hỗ trợ cho sản xuất sản phẩm các ngành: dệt - may; da - giầy; điện tử - tin học; sản xuất lắp ráp ô tô; cơ khí chế tạo mà các sản phẩm này tính đến ngày 01 tháng 01 năm 2015 trong nước chưa sản xuất được hoặc sản xuất được nhưng phải đáp ứng được tiêu chuẩn kỹ thuật của Liên minh Châu Âu (EU) hoặc tương đương. Chính phủ quy định Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển quy định tại điểm này. e) T hu nhập của doanh nghiệp từ thực hiện dự án đầu tư trong lĩnh vực sản xuất, trừ dự án sản xuất mặt hàng chịu thuế tiêu thụ đặc biệt và dự án khai thác khoáng sản, có quy mô vốn đầu tư tối thiểu mười hai nghìn tỷ đồng , sử dụng công nghệ phải được thẩm định theo quy định của Luật công nghệ cao, Luật khoa học và công nghệ , thực hiện giải ngân tổng vốn đầu tư đăng ký không quá 5 năm kể từ ngày được phép đầu tư theo quy định của pháp luật về đầu tư. ”. 6. Sửa đổi, bổ sung điểm d khoản 2 Điều 13 như sau: “d) Th u n h ậ p c ủ a do a n h n g h i ệ p t ừ : t r ồ ng , c h ăm só c , b ảo v ệ r ừ n g ; nu ô i t r ồn g, chế biến n ôn g , th ủ y s ản ở đ ị a b à n có điều k i ện ki n h t ế - x ã h ộ i k h ó k h ă n ; nuôi trồng lâm sản ở địa bàn có điều kiện kinh tế - xã hội khó khăn; s ản x u ấ t , n h ân v à l ai t ạ o g i ốn g cây t r ồ n g , v ậ t n u ô i ; s ản x u ấ t , k h a i t h ác v à t i n h c h ế m uố i , t rừ s ả n x u ất m u ố i qu y đ ịn h t ại khoản 1 Điều 4 c ủ a Luật n à y ; đ ầ u t ư b ả o q u ản n ôn g s ả n s au t h u h o ạ c h , b ả o qu ả n n ô n g s ả n , t hủ y sản v à t hự c p h ẩ m ;”. 7. Bổ sung khoản 3a vào sau khoản 3 Điều 13 như sau: “3a . Áp dụng thuế suất 15% đối với: thu nhập của doanh nghiệp trồng trọt, chăn nuôi, chế biến trong lĩnh vực nông nghiệp và thủy sản không thuộc địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn.”. 8. Sửa đổi, bổ sung khoản 5 Điều 13 như sau: “5. Việc kéo dài thời gian áp dụng thuế suất ưu đãi được quy định như sau: a) Đối với dự án cần đặc biệt thu hút đầu tư có quy mô lớn và công nghệ cao thì thời gian áp dụng thuế suất ưu đãi có thể kéo dài thêm nhưng thời gian kéo dài thêm không quá mười lăm năm; b) Đối với dự án quy định tại điểm e khoản 1 Điều này đáp ứng một trong các tiêu chí sau: - Sản xuất sản phẩm hàng hóa có khả năng cạnh tranh toàn cầu, doanh thu đạt trên 20.000 tỷ đồng/năm chậm nhất sau năm năm kể từ khi có doanh thu từ dự án đầu tư; - Sử dụng thường xuyên trên 6.000 lao động; - Dự án đầu tư thuộc lĩnh vực hạ tầng kinh tế kỹ thuật, bao gồm: đ ầu tư phát triển nhà máy nước, nhà máy điện, hệ thống cấp thoát nước, cầu, đường bộ, đường sắt, cảng hàng không, cảng biển, cảng sông, sân bay, nhà ga, năng lượng mới, năng lượng sạch, công nghiệp tiết kiệm năng lượng, dự án lọc hóa dầu. Thủ tướng Chính phủ quyết định kéo dài thêm thời gian áp dụng thuế suất ưu đãi quy định tại điểm này nhưng thời gian kéo dài thêm không quá mười lăm năm.”. 9. Sửa đổi, bổ sung khoản 3 Điều 2 Luật số 32/2013/QH13 như sau: “3. Doanh nghiệp có dự án đầu tư được hưởng ưu đãi thuế thu nhập doanh nghiệp theo quy định của pháp luật thuế thu nhập doanh nghiệp tại thời điểm cấp phép hoặc cấp giấy chứng nhận đầu tư theo quy định của pháp luật về đầu tư. Trường hợp pháp luật thuế thu nhập doanh nghiệp có thay đổi mà doanh nghiệp đáp ứng điều kiện ưu đãi thuế theo quy định của pháp luật mới được sửa đổi, bổ sung thì doanh nghiệp được quyền lựa chọn hưởng ưu đãi về thuế suất và về thời gian miễn thuế, giảm thuế theo quy định của pháp luật tại thời điểm cấp phép hoặc theo quy định của pháp luật mới được sửa đổi, bổ sung cho thời gian còn lại. T í n h đ ế n h ế t k ỳ tí n h t h u ế n ăm 20 1 5 , t r ư ờ n g h ợ p d o a n h ng hi ệ p có d ự án đ ầ u t ư đ a n g đ ư ợc á p d ụ n g t h u ế s u ấ t ư u đ ãi 20 % q u y đ ị n h t ạ i khoản 3 Điều 1 3 Luật t hu ế th u n h ậ p d o a n h n g h i ệ p s ố 1 4 /2 0 08 / QH 1 2 đ ư ợc s ử a đ ổ i , b ổ s u n g theo Luật số 32/2013/QH13 t h ì k ể t ừ n g ày 0 1 t h á n g 0 1 n ăm 2 01 6 đ ư ợc c h u y ển s a n g á p d ụ n g m ứ c t h u ế s u ấ t 1 7 % c h o th ờ i gi a n c ò n l ạ i.” . Điều 2 Sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13. 1. Sửa đổi, bổ sung khoản 1 Điều 3 như sau: “1. Thu nhập từ kinh doanh, bao gồm: a) Thu nhập từ hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ; b) Thu nhập từ hoạt động hành nghề độc lập của cá nhân có giấy phép hoặc chứng chỉ hành nghề theo quy định của pháp luật. Thu nhập từ kinh doanh quy định tại khoản này không bao gồm thu nhập của cá nhân kinh doanh có doanh thu từ 100 triệu đồng/năm trở xuống.”. 2. Sửa đổi điểm c khoản 6 Điều 3 như sau: “c) Trúng thưởng trong các hình thức cá cược;”. 3. Bổ sung khoản 15 và khoản 16 vào Điều 4 như sau: “15. Thu nhập từ tiền lương, tiền công của thuyền viên là người Việt Nam làm việc cho các hãng tàu nước ngoài hoặc các hãng tàu Việt Nam vận tải quốc tế. 16. Thu nhập của cá nhân là chủ tàu, cá nhân có quyền sử dụng tàu và cá nhân làm việc trên tàu từ hoạt động cung cấp hàng hóa, dịch vụ trực tiếp phục vụ hoạt động khai thác, đánh bắt thủy sản xa bờ.”. 4. Sửa đổi Điều 10 như sau: “ Điều 10. Thuế đối với cá nhân kinh doanh 1. Cá nhân kinh doanh nộp thuế thu nhập cá nhân theo tỷ lệ trên doanh thu đối với từng lĩnh vực, ngành nghề sản xuất, kinh doanh. 2. Doanh thu là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền cung ứng dịch vụ phát sinh trong kỳ tính thuế từ các hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ. Trường hợp cá nhân kinh doanh không xác định được doanh thu thì cơ quan thuế có thẩm quyền ấn định doanh thu theo quy định của pháp luật về quản lý thuế. 3. Thuế suất: a) Phân phối, cung cấp hàng hoá: 0,5%; b) Dịch vụ, xây dựng không bao thầu nguyên vật liệu: 2% . Riêng hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa cấp: 5%; c) Sản xuất, vận tải, dịch vụ có gắn với hàng hoá, xây dựng có bao thầu nguyên vật liệu: 1,5%; d) Hoạt động kinh doanh khác: 1%.” 5. Sửa đổi Điều 13 như sau: “ Điều 13. Thu nhập chịu thuế từ chuyển nhượng vốn 1. Thu nhập chịu thuế từ chuyển nhượng vốn được xác định bằng giá bán trừ giá mua và các khoản chi phí hợp lý liên quan đến việc tạo ra thu nhập từ chuyển nhượng vốn. Đối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần. 2. Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng vốn là thời điểm giao dịch chuyển nhượng vốn hoàn thành theo quy định của pháp luật. Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”. 6. Sửa đổi Điều 14 như sau : “ Điều 14. Thu nhập chịu thuế từ chuyển nhượng bất động sản 1. Thu nhập chịu thuế từ chuyển nhượng bất động sản được xác định là giá chuyển nhượng từng lần. 2. Chính phủ quy định nguyên tắc, phương pháp xác định giá chuyển nhượng bất động sản. 3. Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng bất động sản là thời điểm hợp đồng chuyển nhượng có hiệu lực theo quy định của pháp luật.”. 7. Sửa đổi, bổ sung khoản 2 Điều 23 như sau: “2. Biểu thuế toàn phần được quy định như sau: Thu nhập tính thuế Thuế suất (%) a) Thu nhập từ đầu tư vốn 5 b) Thu nhập từ bản quyền, nhượng quyền thương mại 5 c) Thu nhập từ trúng thưởng 10 d) Thu nhập từ thừa kế, quà tặng 10 đ) Thu nhập từ chuyển nhượng vốn quy định tại khoản 1 Điều 13 của Luật này Thu nhập từ chuyển nhượng chứng khoán quy định tại khoản 1 Điều 13 của Luật này 20 0,1 e) Thu nhập từ chuyển nhượng bất động sản 2 Điều 3 Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13. 1. Bổ sung khoản 3a vào sau khoản 3 Điều 5 như sau : “3a. Phân bón; máy móc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;”. 2. Sửa đổi điểm b khoản 2 Điều 8 như sau: “b) Quặng để sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trồng;”. 3. Bãi bỏ điểm c và điểm k khoản 2 Điều 8 . Điều 4. Sửa đổi, bổ sung một số điều của Luật thuế tài nguyên số 45/2009/QH12 1. Sửa đổi, bổ sung khoản 7 Điều 2 như sau: “7. Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp.”. 2. Sửa đổi khoản 5 Điều 9 như sau: “5. Miễn thuế đối với nước thiên nhiên do hộ gia đình, cá nhân khai thác phục vụ sinh hoạt.”. Điều 5 Sửa đổi, bổ sung một số điều của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13. 1. Sửa đổi, bổ sung các khoản 1, khoản 1a và khoản 6 Điều 31 như sau : “1. Hồ sơ khai thuế đối với loại thuế khai và nộp theo tháng là Tờ khai thuế tháng; 1a. Hồ sơ khai thuế đối với thuế khai và nộp theo quý là Tờ khai thuế quý;”. “6. Chính phủ quy định loại thuế khai theo tháng, khai theo quý, khai theo năm, khai tạm tính theo quý, khai theo từng lần phát sinh nghĩa vụ thuế, khai quyết toán thuế; tiêu chí xác định người nộp thuế để khai thuế theo quý và hồ sơ khai thuế đối với từng trường hợp cụ thể.”. 2. Sửa đổi, bổ sung Điều 43 như sau: “ Điều 43. Đồng tiền xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước Người nộp thuế xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước bằng đồng Việt Nam, trừ trường hợp nộp thuế bằng ngoại tệ theo quy định của Chính phủ. Trường hợp phát sinh doanh thu, chi phí, giá tính thuế bằng ngoại tệ hoặc người nộp thuế có nghĩa vụ phải nộp bằng ngoại tệ nhưng được cơ quan nhà nước có thẩm quyền cho phép nộp thuế bằng đồng Việt Nam thì phải quy đổi ngoại tệ ra đồng Việt Nam theo tỷ giá giao dịch thực tế tại thời điểm phát sinh. Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”. 3. Bổ sung khoản 11 vào Điều 7 như sau: “11. Căn cứ tình hình thực tế và điều kiện trang bị công nghệ thông tin, Chính phủ quy định cụ thể việc người nộp thuế không phải nộp các chứng từ trong hồ sơ khai, nộp thuế, hồ sơ hoàn thuế và các hồ sơ thuế khác mà cơ quan quản lý nhà nước đã có.”. 4. Sửa đổi, bổ sung khoản 1 Điều 106 như sau : “1. Người nộp thuế chậm nộp tiền thuế so với thời hạn quy định, thời hạn gia hạn nộp thuế, thời hạn ghi trong thông báo của cơ quan quản lý thuế, thời hạn trong quyết định xử lý của cơ quan quản lý thuế thì phải nộp đủ tiền thuế và tiền chậm nộp theo mức 0,05%/ngày tính trên số tiền thuế chậm nộp . Trường hợp người nộp thuế cung ứng hàng hoá, dịch vụ được thanh toán bằng nguồn vốn ngân sách nhà nước nhưng chưa được thanh toán nên không nộp kịp thời các khoản thuế dẫn đến nợ thuế thì không phải nộp tiền chậm nộp tính trên số tiền thuế còn nợ nhưng không vượt quá số tiền ngân sách nhà nước chưa thanh toán phát sinh trong thời gian ngân sách nhà nước chưa thanh toán.”. Điều 6. Điều khoản thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015. 2. Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại: a) Điều 8 và khoản 3 Điều 9 của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 ; b) Khoản 1 Điều 6 của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 ; c) Khoản 3 Điều 7 của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13 ; d) Điều 6 của Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 ; đ) Khoản 3 Điều 9 và Điều 14 của Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11 ; e) Khoản 4 Điều 86 của Luật hải quan số 54/2013/QH13 . 3. Bãi bỏ điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 . 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 . 5. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật. Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ 8 thông qua ngày 26 tháng 11 năm 2014. CHỦ TỊCH QUỐC HỘI Nguyễn Sinh Hùng\nQUỐC HỘI -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Luật số: 71/2014/QH13 Hà Nội, ngày 26 tháng 11 năm 2014 LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT VỀ THUẾ Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam ; Quốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 , Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 , Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13 , Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 , Luật thuế tài nguyên số 45/2009/QH12 , Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 , Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11 , Luật hải quan số 54/2013/QH13 . Điều 1 Sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13. 1. Sửa đổi khoản 2 Điều 3 như sau: “2. Thu nhập khác bao gồm: thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản; thu nhập từ quyền sử dụng tài sản, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xoá nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác. Doanh nghiệp Việt Nam đầu tư ở nước ngoài chuyển phần thu nhập sau khi đã nộp thuế thu nhập doanh nghiệp ở nước ngoài của doanh nghiệp về Việt Nam thì đối với các nước mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần thì thực hiện theo quy định của Hiệp định; đối với các nước mà Việt Nam chưa ký Hiệp định tránh đánh thuế hai lần thì trường hợp thuế thu nhập doanh nghiệp ở các nước mà doanh nghiệp chuyển về có mức thuế suất thuế thu nhập doanh nghiệp thấp hơn thì thu phần chênh lệch so với số thuế thu nhập doanh nghiệp tính theo Luật thuế thu nhập doanh nghiệp của Việt Nam.”. 2. Sửa đổi, bổ sung khoản 1 Điều 4 như sau: “ 1 . T h u n h ập t ừ t r ồn g t r ọt , c h ă n n uô i , n u ô i t r ồ n g, chế biến nông sản, t hủ y s ả n , s ản x u ất m uố i c ủ a h ợp t á c x ã ; t h u n h ậ p c ủ a h ợp t á c x ã h o ạt đ ộn g t r on g l ĩn h vự c n ô n g ng hi ệ p , l âm nghi ệ p , n g ư n g hi ệ p , d i êm ngh i ệp ở đ ị a b àn c ó điều k i ện k in h t ế - x ã h ộ i k h ó k h ăn h o ặc ở đ ị a b à n có điều k i ệ n k i n h t ế - x ã hộ i đ ặc b i ệ t k h ó k h ă n ; t h u n h ậ p c ủ a d o a n h n g h i ệ p t ừ t r ồn g t r ọ t , c h ă n nu ôi , n uô i t r ồn g, chế biến nông sản, th ủ y s ản ở đ ị a b à n c ó điều ki ệ n k in h tế - x ã h ộ i đặc bi ệ t k h ó k h ă n ; t h u n h ậ p từ h o ạ t đ ộ n g đ á n h b ắ t h ải s ả n.”. 3. Sửa đổi, bổ sung điểm a khoản 1 Điều 9 như sau: “a) Khoản chi thực tế phát sinh liên quan đến hoạt động sản xuất, kinh doanh của doanh nghiệp; khoản chi cho hoạt động giáo dục nghề nghiệp; khoản chi thực hiện nhiệm vụ quốc phòng, an ninh của doanh nghiệp theo quy định của pháp luật;”. 4. Bãi bỏ điểm m khoản 2 Điều 9 . 5. Bổ sung điểm đ và điểm e vào khoản 1 Điều 13 như sau: “đ) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới sản xuất sản phẩm thuộc Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển đáp ứng một trong các tiêu chí sau: - Sản phẩm công nghiệp hỗ trợ cho công nghệ cao theo quy định của Luật công nghệ cao ; - Sản phẩm công nghiệp hỗ trợ cho sản xuất sản phẩm các ngành: dệt - may; da - giầy; điện tử - tin học; sản xuất lắp ráp ô tô; cơ khí chế tạo mà các sản phẩm này tính đến ngày 01 tháng 01 năm 2015 trong nước chưa sản xuất được hoặc sản xuất được nhưng phải đáp ứng được tiêu chuẩn kỹ thuật của Liên minh Châu Âu (EU) hoặc tương đương. Chính phủ quy định Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển quy định tại điểm này. e) T hu nhập của doanh nghiệp từ thực hiện dự án đầu tư trong lĩnh vực sản xuất, trừ dự án sản xuất mặt hàng chịu thuế tiêu thụ đặc biệt và dự án khai thác khoáng sản, có quy mô vốn đầu tư tối thiểu mười hai nghìn tỷ đồng , sử dụng công nghệ phải được thẩm định theo quy định của Luật công nghệ cao, Luật khoa học và công nghệ , thực hiện giải ngân tổng vốn đầu tư đăng ký không quá 5 năm kể từ ngày được phép đầu tư theo quy định của pháp luật về đầu tư. ”. 6. Sửa đổi, bổ sung điểm d khoản 2 Điều 13 như sau: “d) Th u n h ậ p c ủ a do a n h n g h i ệ p t ừ : t r ồ ng , c h ăm só c , b ảo v ệ r ừ n g ; nu ô i t r ồn g, chế biến n ôn g , th ủ y s ản ở đ ị a b à n có điều k i ện ki n h t ế - x ã h ộ i k h ó k h ă n ; nuôi trồng lâm sản ở địa bàn có điều kiện kinh tế - xã hội khó khăn; s ản x u ấ t , n h ân v à l ai t ạ o g i ốn g cây t r ồ n g , v ậ t n u ô i ; s ản x u ấ t , k h a i t h ác v à t i n h c h ế m uố i , t rừ s ả n x u ất m u ố i qu y đ ịn h t ại khoản 1 Điều 4 c ủ a Luật n à y ; đ ầ u t ư b ả o q u ản n ôn g s ả n s au t h u h o ạ c h , b ả o qu ả n n ô n g s ả n , t hủ y sản v à t hự c p h ẩ m ;”. 7. Bổ sung khoản 3a vào sau khoản 3 Điều 13 như sau: “3a . Áp dụng thuế suất 15% đối với: thu nhập của doanh nghiệp trồng trọt, chăn nuôi, chế biến trong lĩnh vực nông nghiệp và thủy sản không thuộc địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn.”. 8. Sửa đổi, bổ sung khoản 5 Điều 13 như sau: “5. Việc kéo dài thời gian áp dụng thuế suất ưu đãi được quy định như sau: a) Đối với dự án cần đặc biệt thu hút đầu tư có quy mô lớn và công nghệ cao thì thời gian áp dụng thuế suất ưu đãi có thể kéo dài thêm nhưng thời gian kéo dài thêm không quá mười lăm năm; b) Đối với dự án quy định tại điểm e khoản 1 Điều này đáp ứng một trong các tiêu chí sau: - Sản xuất sản phẩm hàng hóa có khả năng cạnh tranh toàn cầu, doanh thu đạt trên 20.000 tỷ đồng/năm chậm nhất sau năm năm kể từ khi có doanh thu từ dự án đầu tư; - Sử dụng thường xuyên trên 6.000 lao động; - Dự án đầu tư thuộc lĩnh vực hạ tầng kinh tế kỹ thuật, bao gồm: đ ầu tư phát triển nhà máy nước, nhà máy điện, hệ thống cấp thoát nước, cầu, đường bộ, đường sắt, cảng hàng không, cảng biển, cảng sông, sân bay, nhà ga, năng lượng mới, năng lượng sạch, công nghiệp tiết kiệm năng lượng, dự án lọc hóa dầu. Thủ tướng Chính phủ quyết định kéo dài thêm thời gian áp dụng thuế suất ưu đãi quy định tại điểm này nhưng thời gian kéo dài thêm không quá mười lăm năm.”. 9. Sửa đổi, bổ sung khoản 3 Điều 2 Luật số 32/2013/QH13 như sau: “3. Doanh nghiệp có dự án đầu tư được hưởng ưu đãi thuế thu nhập doanh nghiệp theo quy định của pháp luật thuế thu nhập doanh nghiệp tại thời điểm cấp phép hoặc cấp giấy chứng nhận đầu tư theo quy định của pháp luật về đầu tư. Trường hợp pháp luật thuế thu nhập doanh nghiệp có thay đổi mà doanh nghiệp đáp ứng điều kiện ưu đãi thuế theo quy định của pháp luật mới được sửa đổi, bổ sung thì doanh nghiệp được quyền lựa chọn hưởng ưu đãi về thuế suất và về thời gian miễn thuế, giảm thuế theo quy định của pháp luật tại thời điểm cấp phép hoặc theo quy định của pháp luật mới được sửa đổi, bổ sung cho thời gian còn lại. T í n h đ ế n h ế t k ỳ tí n h t h u ế n ăm 20 1 5 , t r ư ờ n g h ợ p d o a n h ng hi ệ p có d ự án đ ầ u t ư đ a n g đ ư ợc á p d ụ n g t h u ế s u ấ t ư u đ ãi 20 % q u y đ ị n h t ạ i khoản 3 Điều 1 3 Luật t hu ế th u n h ậ p d o a n h n g h i ệ p s ố 1 4 /2 0 08 / QH 1 2 đ ư ợc s ử a đ ổ i , b ổ s u n g theo Luật số 32/2013/QH13 t h ì k ể t ừ n g ày 0 1 t h á n g 0 1 n ăm 2 01 6 đ ư ợc c h u y ển s a n g á p d ụ n g m ứ c t h u ế s u ấ t 1 7 % c h o th ờ i gi a n c ò n l ạ i.” . Điều 2 Sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13. 1. Sửa đổi, bổ sung khoản 1 Điều 3 như sau: “1. Thu nhập từ kinh doanh, bao gồm: a) Thu nhập từ hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ; b) Thu nhập từ hoạt động hành nghề độc lập của cá nhân có giấy phép hoặc chứng chỉ hành nghề theo quy định của pháp luật. Thu nhập từ kinh doanh quy định tại khoản này không bao gồm thu nhập của cá nhân kinh doanh có doanh thu từ 100 triệu đồng/năm trở xuống.”. 2. Sửa đổi điểm c khoản 6 Điều 3 như sau: “c) Trúng thưởng trong các hình thức cá cược;”. 3. Bổ sung khoản 15 và khoản 16 vào Điều 4 như sau: “15. Thu nhập từ tiền lương, tiền công của thuyền viên là người Việt Nam làm việc cho các hãng tàu nước ngoài hoặc các hãng tàu Việt Nam vận tải quốc tế. 16. Thu nhập của cá nhân là chủ tàu, cá nhân có quyền sử dụng tàu và cá nhân làm việc trên tàu từ hoạt động cung cấp hàng hóa, dịch vụ trực tiếp phục vụ hoạt động khai thác, đánh bắt thủy sản xa bờ.”. 4. Sửa đổi Điều 10 như sau: “ Điều 10. Thuế đối với cá nhân kinh doanh 1. Cá nhân kinh doanh nộp thuế thu nhập cá nhân theo tỷ lệ trên doanh thu đối với từng lĩnh vực, ngành nghề sản xuất, kinh doanh. 2. Doanh thu là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền cung ứng dịch vụ phát sinh trong kỳ tính thuế từ các hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ. Trường hợp cá nhân kinh doanh không xác định được doanh thu thì cơ quan thuế có thẩm quyền ấn định doanh thu theo quy định của pháp luật về quản lý thuế. 3. Thuế suất: a) Phân phối, cung cấp hàng hoá: 0,5%; b) Dịch vụ, xây dựng không bao thầu nguyên vật liệu: 2% . Riêng hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa cấp: 5%; c) Sản xuất, vận tải, dịch vụ có gắn với hàng hoá, xây dựng có bao thầu nguyên vật liệu: 1,5%; d) Hoạt động kinh doanh khác: 1%.” 5. Sửa đổi Điều 13 như sau: “ Điều 13. Thu nhập chịu thuế từ chuyển nhượng vốn 1. Thu nhập chịu thuế từ chuyển nhượng vốn được xác định bằng giá bán trừ giá mua và các khoản chi phí hợp lý liên quan đến việc tạo ra thu nhập từ chuyển nhượng vốn. Đối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần. 2. Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng vốn là thời điểm giao dịch chuyển nhượng vốn hoàn thành theo quy định của pháp luật. Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”. 6. Sửa đổi Điều 14 như sau : “ Điều 14. Thu nhập chịu thuế từ chuyển nhượng bất động sản 1. Thu nhập chịu thuế từ chuyển nhượng bất động sản được xác định là giá chuyển nhượng từng lần. 2. Chính phủ quy định nguyên tắc, phương pháp xác định giá chuyển nhượng bất động sản. 3. Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng bất động sản là thời điểm hợp đồng chuyển nhượng có hiệu lực theo quy định của pháp luật.”. 7. Sửa đổi, bổ sung khoản 2 Điều 23 như sau: “2. Biểu thuế toàn phần được quy định như sau: Thu nhập tính thuế Thuế suất (%) a) Thu nhập từ đầu tư vốn 5 b) Thu nhập từ bản quyền, nhượng quyền thương mại 5 c) Thu nhập từ trúng thưởng 10 d) Thu nhập từ thừa kế, quà tặng 10 đ) Thu nhập từ chuyển nhượng vốn quy định tại khoản 1 Điều 13 của Luật này Thu nhập từ chuyển nhượng chứng khoán quy định tại khoản 1 Điều 13 của Luật này 20 0,1 e) Thu nhập từ chuyển nhượng bất động sản 2 Điều 3 Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13. 1. Bổ sung khoản 3a vào sau khoản 3 Điều 5 như sau : “3a. Phân bón; máy móc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;”. 2. Sửa đổi điểm b khoản 2 Điều 8 như sau: “b) Quặng để sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trồng;”. 3. Bãi bỏ điểm c và điểm k khoản 2 Điều 8 . Điều 4. Sửa đổi, bổ sung một số điều của Luật thuế tài nguyên số 45/2009/QH12 1. Sửa đổi, bổ sung khoản 7 Điều 2 như sau: “7. Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp.”. 2. Sửa đổi khoản 5 Điều 9 như sau: “5. Miễn thuế đối với nước thiên nhiên do hộ gia đình, cá nhân khai thác phục vụ sinh hoạt.”. Điều 5 Sửa đổi, bổ sung một số điều của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13. 1. Sửa đổi, bổ sung các khoản 1, khoản 1a và khoản 6 Điều 31 như sau : “1. Hồ sơ khai thuế đối với loại thuế khai và nộp theo tháng là Tờ khai thuế tháng; 1a. Hồ sơ khai thuế đối với thuế khai và nộp theo quý là Tờ khai thuế quý;”. “6. Chính phủ quy định loại thuế khai theo tháng, khai theo quý, khai theo năm, khai tạm tính theo quý, khai theo từng lần phát sinh nghĩa vụ thuế, khai quyết toán thuế; tiêu chí xác định người nộp thuế để khai thuế theo quý và hồ sơ khai thuế đối với từng trường hợp cụ thể.”. 2. Sửa đổi, bổ sung Điều 43 như sau: “ Điều 43. Đồng tiền xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước Người nộp thuế xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước bằng đồng Việt Nam, trừ trường hợp nộp thuế bằng ngoại tệ theo quy định của Chính phủ. Trường hợp phát sinh doanh thu, chi phí, giá tính thuế bằng ngoại tệ hoặc người nộp thuế có nghĩa vụ phải nộp bằng ngoại tệ nhưng được cơ quan nhà nước có thẩm quyền cho phép nộp thuế bằng đồng Việt Nam thì phải quy đổi ngoại tệ ra đồng Việt Nam theo tỷ giá giao dịch thực tế tại thời điểm phát sinh. Chính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”. 3. Bổ sung khoản 11 vào Điều 7 như sau: “11. Căn cứ tình hình thực tế và điều kiện trang bị công nghệ thông tin, Chính phủ quy định cụ thể việc người nộp thuế không phải nộp các chứng từ trong hồ sơ khai, nộp thuế, hồ sơ hoàn thuế và các hồ sơ thuế khác mà cơ quan quản lý nhà nước đã có.”. 4. Sửa đổi, bổ sung khoản 1 Điều 106 như sau : “1. Người nộp thuế chậm nộp tiền thuế so với thời hạn quy định, thời hạn gia hạn nộp thuế, thời hạn ghi trong thông báo của cơ quan quản lý thuế, thời hạn trong quyết định xử lý của cơ quan quản lý thuế thì phải nộp đủ tiền thuế và tiền chậm nộp theo mức 0,05%/ngày tính trên số tiền thuế chậm nộp . Trường hợp người nộp thuế cung ứng hàng hoá, dịch vụ được thanh toán bằng nguồn vốn ngân sách nhà nước nhưng chưa được thanh toán nên không nộp kịp thời các khoản thuế dẫn đến nợ thuế thì không phải nộp tiền chậm nộp tính trên số tiền thuế còn nợ nhưng không vượt quá số tiền ngân sách nhà nước chưa thanh toán phát sinh trong thời gian ngân sách nhà nước chưa thanh toán.”. Điều 6. Điều khoản thi hành 1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015. 2. Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại: a) Điều 8 và khoản 3 Điều 9 của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 ; b) Khoản 1 Điều 6 của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 ; c) Khoản 3 Điều 7 của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13 ; d) Điều 6 của Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 ; đ) Khoản 3 Điều 9 và Điều 14 của Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11 ; e) Khoản 4 Điều 86 của Luật hải quan số 54/2013/QH13 . 3. Bãi bỏ điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 . 4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 . 5. Chính phủ quy định chi tiết các điều, khoản được giao trong Luật. Luật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ 8 thông qua ngày 26 tháng 11 năm 2014. CHỦ TỊCH QUỐC HỘI Nguyễn Sinh Hùng\nQUỐC HỘI -------- CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc --------------- Luật số: 71/2014/QH13 Hà Nội, ngày 26 tháng 11 năm 2014\nQUỐC HỘI --------\nCỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ---------------\nLuật số: 71/2014/QH13\nHà Nội, ngày 26 tháng 11 năm 2014\nHà Nội, ngày 26 tháng 11 năm 2014\nLUẬT\nLUẬT\nSỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA CÁC LUẬT VỀ THUẾ\nCăn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam ;\nQuốc hội ban hành Luật sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 , Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 , Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13 , Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 , Luật thuế tài nguyên số 45/2009/QH12 , Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 , Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11 , Luật hải quan số 54/2013/QH13 .",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1",
+          "html_id": "dieu_1",
+          "content": "Sửa đổi, bổ sung một số điều của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13.",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1. Sửa đổi khoản 2 Điều 3 như sau:",
+              "html_id": "khoan_1_1",
+              "content": "“2. Thu nhập khác bao gồm: thu nhập từ chuyển nhượng vốn, chuyển nhượng quyền góp vốn; thu nhập từ chuyển nhượng bất động sản, chuyển nhượng dự án đầu tư, chuyển nhượng quyền tham gia dự án đầu tư, chuyển nhượng quyền thăm dò, khai thác, chế biến khoáng sản; thu nhập từ quyền sử dụng tài sản, quyền sở hữu tài sản, kể cả thu nhập từ quyền sở hữu trí tuệ theo quy định của pháp luật; thu nhập từ chuyển nhượng, cho thuê, thanh lý tài sản, trong đó có các loại giấy tờ có giá; thu nhập từ lãi tiền gửi, cho vay vốn, bán ngoại tệ; khoản thu từ nợ khó đòi đã xoá nay đòi được; khoản thu từ nợ phải trả không xác định được chủ; khoản thu nhập từ kinh doanh của những năm trước bị bỏ sót và các khoản thu nhập khác.\nDoanh nghiệp Việt Nam đầu tư ở nước ngoài chuyển phần thu nhập sau khi đã nộp thuế thu nhập doanh nghiệp ở nước ngoài của doanh nghiệp về Việt Nam thì đối với các nước mà Việt Nam đã ký Hiệp định tránh đánh thuế hai lần thì thực hiện theo quy định của Hiệp định; đối với các nước mà Việt Nam chưa ký Hiệp định tránh đánh thuế hai lần thì trường hợp thuế thu nhập doanh nghiệp ở các nước mà doanh nghiệp chuyển về có mức thuế suất thuế thu nhập doanh nghiệp thấp hơn thì thu phần chênh lệch so với số thuế thu nhập doanh nghiệp tính theo Luật thuế thu nhập doanh nghiệp của Việt Nam.”."
+            },
+            {
+              "type": "clause",
+              "title": "2. Sửa đổi, bổ sung khoản 1 Điều 4 như sau:",
+              "html_id": "khoan_2_1",
+              "content": "“ 1 . T h u n h ập t ừ t r ồn g t r ọt , c h ă n n uô i , n u ô i t r ồ n g, chế biến nông sản, t hủ y s ả n , s ản x u ất m uố i c ủ a h ợp t á c x ã ; t h u n h ậ p c ủ a h ợp t á c x ã h o ạt đ ộn g t r on g l ĩn h vự c n ô n g ng hi ệ p , l âm nghi ệ p , n g ư n g hi ệ p , d i êm ngh i ệp ở đ ị a b àn c ó điều k i ện k in h t ế - x ã h ộ i k h ó k h ăn h o ặc ở đ ị a b à n có điều k i ệ n k i n h t ế - x ã hộ i đ ặc b i ệ t k h ó k h ă n ; t h u n h ậ p c ủ a d o a n h n g h i ệ p t ừ t r ồn g t r ọ t , c h ă n nu ôi , n uô i t r ồn g, chế biến nông sản, th ủ y s ản ở đ ị a b à n c ó điều ki ệ n k in h tế - x ã h ộ i đặc bi ệ t k h ó k h ă n ; t h u n h ậ p từ h o ạ t đ ộ n g đ á n h b ắ t h ải s ả n.”.\n1\nT\nh\nn\nh\nt\nt\nồn\nt\nr\nọt\nc\nh\nă\nn\nuô\ni\nn\nu\nô\nt\nr\nồ\nn\nt\nhủ\ns\nn\ns\nx\nu\nm\nuố\nủ\nh\nt\ná\nx\nã\nt\nh\nn\nh\nậ\nc\nủ\nh\nt\ná\nx\nh\no\nđ\nộn\nt\non\nl\nĩn\nvự\nn\nô\nn\nng\nhi\nệ\np\nl\nnghi\nệ\np\nn\ng\nn\ng\nhi\np\nd\ni\nngh\ni\nđ\nị\nb\nc\nđiều\nk\ni\nk\nin\nt\nx\nh\nộ\nk\nh\nó\nk\nh\nh\no\nđ\nị\nb\nà\nđiều\nk\ni\nệ\nk\ni\nn\nt\nx\nhộ\nđ\nb\ni\nệ\nk\nh\nk\nh\nă\nn\nt\nh\nn\nh\nậ\nủ\nd\no\nn\nn\ng\nh\ni\nệ\nt\nt\nồn\nt\nọ\nt\nc\nh\nă\nnu\nôi\nn\nuô\nt\nồn\nth\nủ\ns\nđ\nị\nb\nà\nc\nđiều\nki\nệ\nk\nin\nx\nh\nộ\nbi\nệ\nk\nh\nk\nh\nă\nn\nt\nh\nn\nh\nậ\nh\no\nạ\nđ\nộ\nn\nđ\nn\nắ\nh\ns\nn.”."
+            },
+            {
+              "type": "clause",
+              "title": "3. Sửa đổi, bổ sung điểm a khoản 1 Điều 9 như sau:",
+              "html_id": "khoan_3_1",
+              "content": "“a) Khoản chi thực tế phát sinh liên quan đến hoạt động sản xuất, kinh doanh của doanh nghiệp; khoản chi cho hoạt động giáo dục nghề nghiệp; khoản chi thực hiện nhiệm vụ quốc phòng, an ninh của doanh nghiệp theo quy định của pháp luật;”."
+            },
+            {
+              "type": "clause",
+              "title": "4. Bãi bỏ điểm m khoản 2 Điều 9 .",
+              "html_id": "khoan_4_1_1"
+            },
+            {
+              "type": "clause",
+              "title": "5. Bổ sung điểm đ và điểm e vào khoản 1 Điều 13 như sau:",
+              "html_id": "khoan_5_1",
+              "content": "“đ) Thu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới sản xuất sản phẩm thuộc Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển đáp ứng một trong các tiêu chí sau:\nThu nhập của doanh nghiệp từ thực hiện dự án đầu tư mới\n- Sản phẩm công nghiệp hỗ trợ cho công nghệ cao theo quy định của Luật công nghệ cao ;\n- Sản phẩm công nghiệp hỗ trợ cho sản xuất sản phẩm các ngành: dệt - may; da - giầy; điện tử - tin học; sản xuất lắp ráp ô tô; cơ khí chế tạo mà các sản phẩm này tính đến ngày 01 tháng 01 năm 2015 trong nước chưa sản xuất được hoặc sản xuất được nhưng phải đáp ứng được tiêu chuẩn kỹ thuật của Liên minh Châu Âu (EU) hoặc tương đương.\nChính phủ quy định Danh mục sản phẩm công nghiệp hỗ trợ ưu tiên phát triển quy định tại điểm này.",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "e) T hu nhập của doanh nghiệp từ thực hiện dự án đầu tư trong lĩnh vực sản xuất, trừ dự án sản xuất mặt hàng chịu thuế tiêu thụ đặc biệt và dự án khai thác khoáng sản, có quy mô vốn đầu tư tối thiểu mười hai nghìn tỷ đồng , sử dụng công nghệ phải được thẩm định theo quy định của Luật công nghệ cao, Luật khoa học và công nghệ , thực hiện giải ngân tổng vốn đầu tư đăng ký không quá 5 năm kể từ ngày được phép đầu tư theo quy định của pháp luật về đầu tư. ”.",
+                  "html_id": "tvpllink_wpmetgoqxh_1",
+                  "content": "hu nhập của doanh nghiệp từ thực hiện dự án đầu tư trong lĩnh vực sản xuất, trừ dự án sản xuất mặt hàng chịu thuế\ntiêu thụ đặc biệt\nvà dự án khai thác khoáng sản,\nquy mô vốn đầu tư tối thiểu\nmười hai\nnghìn tỷ đồng\nsử dụng công nghệ phải được thẩm định theo quy định của Luật\ncông nghệ cao, Luật khoa học và công nghệ ,\nthực hiện giải ngân\nkhông quá\nnăm kể từ ngày được phép đầu tư\ntheo quy định của pháp luật về đầu tư."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "6. Sửa đổi, bổ sung điểm d khoản 2 Điều 13 như sau:",
+              "html_id": "khoan_6_1",
+              "content": "“d) Th u n h ậ p c ủ a do a n h n g h i ệ p t ừ : t r ồ ng , c h ăm só c , b ảo v ệ r ừ n g ; nu ô i t r ồn g, chế biến n ôn g , th ủ y s ản ở đ ị a b à n có điều k i ện ki n h t ế - x ã h ộ i k h ó k h ă n ; nuôi trồng lâm sản ở địa bàn có điều kiện kinh tế - xã hội khó khăn; s ản x u ấ t , n h ân v à l ai t ạ o g i ốn g cây t r ồ n g , v ậ t n u ô i ; s ản x u ấ t , k h a i t h ác v à t i n h c h ế m uố i , t rừ s ả n x u ất m u ố i qu y đ ịn h t ại khoản 1 Điều 4 c ủ a Luật n à y ; đ ầ u t ư b ả o q u ản n ôn g s ả n s au t h u h o ạ c h , b ả o qu ả n n ô n g s ả n , t hủ y sản v à t hự c p h ẩ m ;”.\n“d) Th\nn\nh\nậ\nủ\ndo\nn\nn\ng\nh\ni\nệ\nt\nừ\nt\nr\nồ\nng\nh\nsó\nc\nb\nv\nừ\nn\ng\nnu\nô\nt\nồn\nn\nôn\ng\nth\nủ\ns\nđ\nị\nb\nà\nđiều\nk\ni\nki\nn\nt\nx\nh\nộ\nk\nh\nk\nh\nă\nn\nnuôi trồng lâm sản ở địa bàn có điều kiện kinh tế - xã hội khó khăn;\ns\nx\nu\nt\nn\nh\nv\nl\nt\nạ\ng\ni\nốn\nt\nr\nồ\nn\ng\nv\nậ\nn\nu\nô\ni\ns\nx\nu\nấ\nt\nk\nh\na\nt\nh\nv\nt\ni\nn\nc\nh\nm\nuố\ni\nt\ns\nả\nx\nu\nm\nu\nố\nqu\nđ\nịn\nt\nkhoản\nĐiều\nc\nủ\nLuật\nn\ny\nđ\nầ\nt\nb\nả\nq\nu\nn\nôn\nả\ns\nt\nh\nh\no\nc\nh\nb\nả\nqu\nả\nn\nô\nn\ns\nả\nn\nt\nhủ\nv\nt\nhự\nh\nm"
+            },
+            {
+              "type": "clause",
+              "title": "7. Bổ sung khoản 3a vào sau khoản 3 Điều 13 như sau:",
+              "html_id": "khoan_7_1",
+              "content": "“3a . Áp dụng thuế suất 15% đối với: thu nhập của doanh nghiệp trồng trọt, chăn nuôi, chế biến trong lĩnh vực nông nghiệp và thủy sản không thuộc địa bàn có điều kiện kinh tế - xã hội khó khăn hoặc địa bàn có điều kiện kinh tế - xã hội đặc biệt khó khăn.”.\n. Áp dụng thuế suất 15% đối với: thu nhập của"
+            },
+            {
+              "type": "clause",
+              "title": "8. Sửa đổi, bổ sung khoản 5 Điều 13 như sau:",
+              "html_id": "khoan_8_1",
+              "content": "Sửa đổi, bổ sung\nnhư sau:\n“5. Việc kéo dài thời gian áp dụng thuế suất ưu đãi được quy định như sau:\n“5. Việc kéo dài thời gian áp dụng thuế suất ưu đãi được quy định như sau:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Đối với dự án cần đặc biệt thu hút đầu tư có quy mô lớn và công nghệ cao thì thời gian áp dụng thuế suất ưu đãi có thể kéo dài thêm nhưng thời gian kéo dài thêm không quá mười lăm năm;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Đối với dự án quy định tại điểm e khoản 1 Điều này đáp ứng một trong các tiêu chí sau:",
+                  "content": "quy định tại điểm e khoản 1 Điều này đáp ứng một trong các tiêu chí sau:\n- Sản xuất sản phẩm hàng hóa có khả năng cạnh tranh toàn cầu, doanh thu đạt trên 20.000 tỷ đồng/năm chậm nhất sau năm năm kể từ khi có doanh thu từ dự án đầu tư;\n- Sản xuất sản phẩm hàng hóa có khả năng cạnh tranh toàn cầu, doanh thu đạt trên 20.000 tỷ đồng/năm chậm nhất sau năm năm kể từ khi có doanh thu từ dự án đầu tư;\n- Sử dụng thường xuyên trên 6.000 lao động;\n- Sử dụng thường xuyên trên 6.000 lao động;\n- Dự án đầu tư thuộc lĩnh vực hạ tầng kinh tế kỹ thuật, bao gồm: đ ầu tư phát triển nhà máy nước, nhà máy điện, hệ thống cấp thoát nước, cầu, đường bộ, đường sắt, cảng hàng không, cảng biển, cảng sông, sân bay, nhà ga, năng lượng mới, năng lượng sạch, công nghiệp tiết kiệm năng lượng, dự án lọc hóa dầu.\n- Dự án đầu tư thuộc lĩnh vực hạ tầng kinh tế kỹ thuật, bao gồm:\nđ\nầu tư phát triển nhà máy nước, nhà máy điện, hệ thống cấp thoát nước, cầu, đường bộ, đường sắt, cảng hàng không, cảng biển, cảng sông, sân bay, nhà ga, năng lượng mới, năng lượng sạch, công nghiệp tiết kiệm năng lượng, dự án lọc hóa dầu.\nThủ tướng Chính phủ quyết định kéo dài thêm thời gian áp dụng thuế suất ưu đãi quy định tại điểm này nhưng thời gian kéo dài thêm không quá mười lăm năm.”."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "9. Sửa đổi, bổ sung khoản 3 Điều 2 Luật số 32/2013/QH13 như sau:",
+              "html_id": "khoan_9_1",
+              "content": "Sửa đổi, bổ sung\nnhư sau:\n“3. Doanh nghiệp có dự án đầu tư được hưởng ưu đãi thuế thu nhập doanh nghiệp theo quy định của pháp luật thuế thu nhập doanh nghiệp tại thời điểm cấp phép hoặc cấp giấy chứng nhận đầu tư theo quy định của pháp luật về đầu tư. Trường hợp pháp luật thuế thu nhập doanh nghiệp có thay đổi mà doanh nghiệp đáp ứng điều kiện ưu đãi thuế theo quy định của pháp luật mới được sửa đổi, bổ sung thì doanh nghiệp được quyền lựa chọn hưởng ưu đãi về thuế suất và về thời gian miễn thuế, giảm thuế theo quy định của pháp luật tại thời điểm cấp phép hoặc theo quy định của pháp luật mới được sửa đổi, bổ sung cho thời gian còn lại.\n“3. Doanh nghiệp có dự án đầu tư được hưởng ưu đãi thuế thu nhập doanh nghiệp theo quy định của pháp luật thuế thu nhập doanh nghiệp tại thời điểm cấp phép hoặc cấp giấy chứng nhận đầu tư theo quy định của pháp luật về đầu tư. Trường hợp pháp luật thuế thu nhập doanh nghiệp có thay đổi mà doanh nghiệp đáp ứng điều kiện ưu đãi thuế theo quy định của pháp luật mới được sửa đổi, bổ sung thì doanh nghiệp được quyền lựa chọn hưởng ưu đãi về thuế suất và về thời gian miễn thuế, giảm thuế theo quy định của pháp luật tại thời điểm cấp phép hoặc theo quy định của pháp luật mới được sửa đổi, bổ sung cho thời gian còn lại.\nT í n h đ ế n h ế t k ỳ tí n h t h u ế n ăm 20 1 5 , t r ư ờ n g h ợ p d o a n h ng hi ệ p có d ự án đ ầ u t ư đ a n g đ ư ợc á p d ụ n g t h u ế s u ấ t ư u đ ãi 20 % q u y đ ị n h t ạ i khoản 3 Điều 1 3 Luật t hu ế th u n h ậ p d o a n h n g h i ệ p s ố 1 4 /2 0 08 / QH 1 2 đ ư ợc s ử a đ ổ i , b ổ s u n g theo Luật số 32/2013/QH13 t h ì k ể t ừ n g ày 0 1 t h á n g 0 1 n ăm 2 01 6 đ ư ợc c h u y ển s a n g á p d ụ n g m ứ c t h u ế s u ấ t 1 7 % c h o th ờ i gi a n c ò n l ạ i.” .\nT\ní\nn\nh đ ế n h ế t k ỳ tí n h t h u ế n ăm 20 1 5 , t r ư ờ n g h ợ p d o a n h ng hi ệ p có d ự án đ ầ u t ư đ a n g đ ư ợc á p d ụ n g t h u ế s u ấ t ư u đ ãi 20 % q u y đ ị n h t ạ i khoản 3 Điều 1 3 Luật t hu ế th u n h ậ p d o a n h n g h i ệ p s ố 1 4 /2 0 08 / QH 1 2 đ ư ợc s ử a đ ổ i , b ổ s u n g theo Luật số 32/2013/QH13 t h ì k ể t ừ n g ày 0 1 t h á n g 0 1 n ăm 2 01 6 đ ư ợc c h u y ển s a n g á p d ụ n g m ứ c t h u ế s u ấ t 1 7 % c h o th ờ i gi a n c ò n l ạ i.” .\nđ\nế\nh\nế\nk\ntí\nn\nt\nh\nu\nn\n20\n1\n5\nt\nư\nờ\nn\nh\nợ\nd\no\nn\nng\nhi\nệ\nd\nđ\nầ\nt\nđ\na\nn\nđ\nư\ná\nd\nụ\nn\nt\nh\nu\ns\nu\nấ\nư\nđ\n20\nq\nu\nđ\nị\nn\nt\nạ\nkhoản\nĐiều\n1\nLuật\nt\nhu\nth\nn\nh\nậ\nd\no\na\nn\nn\ng\nh\ni\nệ\ns\n1\n4\n/2\n0\n08\n/\nQH\n1\nđ\nư\ns\nử\nđ\nổ\ni\nb\ns\nu\nn\ntheo\nLuật\nt\nh\nk\nt\nn\ng\n0\nt\nh\nn\n0\nn\n2\n01\nđ\nư\nh\nu\ny\ns\nn\ná\nd\nụ\nn\nm\nứ\nh\nu\ns\nu\nấ\n1\n7\nh\nth\nờ\ngi\na\nc\nò\nl\nạ\ni.”"
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 2",
+          "html_id": "dieu_2",
+          "content": "Sửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.\nSửa đổi, bổ sung một số điều của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13.",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1. Sửa đổi, bổ sung khoản 1 Điều 3 như sau:",
+              "html_id": "khoan_1_2",
+              "content": "Sửa đổi, bổ sung\nnhư sau:\n“1. Thu nhập từ kinh doanh, bao gồm:\n“1. Thu nhập từ kinh doanh, bao gồm:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Thu nhập từ hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ;"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Thu nhập từ hoạt động hành nghề độc lập của cá nhân có giấy phép hoặc chứng chỉ hành nghề theo quy định của pháp luật.",
+                  "content": "Thu nhập từ kinh doanh quy định tại khoản này không bao gồm thu nhập của cá nhân kinh doanh có doanh thu từ 100 triệu đồng/năm trở xuống.”.\nThu nhập từ kinh doanh quy định tại khoản này không bao gồm thu nhập của cá nhân kinh doanh có doanh thu từ 100 triệu đồng/năm trở xuống.”."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Sửa đổi điểm c khoản 6 Điều 3 như sau:\nSửa đổi điểm c khoản 6 Điều 3 như sau:\n“c) Trúng thưởng trong các hình thức cá cược;”.\n“c) Trúng thưởng trong các hình thức cá cược;”."
+            },
+            {
+              "type": "clause",
+              "title": "3. Bổ sung khoản 15 và khoản 16 vào Điều 4 như sau:",
+              "html_id": "khoan_3",
+              "content": "Bổ sung khoản 15 và khoản 16 vào"
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 4 như sau:",
+          "html_id": "dc_13",
+          "content": "“15. Thu nhập từ tiền lương, tiền công của thuyền viên là người Việt Nam làm việc cho các hãng tàu nước ngoài hoặc các hãng tàu Việt Nam vận tải quốc tế.\n“15. Thu nhập từ tiền lương, tiền công của thuyền viên là người Việt Nam làm việc cho các hãng tàu nước ngoài hoặc các hãng tàu Việt Nam vận tải quốc tế.",
+          "children": [
+            {
+              "type": "clause",
+              "title": "16",
+              "content": "Thu nhập của cá nhân là chủ tàu, cá nhân có quyền sử dụng tàu và cá nhân làm việc trên tàu từ hoạt động cung cấp hàng hóa, dịch vụ trực tiếp phục vụ hoạt động khai thác, đánh bắt thủy sản xa bờ.”.\nThu nhập của cá nhân là chủ tàu, cá nhân có quyền sử dụng tàu và cá nhân làm việc trên tàu từ hoạt động cung cấp hàng hóa, dịch vụ trực tiếp phục vụ hoạt động khai thác, đánh bắt thủy sản xa bờ.”."
+            },
+            {
+              "type": "clause",
+              "title": "4. Sửa đổi Điều 10 như sau:",
+              "html_id": "khoan_4_2",
+              "content": "Sửa đổi\nnhư sau:"
+            },
+            {
+              "type": "clause",
+              "title": "“ Điều 10. Thuế đối với cá nhân kinh doanh",
+              "html_id": "khoan_4_1",
+              "content": "“ Điều 10. Thuế đối với cá nhân kinh doanh"
+            },
+            {
+              "type": "clause",
+              "title": "1. Cá nhân kinh doanh nộp thuế thu nhập cá nhân theo tỷ lệ trên doanh thu đối với từng lĩnh vực, ngành nghề sản xuất, kinh doanh.",
+              "html_id": "khoan_1",
+              "content": "Cá nhân kinh doanh nộp thuế thu nhập cá nhân theo tỷ lệ trên doanh thu đối với từng lĩnh vực, ngành nghề sản xuất, kinh doanh."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Doanh thu là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền cung ứng dịch vụ phát sinh trong kỳ tính thuế từ các hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ.\nDoanh thu là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền cung ứng dịch vụ phát sinh trong kỳ tính thuế từ các hoạt động sản xuất, kinh doanh hàng hoá, dịch vụ.\nTrường hợp cá nhân kinh doanh không xác định được doanh thu thì cơ quan thuế có thẩm quyền ấn định doanh thu theo quy định của pháp luật về quản lý thuế.\nTrường hợp cá nhân kinh doanh không xác định được doanh thu thì cơ quan thuế có thẩm quyền ấn định doanh thu theo quy định của pháp luật về quản lý thuế."
+            },
+            {
+              "type": "clause",
+              "title": "3. Thuế suất:",
+              "html_id": "khoan_2",
+              "content": "Thuế suất:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Phân phối, cung cấp hàng hoá: 0,5%; b) Dịch vụ, xây dựng không bao thầu nguyên vật liệu: 2% . Riêng hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa cấp: 5%; c) Sản xuất, vận tải, dịch vụ có gắn với hàng hoá, xây dựng có bao thầu nguyên vật liệu: 1,5%; d) Hoạt động kinh doanh khác: 1%.”",
+                  "html_id": "cumtu_1"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Dịch vụ, xây dựng không bao thầu nguyên vật liệu: 2% .",
+                  "content": "Riêng hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa cấp: 5%;\nRiêng hoạt động cho thuê tài sản, đại lý bảo hiểm, đại lý xổ số, đại lý bán hàng đa cấp: 5%;"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Sản xuất, vận tải, dịch vụ có gắn với hàng hoá, xây dựng có bao thầu nguyên vật liệu: 1,5%;"
+                },
+                {
+                  "type": "point",
+                  "title": "d) Hoạt động kinh doanh khác: 1%.”"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "5. Sửa đổi Điều 13 như sau:",
+              "html_id": "khoan_5_2",
+              "content": "Sửa đổi\nnhư sau:\n“ Điều 13. Thu nhập chịu thuế từ chuyển nhượng vốn\n“ Điều 13. Thu nhập chịu thuế từ chuyển nhượng vốn"
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Thu nhập chịu thuế từ chuyển nhượng vốn được xác định bằng giá bán trừ giá mua và các khoản chi phí hợp lý liên quan đến việc tạo ra thu nhập từ chuyển nhượng vốn.\nThu nhập chịu thuế từ chuyển nhượng vốn được xác định bằng giá bán trừ giá mua và các khoản chi phí hợp lý liên quan đến việc tạo ra thu nhập từ chuyển nhượng vốn.\nĐối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần.\nĐối với hoạt động chuyển nhượng chứng khoán, thu nhập chịu thuế được xác định là giá chuyển nhượng từng lần."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng vốn là thời điểm giao dịch chuyển nhượng vốn hoàn thành theo quy định của pháp luật.\nThời điểm xác định thu nhập chịu thuế từ chuyển nhượng vốn là thời điểm giao dịch chuyển nhượng vốn hoàn thành theo quy định của pháp luật.\nChính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”.\nChính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”."
+            },
+            {
+              "type": "clause",
+              "title": "6. Sửa đổi Điều 14 như sau :",
+              "html_id": "khoan_6_2",
+              "content": "Sửa đổi\nnhư sau :\n“ Điều 14. Thu nhập chịu thuế từ chuyển nhượng bất động sản\n“ Điều 14. Thu nhập chịu thuế từ chuyển nhượng bất động sản"
+            },
+            {
+              "type": "clause",
+              "title": "1. Thu nhập chịu thuế từ chuyển nhượng bất động sản được xác định là giá chuyển nhượng từng lần.",
+              "html_id": "khoan_1_14",
+              "content": "Thu nhập chịu thuế từ chuyển nhượng bất động sản được xác định là giá chuyển nhượng từng lần."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Chính phủ quy định nguyên tắc, phương pháp xác định giá chuyển nhượng bất động sản.\nChính phủ quy định nguyên tắc, phương pháp xác định giá chuyển nhượng bất động sản."
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Thời điểm xác định thu nhập chịu thuế từ chuyển nhượng bất động sản là thời điểm hợp đồng chuyển nhượng có hiệu lực theo quy định của pháp luật.”.\nThời điểm xác định thu nhập chịu thuế từ chuyển nhượng bất động sản là thời điểm hợp đồng chuyển nhượng có hiệu lực theo quy định của pháp luật.”."
+            },
+            {
+              "type": "clause",
+              "title": "7. Sửa đổi, bổ sung khoản 2 Điều 23 như sau:",
+              "html_id": "khoan_7_2",
+              "content": "Sửa đổi, bổ sung\nnhư sau:\n“2. Biểu thuế toàn phần được quy định như sau:\n“2. Biểu thuế toàn phần được quy định như sau:"
+            },
+            {
+              "type": "clause",
+              "title": "Thu nhập tính thuế Thuế suất (%) a) Thu nhập từ đầu tư vốn 5 b) Thu nhập từ bản quyền, nhượng quyền thương mại 5 c) Thu nhập từ trúng thưởng 10 d) Thu nhập từ thừa kế, quà tặng 10 đ) Thu nhập từ chuyển nhượng vốn quy định tại khoản 1 Điều 13 của Luật này Thu nhập từ chuyển nhượng chứng khoán quy định tại khoản 1 Điều 13 của Luật này 20 0,1 e) Thu nhập từ chuyển nhượng bất động sản 2",
+              "html_id": "khoan_5",
+              "content": "Thu nhập tính thuế\nThu nhập tính thuế\nThuế suất (%)\nThuế suất (%)",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Thu nhập từ đầu tư vốn",
+                  "content": "5\n5"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Thu nhập từ bản quyền, nhượng quyền thương mại",
+                  "content": "5\n5"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Thu nhập từ trúng thưởng",
+                  "content": "10\n10"
+                },
+                {
+                  "type": "point",
+                  "title": "d) Thu nhập từ thừa kế, quà tặng",
+                  "content": "10\n10"
+                },
+                {
+                  "type": "point",
+                  "title": "đ) Thu nhập từ chuyển nhượng vốn quy định tại khoản 1 Điều 13 của Luật này"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "Thu nhập từ chuyển nhượng chứng khoán quy định tại khoản 1 Điều 13 của Luật này",
+              "html_id": "khoan_5",
+              "content": "Thu nhập từ chuyển nhượng chứng khoán quy định tại khoản 1 Điều 13 của Luật này\n20\n20\n0,1\n0,1"
+            },
+            {
+              "type": "clause",
+              "title": "e) Thu nhập từ chuyển nhượng bất động sản",
+              "html_id": "khoan_4",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "e) Thu nhập từ chuyển nhượng bất động sản",
+                  "content": "2\n2"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 3",
+          "html_id": "dieu_3",
+          "content": "Sửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13.\nSửa đổi, bổ sung một số điều của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13.",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1. Bổ sung khoản 3a vào sau khoản 3 Điều 5 như sau :",
+              "html_id": "khoan_6",
+              "content": "Bổ sung khoản 3a vào sau\nnhư sau\n:\n“3a. Phân bón; máy móc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;”.\n“3a. Phân bón; máy móc, thiết bị chuyên dùng phục vụ cho sản xuất nông nghiệp; tàu đánh bắt xa bờ; thức ăn gia súc, gia cầm và thức ăn cho vật nuôi khác;”."
+            },
+            {
+              "type": "clause",
+              "title": "2. Sửa đổi điểm b khoản 2 Điều 8 như sau:",
+              "html_id": "khoan_2_3",
+              "content": "Sửa đổi\nnhư sau:\n“b) Quặng để sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trồng;”.\n“b) Quặng để sản xuất phân bón; thuốc phòng trừ sâu bệnh và chất kích thích tăng trưởng vật nuôi, cây trồng;”."
+            },
+            {
+              "type": "clause",
+              "title": "3. Bãi bỏ điểm c và điểm k khoản 2 Điều 8 .",
+              "html_id": "khoan_3_3",
+              "content": "điểm c và điểm k khoản 2 Điều 8\n."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 4. Sửa đổi, bổ sung một số điều của Luật thuế tài nguyên số 45/2009/QH12",
+          "html_id": "dieu_4",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1. Sửa đổi, bổ sung khoản 7 Điều 2 như sau:",
+              "html_id": "khoan_7",
+              "content": "Sửa đổi, bổ sung\nnhư sau:\n“7. Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp.”.\n“7. Nước thiên nhiên, bao gồm nước mặt và nước dưới đất, trừ nước thiên nhiên dùng cho nông nghiệp, lâm nghiệp, ngư nghiệp, diêm nghiệp.”."
+            },
+            {
+              "type": "clause",
+              "title": "2. Sửa đổi khoản 5 Điều 9 như sau:",
+              "html_id": "khoan_2_4",
+              "content": "Sửa đổi\nkhoản 5 Điều 9 như sau:\n“5. Miễn thuế đối với nước thiên nhiên do hộ gia đình, cá nhân khai thác phục vụ sinh hoạt.”.\n“5. Miễn thuế đối với nước thiên nhiên do hộ gia đình, cá nhân khai thác phục vụ sinh hoạt.”."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 5",
+          "html_id": "dieu_5",
+          "content": "Sửa đổi, bổ sung một số điều của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13.\nSửa đổi, bổ sung một số điều của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13.",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1. Sửa đổi, bổ sung các khoản 1, khoản 1a và khoản 6 Điều 31 như sau :",
+              "html_id": "khoan_9",
+              "content": "Sửa đổi, bổ sung các\n“1. Hồ sơ khai thuế đối với loại thuế khai và nộp theo tháng là Tờ khai thuế tháng;\n1a. Hồ sơ khai thuế đối với thuế khai và nộp theo quý là Tờ khai thuế quý;”."
+            },
+            {
+              "type": "clause",
+              "title": "“6. Chính phủ quy định loại thuế khai theo tháng, khai theo quý, khai theo năm, khai tạm tính theo quý, khai theo từng lần phát sinh nghĩa vụ thuế, khai quyết toán thuế; tiêu chí xác định người nộp thuế để khai thuế theo quý và hồ sơ khai thuế đối với từng trường hợp cụ thể.”.",
+              "html_id": "khoan_8"
+            },
+            {
+              "type": "clause",
+              "title": "2. Sửa đổi, bổ sung Điều 43 như sau:",
+              "html_id": "khoan_2_5",
+              "content": "“ Điều 43. Đồng tiền xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước\nNgười nộp thuế xác định doanh thu, chi phí, giá tính thuế và các khoản thuế nộp ngân sách nhà nước bằng đồng Việt Nam, trừ trường hợp nộp thuế bằng ngoại tệ theo quy định của Chính phủ. Trường hợp phát sinh doanh thu, chi phí, giá tính thuế bằng ngoại tệ hoặc người nộp thuế có nghĩa vụ phải nộp bằng ngoại tệ nhưng được cơ quan nhà nước có thẩm quyền cho phép nộp thuế bằng đồng Việt Nam thì phải quy đổi ngoại tệ ra đồng Việt Nam theo tỷ giá giao dịch thực tế tại thời điểm phát sinh.\nChính phủ quy định chi tiết và hướng dẫn thi hành Điều này.”."
+            },
+            {
+              "type": "clause",
+              "title": "3. Bổ sung khoản 11 vào Điều 7 như sau:",
+              "html_id": "khoan_3_5",
+              "content": "“11. Căn cứ tình hình thực tế và điều kiện trang bị công nghệ thông tin, Chính phủ quy định cụ thể việc người nộp thuế không phải nộp các chứng từ trong hồ sơ khai, nộp thuế, hồ sơ hoàn thuế và các hồ sơ thuế khác mà cơ quan quản lý nhà nước đã có.”."
+            },
+            {
+              "type": "clause",
+              "title": "4. Sửa đổi, bổ sung khoản 1 Điều 106 như sau :",
+              "html_id": "khoan_4_5",
+              "content": "như sau\n:\n“1. Người nộp thuế chậm nộp tiền thuế so với thời hạn quy định, thời hạn gia hạn nộp thuế, thời hạn ghi trong thông báo của cơ quan quản lý thuế, thời hạn trong quyết định xử lý của cơ quan quản lý thuế thì phải nộp đủ tiền thuế và tiền chậm nộp theo mức 0,05%/ngày tính trên số tiền thuế chậm nộp .\n“1. Người nộp thuế chậm nộp tiền thuế so với thời hạn quy định, thời hạn gia hạn nộp thuế, thời hạn ghi trong thông báo của cơ quan quản lý thuế, thời hạn trong quyết định xử lý của cơ quan quản lý thuế thì phải nộp đủ tiền thuế và tiền chậm nộp theo mức 0,05%/ngày tính trên số tiền thuế chậm nộp .\nTrường hợp người nộp thuế cung ứng hàng hoá, dịch vụ được thanh toán bằng nguồn vốn ngân sách nhà nước nhưng chưa được thanh toán nên không nộp kịp thời các khoản thuế dẫn đến nợ thuế thì không phải nộp tiền chậm nộp tính trên số tiền thuế còn nợ nhưng không vượt quá số tiền ngân sách nhà nước chưa thanh toán phát sinh trong thời gian ngân sách nhà nước chưa thanh toán.”.\nTrường hợp người nộp thuế cung ứng hàng hoá, dịch vụ được thanh toán bằng nguồn vốn ngân sách nhà nước nhưng chưa được thanh toán nên không nộp kịp thời các khoản thuế dẫn đến nợ thuế thì không phải nộp tiền chậm nộp tính trên số tiền thuế còn nợ nhưng không vượt quá số tiền ngân sách nhà nước chưa thanh toán phát sinh trong thời gian ngân sách nhà nước chưa thanh toán.”."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 6. Điều khoản thi hành",
+          "html_id": "dieu_6",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015.\nLuật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2015."
+            },
+            {
+              "type": "clause",
+              "title": "2. Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại:",
+              "html_id": "khoan_2_6",
+              "content": "Bãi bỏ các nội dung quy định về tỷ giá khi xác định doanh thu, chi phí, giá tính thuế, thu nhập tính thuế, thu nhập chịu thuế và thuế nộp ngân sách nhà nước tại:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Điều 8 và khoản 3 Điều 9 của Luật thuế thu nhập doanh nghiệp số 14/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 32/2013/QH13 ;",
+                  "html_id": "dc_27"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Khoản 1 Điều 6 của Luật thuế thu nhập cá nhân số 04/2007/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 ;",
+                  "html_id": "dc_28",
+                  "content": "b)\n;"
+                },
+                {
+                  "type": "point",
+                  "title": "c) Khoản 3 Điều 7 của Luật thuế giá trị gia tăng số 13/2008/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 31/2013/QH13 ;",
+                  "html_id": "dc_29",
+                  "content": "c)\n;"
+                },
+                {
+                  "type": "point",
+                  "title": "d) Điều 6 của Luật thuế tiêu thụ đặc biệt số 27/2008/QH12 ;",
+                  "html_id": "dc_30"
+                },
+                {
+                  "type": "point",
+                  "title": "đ) Khoản 3 Điều 9 và Điều 14 của Luật thuế xuất khẩu, thuế nhập khẩu số 45/2005/QH11 ;",
+                  "html_id": "dc_31"
+                },
+                {
+                  "type": "point",
+                  "title": "e) Khoản 4 Điều 86 của Luật hải quan số 54/2013/QH13 .",
+                  "html_id": "dc_33"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "3. Bãi bỏ điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 .",
+              "html_id": "khoan_3_6",
+              "content": "điểm c khoản 1 Điều 49 của Luật quản lý thuế số 78/2006/QH11 đã được sửa đổi, bổ sung một số điều theo Luật số 21/2012/QH13 ."
+            },
+            {
+              "type": "clause",
+              "title": "4. Bãi bỏ các quy định liên quan đến việc xác định thuế đối với cá nhân kinh doanh tại khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 .",
+              "html_id": "khoan_4_36",
+              "content": "khoản 1 Điều 19, khoản 1 Điều 20 và khoản 1 Điều 21của Luật thuế thu nhập cá nhân số 04/2007/QH12 đã được sửa đổi, bổ sung một số điều theo Luật số 26/2012/QH13 ."
+            },
+            {
+              "type": "clause",
+              "title": "5",
+              "content": "Chính phủ quy định chi tiết các điều, khoản được giao trong Luật.\nChính phủ quy định chi tiết các điều, khoản được giao trong Luật.\nLuật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ 8 thông qua ngày 26 tháng 11 năm 2014.\nLuật này đã được Quốc hội nước Cộng hoà xã hội chủ nghĩa Việt Nam khoá XIII, kỳ họp thứ 8 thông qua ngày 26 tháng 11 năm 2014."
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": [
+        "Thủ tướng Chính phủ quyết định kéo dài thêm",
+        "CHỦ TỊCH QUỐC HỘI Nguyễn Sinh Hùng",
+        "CHỦ TỊCH QUỐC HỘI Nguyễn Sinh Hùng",
+        "CHỦ TỊCH QUỐC HỘI",
+        "Nguyễn Sinh Hùng"
+      ]
+    },
+    "attachments": []
+  }
+}

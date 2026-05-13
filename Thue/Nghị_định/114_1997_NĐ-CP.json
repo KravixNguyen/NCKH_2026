@@ -1,0 +1,94 @@
+{
+  "document_info": {
+    "title": "Nghị định 114/1997/NĐ-CP sửa đổi Nghị định 57/CP Hướng dẫn Luật thuế lợi tức và Luật thuế lợi tức sửa đổi",
+    "so_hieu": "114/1997/NĐ-CP",
+    "loai_van_ban": "Nghị định",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Nghi-dinh-114-1997-ND-CP-Luat-thue-loi-tuc-de-sua-doi-Nghi-dinh-57-CP-ngay-28-8-1993-41143.aspx",
+    "ngay_ban_hanh": "16/12/1997",
+    "noi_ban_hanh": "Chính phủ",
+    "tinh_trang": "Còn hiệu lực",
+    "ngay_hieu_luc": "01/01/1998",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "16/12/1997",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "114/1997/NĐ-CP",
+        "source_item_id": 8183,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=8183",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "01/01/1998",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "114/1997/NĐ-CP",
+        "source_item_id": 8183,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=8183",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 8183,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=8183",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=8183"
+    ],
+    "enriched_at": "2026-02-08T17:27:34.890860"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Nghị định 114/1997/NĐ-CP sửa đổi Nghị định 57/CP Hướng dẫn Luật thuế lợi tức và Luật thuế lợi tức sửa đổi",
+      "content": "CHÍNH PHỦ ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 114/1997/NĐ-CP Hà Nội, ngày 16 tháng 12 năm 1997 NGHỊ ĐỊNH CỦA CHÍNH PHỦ SỐ 114/1997/NĐ-CP NGÀY 16 THÁNG 12 NĂM 1997 SỬA ĐỔI NGHỊ ĐỊNH SỐ 57/CP NGÀY 28 THÁNG 8 NĂM 1993 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT THI HÀNH LUẬT THUẾ LỢI TỨC VÀ LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ LỢI TỨC CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992; Căn cứ Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá VIII thông qua ngày 30 tháng 6 năm 1990; Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 6 tháng 7 năm 1993; Theo đề nghị của Bộ trưởng Bộ Tài chính, NGHỊ ĐỊNH Điều 1. Sửa đổi một số Điều của Nghị định số 57/CP ngày 28 tháng 8 năm 1993 của Chính phủ quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi bổ sung một số điều của Luật thuế lợi tức như sau: 1. Điều 2 được sửa đổi như sau: \"Điều 2 - Doanh thu để tính lợi tức chịu thuế là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền dịch vụ và các khoản doanh thu khác chưa trừ một khoản phí tổn nào của cơ sở kinh doanh trong kỳ tính thuế\". 2. Điểm g, khoản 5, Điều 4 được sửa đổi như sau: \"g) Các khoản thuế được trừ bao gồm thuế xuất khẩu, thuế nhập khẩu, thuế doanh thu, thuế tiêu thụ đặc biệt và các khoản thuế hoặc lệ phí phải nộp có liên quan trực tiếp đến hoạt động kinh doanh như thuế nhà đất, thuế tài nguyên, lệ phí trước bạ, lệ phí giao thông v.v...\". 3. Khoản a Điều 5 được sửa đổi như sau: \"a) Cơ sở kinh doanh (trừ hộ kinh doanh nhỏ, hộ buôn chuyến) nộp thuế lợi tức theo thuế suất ổn định trên lợi tức chịu thuế cả năm đối với từng nhóm ngành nghề như sau: - Thuế suất 25% đối với các ngành sản xuất điện năng; các ngành khai thác: mỏ, khoáng sản, lâm sản, thuỷ sản, nước phục vụ sản xuất và sinh hoạt; luyện kim; cơ khí chế tạo: máy móc, thiết bị, phương tiện vận tải và vật truyền dẫn; sản xuất hoá chất cơ bản; sản xuất phân bón, sản xuất thuốc trừ sâu; sản xuất vật liệu xây dựng; vận tải kể cả bốc xếp tại các cảng; vận chuyển rác; xây dựng kể cả khảo sát thiết kế; thuỷ nông; xuất bản báo; sản xuất các sản phẩm nông nghiệp của nông trường trạm trại kể cả chế biến mủ, cao su; hoạt động dạy học, dạy nghề; lãi trái phiếu Kho bạc; xây dựng cơ sở hạ tầng để cho thuê trong khu công nghiệp, khu chế xuất và khu công nghệ cao. Thuế suất 35% đối với các ngành công nghiệp sản xuất hàng tiêu dùng; công nghiệp thực phẩm; chế biến lương thực và sản xuất khác. Thuế suất 45% đối với thương nghiệp, ăn uống và dịch vụ các loại. Cơ sở kinh doanh nhiều ngành nghề chịu thuế suất khác nhau phải hạch toán riêng lợi tức chịu thuế theo từng ngành nghề và nộp thuế lợi tức theo thuế suất đối với từng ngành nghề. Nếu cơ sở không hạch toán riêng được lợi tức chịu thuế của từng ngành nghề thì áp dụng thuế suất thuế lợi tức cao nhất đối với ngành nghề có kinh doanh, tính trên tổng số lợi tức chịu thuế của toàn bộ cơ sở\". 4. Khoản b Điều 6 được sửa đổi như sau: \"b) Tổ chức kinh tế ngoài quốc doanh như Công ty cổ phần, Công ty trách nhiệm hữu hạn, kinh tế tập thể có huy động vốn góp của cá nhân, của tổ chức phải nộp thuế lợi tức và thuế lợi tức bổ sung (nếu có). Thuế lợi tức bổ sung được xác định trên cơ sở thuế suất và lợi tức chịu thuế lợi tức bổ sung. Lợi tức chịu thuế bổ sung là lợi tức còn lại sau khi nộp thuế lợi tức theo mức thuế suất ổn định trừ (-) quỹ đầu tư\". Điều 2. Nghị định này có hiệu lực thi hành đối với việc quyết toán thuế lợi tức từ năm 1997. Những quy định trước đây trái với Nghị định này đều bãi bỏ. Điều 3. Bộ Tài chính hướng dẫn thi hành Nghị định này. Nguyễn Tấn Dũng (Đã ký)\nCHÍNH PHỦ ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 114/1997/NĐ-CP Hà Nội, ngày 16 tháng 12 năm 1997 NGHỊ ĐỊNH CỦA CHÍNH PHỦ SỐ 114/1997/NĐ-CP NGÀY 16 THÁNG 12 NĂM 1997 SỬA ĐỔI NGHỊ ĐỊNH SỐ 57/CP NGÀY 28 THÁNG 8 NĂM 1993 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT THI HÀNH LUẬT THUẾ LỢI TỨC VÀ LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ LỢI TỨC CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992; Căn cứ Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá VIII thông qua ngày 30 tháng 6 năm 1990; Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 6 tháng 7 năm 1993; Theo đề nghị của Bộ trưởng Bộ Tài chính, NGHỊ ĐỊNH Điều 1. Sửa đổi một số Điều của Nghị định số 57/CP ngày 28 tháng 8 năm 1993 của Chính phủ quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi bổ sung một số điều của Luật thuế lợi tức như sau: 1. Điều 2 được sửa đổi như sau: \"Điều 2 - Doanh thu để tính lợi tức chịu thuế là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền dịch vụ và các khoản doanh thu khác chưa trừ một khoản phí tổn nào của cơ sở kinh doanh trong kỳ tính thuế\". 2. Điểm g, khoản 5, Điều 4 được sửa đổi như sau: \"g) Các khoản thuế được trừ bao gồm thuế xuất khẩu, thuế nhập khẩu, thuế doanh thu, thuế tiêu thụ đặc biệt và các khoản thuế hoặc lệ phí phải nộp có liên quan trực tiếp đến hoạt động kinh doanh như thuế nhà đất, thuế tài nguyên, lệ phí trước bạ, lệ phí giao thông v.v...\". 3. Khoản a Điều 5 được sửa đổi như sau: \"a) Cơ sở kinh doanh (trừ hộ kinh doanh nhỏ, hộ buôn chuyến) nộp thuế lợi tức theo thuế suất ổn định trên lợi tức chịu thuế cả năm đối với từng nhóm ngành nghề như sau: - Thuế suất 25% đối với các ngành sản xuất điện năng; các ngành khai thác: mỏ, khoáng sản, lâm sản, thuỷ sản, nước phục vụ sản xuất và sinh hoạt; luyện kim; cơ khí chế tạo: máy móc, thiết bị, phương tiện vận tải và vật truyền dẫn; sản xuất hoá chất cơ bản; sản xuất phân bón, sản xuất thuốc trừ sâu; sản xuất vật liệu xây dựng; vận tải kể cả bốc xếp tại các cảng; vận chuyển rác; xây dựng kể cả khảo sát thiết kế; thuỷ nông; xuất bản báo; sản xuất các sản phẩm nông nghiệp của nông trường trạm trại kể cả chế biến mủ, cao su; hoạt động dạy học, dạy nghề; lãi trái phiếu Kho bạc; xây dựng cơ sở hạ tầng để cho thuê trong khu công nghiệp, khu chế xuất và khu công nghệ cao. Thuế suất 35% đối với các ngành công nghiệp sản xuất hàng tiêu dùng; công nghiệp thực phẩm; chế biến lương thực và sản xuất khác. Thuế suất 45% đối với thương nghiệp, ăn uống và dịch vụ các loại. Cơ sở kinh doanh nhiều ngành nghề chịu thuế suất khác nhau phải hạch toán riêng lợi tức chịu thuế theo từng ngành nghề và nộp thuế lợi tức theo thuế suất đối với từng ngành nghề. Nếu cơ sở không hạch toán riêng được lợi tức chịu thuế của từng ngành nghề thì áp dụng thuế suất thuế lợi tức cao nhất đối với ngành nghề có kinh doanh, tính trên tổng số lợi tức chịu thuế của toàn bộ cơ sở\". 4. Khoản b Điều 6 được sửa đổi như sau: \"b) Tổ chức kinh tế ngoài quốc doanh như Công ty cổ phần, Công ty trách nhiệm hữu hạn, kinh tế tập thể có huy động vốn góp của cá nhân, của tổ chức phải nộp thuế lợi tức và thuế lợi tức bổ sung (nếu có). Thuế lợi tức bổ sung được xác định trên cơ sở thuế suất và lợi tức chịu thuế lợi tức bổ sung. Lợi tức chịu thuế bổ sung là lợi tức còn lại sau khi nộp thuế lợi tức theo mức thuế suất ổn định trừ (-) quỹ đầu tư\". Điều 2. Nghị định này có hiệu lực thi hành đối với việc quyết toán thuế lợi tức từ năm 1997. Những quy định trước đây trái với Nghị định này đều bãi bỏ. Điều 3. Bộ Tài chính hướng dẫn thi hành Nghị định này. Nguyễn Tấn Dũng (Đã ký)\nCHÍNH PHỦ ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 114/1997/NĐ-CP Hà Nội, ngày 16 tháng 12 năm 1997 NGHỊ ĐỊNH CỦA CHÍNH PHỦ SỐ 114/1997/NĐ-CP NGÀY 16 THÁNG 12 NĂM 1997 SỬA ĐỔI NGHỊ ĐỊNH SỐ 57/CP NGÀY 28 THÁNG 8 NĂM 1993 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT THI HÀNH LUẬT THUẾ LỢI TỨC VÀ LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ LỢI TỨC CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992; Căn cứ Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá VIII thông qua ngày 30 tháng 6 năm 1990; Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 6 tháng 7 năm 1993; Theo đề nghị của Bộ trưởng Bộ Tài chính, NGHỊ ĐỊNH Điều 1. Sửa đổi một số Điều của Nghị định số 57/CP ngày 28 tháng 8 năm 1993 của Chính phủ quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi bổ sung một số điều của Luật thuế lợi tức như sau: 1. Điều 2 được sửa đổi như sau: \"Điều 2 - Doanh thu để tính lợi tức chịu thuế là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền dịch vụ và các khoản doanh thu khác chưa trừ một khoản phí tổn nào của cơ sở kinh doanh trong kỳ tính thuế\". 2. Điểm g, khoản 5, Điều 4 được sửa đổi như sau: \"g) Các khoản thuế được trừ bao gồm thuế xuất khẩu, thuế nhập khẩu, thuế doanh thu, thuế tiêu thụ đặc biệt và các khoản thuế hoặc lệ phí phải nộp có liên quan trực tiếp đến hoạt động kinh doanh như thuế nhà đất, thuế tài nguyên, lệ phí trước bạ, lệ phí giao thông v.v...\". 3. Khoản a Điều 5 được sửa đổi như sau: \"a) Cơ sở kinh doanh (trừ hộ kinh doanh nhỏ, hộ buôn chuyến) nộp thuế lợi tức theo thuế suất ổn định trên lợi tức chịu thuế cả năm đối với từng nhóm ngành nghề như sau: - Thuế suất 25% đối với các ngành sản xuất điện năng; các ngành khai thác: mỏ, khoáng sản, lâm sản, thuỷ sản, nước phục vụ sản xuất và sinh hoạt; luyện kim; cơ khí chế tạo: máy móc, thiết bị, phương tiện vận tải và vật truyền dẫn; sản xuất hoá chất cơ bản; sản xuất phân bón, sản xuất thuốc trừ sâu; sản xuất vật liệu xây dựng; vận tải kể cả bốc xếp tại các cảng; vận chuyển rác; xây dựng kể cả khảo sát thiết kế; thuỷ nông; xuất bản báo; sản xuất các sản phẩm nông nghiệp của nông trường trạm trại kể cả chế biến mủ, cao su; hoạt động dạy học, dạy nghề; lãi trái phiếu Kho bạc; xây dựng cơ sở hạ tầng để cho thuê trong khu công nghiệp, khu chế xuất và khu công nghệ cao. Thuế suất 35% đối với các ngành công nghiệp sản xuất hàng tiêu dùng; công nghiệp thực phẩm; chế biến lương thực và sản xuất khác. Thuế suất 45% đối với thương nghiệp, ăn uống và dịch vụ các loại. Cơ sở kinh doanh nhiều ngành nghề chịu thuế suất khác nhau phải hạch toán riêng lợi tức chịu thuế theo từng ngành nghề và nộp thuế lợi tức theo thuế suất đối với từng ngành nghề. Nếu cơ sở không hạch toán riêng được lợi tức chịu thuế của từng ngành nghề thì áp dụng thuế suất thuế lợi tức cao nhất đối với ngành nghề có kinh doanh, tính trên tổng số lợi tức chịu thuế của toàn bộ cơ sở\". 4. Khoản b Điều 6 được sửa đổi như sau: \"b) Tổ chức kinh tế ngoài quốc doanh như Công ty cổ phần, Công ty trách nhiệm hữu hạn, kinh tế tập thể có huy động vốn góp của cá nhân, của tổ chức phải nộp thuế lợi tức và thuế lợi tức bổ sung (nếu có). Thuế lợi tức bổ sung được xác định trên cơ sở thuế suất và lợi tức chịu thuế lợi tức bổ sung. Lợi tức chịu thuế bổ sung là lợi tức còn lại sau khi nộp thuế lợi tức theo mức thuế suất ổn định trừ (-) quỹ đầu tư\". Điều 2. Nghị định này có hiệu lực thi hành đối với việc quyết toán thuế lợi tức từ năm 1997. Những quy định trước đây trái với Nghị định này đều bãi bỏ. Điều 3. Bộ Tài chính hướng dẫn thi hành Nghị định này. Nguyễn Tấn Dũng (Đã ký)\nCHÍNH PHỦ ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 114/1997/NĐ-CP Hà Nội, ngày 16 tháng 12 năm 1997\nCHÍNH PHỦ ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 114/1997/NĐ-CP\nHà Nội, ngày 16 tháng 12 năm 1997\nNGHỊ ĐỊNH\nNGHỊ ĐỊNH\nCỦA CHÍNH PHỦ SỐ 114/1997/NĐ-CP NGÀY 16 THÁNG 12 NĂM 1997 SỬA ĐỔI NGHỊ ĐỊNH SỐ 57/CP NGÀY 28 THÁNG 8 NĂM 1993 CỦA CHÍNH PHỦ QUY ĐỊNH CHI TIẾT THI HÀNH LUẬT THUẾ LỢI TỨC VÀ LUẬT SỬA ĐỔI, BỔ SUNG MỘT SỐ ĐIỀU CỦA LUẬT THUẾ LỢI TỨC\nCHÍNH PHỦ\nCHÍNH PHỦ\nCăn cứ Luật Tổ chức Chính phủ ngày 30 tháng 9 năm 1992; Căn cứ Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá VIII thông qua ngày 30 tháng 6 năm 1990; Luật sửa đổi, bổ sung một số điều của Luật thuế lợi tức được Quốc hội nước Cộng hoà Xã hội chủ nghĩa Việt Nam khoá IX thông qua ngày 6 tháng 7 năm 1993; Theo đề nghị của Bộ trưởng Bộ Tài chính,\nNGHỊ ĐỊNH\nNGHỊ ĐỊNH",
+      "children": [
+        {
+          "type": "article",
+          "title": "Điều 1. Sửa đổi một số Điều của Nghị định số 57/CP ngày 28 tháng 8 năm 1993 của Chính phủ quy định chi tiết thi hành Luật thuế lợi tức và Luật sửa đổi bổ sung một số điều của Luật thuế lợi tức như sau:",
+          "html_id": "dieu_1",
+          "children": [
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "Điều 2 được sửa đổi như sau:\n\"Điều 2 - Doanh thu để tính lợi tức chịu thuế là toàn bộ tiền bán hàng, tiền gia công, tiền hoa hồng, tiền dịch vụ và các khoản doanh thu khác chưa trừ một khoản phí tổn nào của cơ sở kinh doanh trong kỳ tính thuế\"."
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Điểm g, khoản 5, Điều 4 được sửa đổi như sau:\n\"g) Các khoản thuế được trừ bao gồm thuế xuất khẩu, thuế nhập khẩu, thuế doanh thu, thuế tiêu thụ đặc biệt và các khoản thuế hoặc lệ phí phải nộp có liên quan trực tiếp đến hoạt động kinh doanh như thuế nhà đất, thuế tài nguyên, lệ phí trước bạ, lệ phí giao thông v.v...\"."
+            },
+            {
+              "type": "clause",
+              "title": "3",
+              "content": "Khoản a Điều 5 được sửa đổi như sau:\n\"a) Cơ sở kinh doanh (trừ hộ kinh doanh nhỏ, hộ buôn chuyến) nộp thuế lợi tức theo thuế suất ổn định trên lợi tức chịu thuế cả năm đối với từng nhóm ngành nghề như sau:\n- Thuế suất 25% đối với các ngành sản xuất điện năng; các ngành khai thác: mỏ, khoáng sản, lâm sản, thuỷ sản, nước phục vụ sản xuất và sinh hoạt; luyện kim; cơ khí chế tạo: máy móc, thiết bị, phương tiện vận tải và vật truyền dẫn; sản xuất hoá chất cơ bản; sản xuất phân bón, sản xuất thuốc trừ sâu; sản xuất vật liệu xây dựng; vận tải kể cả bốc xếp tại các cảng; vận chuyển rác; xây dựng kể cả khảo sát thiết kế; thuỷ nông; xuất bản báo; sản xuất các sản phẩm nông nghiệp của nông trường trạm trại kể cả chế biến mủ, cao su; hoạt động dạy học, dạy nghề; lãi trái phiếu Kho bạc; xây dựng cơ sở hạ tầng để cho thuê trong khu công nghiệp, khu chế xuất và khu công nghệ cao.\nThuế suất 35% đối với các ngành công nghiệp sản xuất hàng tiêu dùng; công nghiệp thực phẩm; chế biến lương thực và sản xuất khác.\nThuế suất 45% đối với thương nghiệp, ăn uống và dịch vụ các loại.\nCơ sở kinh doanh nhiều ngành nghề chịu thuế suất khác nhau phải hạch toán riêng lợi tức chịu thuế theo từng ngành nghề và nộp thuế lợi tức theo thuế suất đối với từng ngành nghề. Nếu cơ sở không hạch toán riêng được lợi tức chịu thuế của từng ngành nghề thì áp dụng thuế suất thuế lợi tức cao nhất đối với ngành nghề có kinh doanh, tính trên tổng số lợi tức chịu thuế của toàn bộ cơ sở\"."
+            },
+            {
+              "type": "clause",
+              "title": "4",
+              "content": "Khoản b Điều 6 được sửa đổi như sau:\n\"b) Tổ chức kinh tế ngoài quốc doanh như Công ty cổ phần, Công ty trách nhiệm hữu hạn, kinh tế tập thể có huy động vốn góp của cá nhân, của tổ chức phải nộp thuế lợi tức và thuế lợi tức bổ sung (nếu có). Thuế lợi tức bổ sung được xác định trên cơ sở thuế suất và lợi tức chịu thuế lợi tức bổ sung. Lợi tức chịu thuế bổ sung là lợi tức còn lại sau khi nộp thuế lợi tức theo mức thuế suất ổn định trừ (-) quỹ đầu tư\"."
+            }
+          ]
+        },
+        {
+          "type": "article",
+          "title": "Điều 2. Nghị định này có hiệu lực thi hành đối với việc quyết toán thuế lợi tức từ năm 1997. Những quy định trước đây trái với Nghị định này đều bãi bỏ.",
+          "html_id": "dieu_2"
+        },
+        {
+          "type": "article",
+          "title": "Điều 3. Bộ Tài chính hướng dẫn thi hành Nghị định này.",
+          "html_id": "dieu_3",
+          "content": "Nguyễn Tấn Dũng (Đã ký)\nNguyễn Tấn Dũng\n(Đã ký)"
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

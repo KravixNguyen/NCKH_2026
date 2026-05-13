@@ -1,0 +1,481 @@
+{
+  "document_info": {
+    "title": "Thông tư 110/2003/TT-BTC về chế độ thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật do Bộ Tài chính ban hành",
+    "so_hieu": "110/2003/TT-BTC",
+    "loai_van_ban": "Thông tư",
+    "category": "Thue-Phi-Le-Phi",
+    "link": "https://thuvienphapluat.vn/van-ban/Thue-Phi-Le-Phi/Thong-tu-110-2003-TT-BTC-che-do-thu-nop-va-quan-ly-su-dung-phi-le-phi-bao-ve-kiem-dich-thuc-vat-va-quan-ly-thuoc-bao-ve-thuc-vat-51607.aspx",
+    "ngay_ban_hanh": "17/11/2003",
+    "noi_ban_hanh": "Bộ Tài chính",
+    "tinh_trang": "Hết hiệu lực",
+    "ngay_hieu_luc": "09/12/2003",
+    "su_kien_phap_ly": [
+      {
+        "event_date": "17/11/2003",
+        "action_raw": "Văn bản được ban hành",
+        "action_type": "issued",
+        "source_doc": "110/2003/TT-BTC",
+        "source_item_id": 71564,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=71564",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "09/12/2003",
+        "action_raw": "Văn bản có hiệu lực",
+        "action_type": "effective",
+        "source_doc": "110/2003/TT-BTC",
+        "source_item_id": 71564,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=71564",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "07/02/2013",
+        "action_raw": "Văn bản hết hiệu lực",
+        "action_type": "expired",
+        "source_doc": "110/2003/TT-BTC",
+        "source_item_id": 71564,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=71564",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      },
+      {
+        "event_date": "07/02/2013",
+        "action_raw": "Bị thay thế",
+        "action_type": "replaced",
+        "source_doc": "223/2012/TT-BTC",
+        "source_item_id": 71566,
+        "source_url": "https://vbpl.vn/botaichinh/Pages/vbpq-toanvan.aspx?ItemID=71566",
+        "scope_text": "",
+        "detail_balloon_id": ""
+      }
+    ],
+    "do_khop_vbpl": "exact",
+    "vbpl_item_id": 71564,
+    "vbpl_evidence": [
+      "https://vbpl.vn/botaichinh/Pages/vbpq-thuoctinh.aspx?ItemID=71564",
+      "https://vbpl.vn/botaichinh/Pages/vbpq-lichsu.aspx?ItemID=71564"
+    ],
+    "enriched_at": "2026-02-08T17:51:42.778717"
+  },
+  "parsed_result": {
+    "structure": {
+      "type": "document",
+      "title": "Thông tư 110/2003/TT-BTC về chế độ thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật do Bộ Tài chính ban hành",
+      "children": [
+        {
+          "type": "chapter",
+          "title": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 110/2003/TT-BTC Hà Nội, ngày 17 tháng 11 năm 2003 THÔNG TƯ CỦA BỘ TÀI CHÍNH SỐ 110/2003/TT-BTC NGÀY 17 THÁNG 11 NĂM 2003 QUY ĐỊNH CHẾ ĐỘ THU, NỘP VÀ QUẢN LÝ SỬ DỤNG PHÍ, LỆ PHÍ BẢO VỆ, KIỂM DỊCH THỰC VẬT VÀ QUẢN LÝ THUỐC BẢO VỆ THỰC VẬT Căn cứ Pháp lệnh phí và lệ phí và Nghị định số 57/2002/NĐ-CP ngày 3/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí và các văn bản hướng dẫn thi hành; Căn cứ Pháp lệnh bảo vệ và kiểm dịch thực vật và Nghị định số 58/2002/NĐ-CP ngày 3/6/2002 của Chính phủ ban hành Điều lệ bảo vệ thực vật, Điều lệ kiểm dịch thực vật và Điều lệ quản lý thuốc bảo vệ thực vật; Sau khi thống nhất ý kiến với Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính quy định chế độ thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật như sau: I. ĐỐI TƯỢNG VÀ MỨC THU: 1. Các tổ chức, cá nhân (không phân biệt trong nước hay nước ngoài) khi được cơ quan quản lý nhà nước có thẩm quyền thực hiện các công việc về bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật (dưới đây gọi chung là bảo vệ thực vật) thì phải nộp phí, lệ phí theo quy định tại Thông tư này. 2. Mức thu phí, lệ phí bảo vệ thực vật được quy định cụ thể tại Biểu mức thu ban hành kèm theo Thông tư này. II. TỔ CHỨC THU, NỘP VÀ QUẢN LÝ SỬ DỤNG PHÍ, LỆ PHÍ: 1. Phí, lệ phí bảo vệ thực vật là khoản thu thuộc ngân sách nhà nước. 2. Cơ quan thu phí, lệ phí bảo vệ thực vật có trách nhiệm: a) Tổ chức thu, nộp phí, lệ phí bảo vệ thực vật theo đúng quy định tại Thông tư này. Niêm yết hoặc thông báo công khai mức thu phí, lệ phí tại địa điểm thu phí, lệ phí. Khi thu tiền phí, lệ phí phải lập và cấp biên lai thu cho đối tượng nộp phí, lệ phí theo quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế. b) Mở tài khoản \"tạm giữ tiền phí, lệ phí\" tại Kho bạc Nhà nước nơi cơ quan thu đóng trụ sở để theo dõi, quản lý tiền phí, lệ phí. Định kỳ hàng ngày hoặc chậm nhất 10 ngày một lần phải gửi số tiền phí, lệ phí đã thu được vào tài khoản tạm giữ tiền phí, lệ phí để quản lý theo chế độ hiện hành. c) Mở sổ sách kế toán để theo dõi, phản ánh việc thu, nộp và quản lý, sử dụng số tiền phí, lệ phí bảo vệ thực vật theo chế độ kế toán đơn vị hành chính sự nghiệp hiện hành. d) Đăng ký, kê khai, thu, nộp phí, lệ phí bảo vệ thực vật với cơ quan Thuế trực tiếp quản lý theo đúng quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí. e) Thực hiện chế độ công khai tài chính theo quy định của pháp luật. 3. Tiền thu phí, lệ phí bảo vệ thực vật được quản lý sử dụng như sau: a) Cơ quan thu phí, lệ phí bảo vệ thực vật được trích để lại tiền thu phí, lệ phí trước khi nộp vào ngân sách nhà nước theo tỷ lệ (%) trên tổng số tiền phí, lệ phí thực thu được như sau: - Lệ phí cấp giấy phép, giấy chứng nhận nhập khẩu, sản xuất, kinh doanh thuốc bảo vệ thực vật và hành nghề xông hơi khử trùng được để lại: 20% (hai mươi phần trăm). - Phí thẩm định, kiểm định, khảo nghiệm thuốc bảo vệ thực vật và kiểm dịch thực vật được để lại: 80% (tám mươi phần trăm). b) Nộp ngân sách nhà nước phần tiền phí, lệ phí còn lại (tổng số tiền phí, lệ phí thực thu được, trừ số đã để lại theo tỷ lệ quy định tại tiết a điểm này), gồm: - Lệ phí cấp giấy phép, giấy chứng nhận nhập khẩu, sản xuất, kinh doanh thuốc bảo vệ thực vật và hành nghề xông hơi khử trùng phải nộp ngân sách: 80% (tám mươi phần trăm). - Phí thẩm định, kiểm định, khảo nghiệm thuốc bảo vệ thực vật và kiểm dịch thực vật phải nộp ngân sách: 20% (hai mươi phần trăm). 4. Cơ quan thu phí, lệ phí bảo vệ thực vật được sử dụng số tiền để lại theo tỷ lệ (%) quy định tại tiết a, điểm 3 mục này để chi phí cho việc thu phí, lệ phí bảo vệ thực vật theo dự toán được cấp có thẩm quyền phê duyệt với nội dung chi cụ thể sau đây: a) Chi trả các khoản tiền lương hoặc tiền công, các khoản phụ cấp, các khoản chi bồi dưỡng độc hại, làm việc thêm giờ, ngoài giờ, các khoản đóng góp theo tiền lương, tiền công cho lao động (kể cả lao động thuê ngoài) phục vụ việc thu phí, lệ phí theo chế độ hiện hành. b) Chi trang bị đồng phục hoặc bảo hộ lao động cho lao động thực hiện việc thu phí, lệ phí theo chế độ quy định (nếu có). c) Chi phí phục vụ cho việc thu phí, lệ phí như: vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí; in (mua) tờ khai, giấy phép, các loại ấn chỉ khác theo tiêu chuẩn, định mức hiện hành. d) Chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ cho việc thu phí, lệ phí. e) Chi hội nghị, hội thảo, tập huấn nghiệp vụ, tuyên truyền quảng cáo phục vụ việc thu phí, lệ phí. f) Chi mua sắm vật tư, nguyên liệu, thiết bị, công cụ làm việc và các khoản chi khác theo dự toán được cơ quan có thẩm quyền phê duyệt. g) Trích quỹ khen thưởng, quỹ phúc lợi cho cán bộ, nhân viên trực tiếp thu phí, lệ phí trong đơn vị. Mức trích lập 2 (hai) quỹ khen thưởng và quỹ phúc lợi bình quân một năm, một người tối đa không quá 3 (ba) tháng lương thực hiện nếu số thu năm nay cao hơn năm trước và bằng 2 (hai) tháng lương thực hiện nếu số thu năm nay thấp hơn hoặc bằng năm trước. Cơ quan thu phí, lệ phí bảo vệ thực vật phải quản lý, sử dụng số tiền phí, lệ phí được để lại nêu trên đúng mục đích, có chứng từ hợp pháp theo quy định. Định kỳ theo quy định của Cục Bảo vệ thực vật, các cơ quan thu phí, lệ phí bảo vệ thực vật trực thuộc căn cứ vào dự toán được cấp có thẩm quyền phê duyệt hàng năm (chia theo từng tháng, quý), nếu số tiền được trích để lại theo tỷ lệ quy định trên đây lớn hơn số được chi theo dự toán được duyệt thì phải nộp số chênh lệch vào tài khoản của Cục Bảo vệ thực vật để Cục thực hiện điều hoà cho các đơn vị trực thuộc không đủ nguồn chi bảo đảm hoạt động. Cục Bảo vệ thực vật được mở thêm tài khoản tiền gửi tại Kho bạc Nhà nước nơi đóng trụ sở để điều hoà tiền phí, lệ phí giữa các đơn vị trong nội bộ. Số dư tài khoản cuối năm được chuyển sang năm sau. 5. Tổng số tiền phí, lệ phí thực thu được, sau khi trừ số được trích để lại trang trải cho việc thu phí, lệ phí theo tỷ lệ % quy định, số tiền còn lại cơ quan thu phí, lệ phí phải trực tiếp nộp vào ngân sách nhà nước theo chương, loại, khoản tương ứng, mục 033 mục lục ngân sách nhà nước hiện hành (cơ quan thu thuộc Trung ương quản lý thì nộp vào ngân sách trung ương, cơ quan thu thuộc địa phương quản lý thì nộp vào ngân sách địa phương). 6. Hàng năm, cơ quan thu phí, lệ phí bảo vệ thực vật phải lập dự toán và quyết toán thu - chi tiền phí, lệ phí gửi cơ quan quản lý ngành cấp trên, cơ quan Tài chính, cơ quan Thuế cùng cấp, Kho bạc Nhà nước nơi giao dịch. Việc quyết toán phí, lệ phí bảo vệ thực vật thực hiện cùng thời gian với việc quyết toán ngân sách nhà nước. III. TỔ CHỨC THỰC HIỆN: 1. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng Công báo; Bãi bỏ Quyết định số 22/2000/QĐ-BTC ngày 21/2/2000 của Bộ trưởng Bộ Tài chính ban hành mức thu phí, lệ phí bảo vệ và kiểm dịch thực vật, Công văn số 6673 TC/HCSN ngày 30/12/1999 của Bộ Tài chính về việc quản lý và sử dụng phí, lệ phí bảo vệ và kiểm dịch thực vật và các văn bản quy định về phí, lệ phí bảo vệ thực vật khác trái với Thông tư này. 2. Các cơ quan quản lý nhà nước về bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật có thẩm quyền thực hiện thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ thực vật theo quy định tại Thông tư này. 3. Trong quá trình thực hiện nếu có vướng mắc, đề nghị các tổ chức, cá nhân phản ảnh kịp thời về Bộ Tài chính để nghiên cứu giải quyết. Trương Chí Trung (Đã ký) BIỂU MỨC THU PHÍ, LỆ PHÍ BẢO VỆ, KIỂM DỊCH THỰC VẬT VÀ QUẢN LÝ THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 110/2003/TT-BTC ngày 17 tháng 11 năm 2003 của Bộ Tài chính) I- LỆ PHÍ CẤP GIẤY PHÉP, GIẤY CHỨNG NHẬN NHẬP KHẨU, SẢN XUẤT, KINH DOANH THUỐC BẢO VỆ THỰC VẬT (BVTV) VÀ HÀNH NGHỀ XÔNG HƠI KHỬ TRÙNG: STT Chỉ tiêu Mức thu (1.000 đồng/giấy) 1 Cấp giấy phép khảo nghiệm thuốc BVTV diện hẹp. 200 2 Cấp giấy phép khảo nghiệm thuốc BVTV diện rộng. 200 3 Cấp giấy đăng ký chính thức thuốc BVTV. 200 4 Cấp giấy đăng ký bổ sung thuốc BVTV (mỗi dạng bổ sung). 200 5 Cấp giấy tái đăng ký thuốc BVTV và gia hạn giấy đăng ký. 200 6 Cấp giấy phép nhập khẩu thuốc và nguyên liệu làm thuốc BVTV (đối với thuốc hạn chế sử dụng, thuốc ngoài danh mục). 200 7 Đổi giấy phép khảo nghiệm, giấy đăng ký thuốc BVTV. 200 8 Cấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói thuốc BVTV. 200 9 Cấp chứng chỉ hành nghề buôn bán thuốc BVTV. 200 10 Cấp chứng chỉ hành nghề xông hơi, khử trùng. 200 11 Cấp giấy đăng ký đặc cách thuốc BVTV. 200 II- PHÍ THẨM ĐỊNH, KIỂM ĐỊNH, KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (BVTV) VÀ KIỂM DỊCH THỰC VẬT: 1. Phí thẩm định, kiểm định thuốc bảo vệ thực vật: STT Chỉ tiêu Mức thu (1.000 đồng/lần) a b c 1 Thẩm định kinh doanh thương mại có điều kiện thuộc lĩnh vực nông nghiệp: a) Thẩm định phục vụ cấp giấy phép khảo nghiệm thuốc BVTV diện hẹp. 2.000 b) Thẩm định phục vụ cấp giấy phép khảo nghiệm thuốc BVTV diện rộng. 2.800 c) Thẩm định phục vụ cấp giấy đăng ký chính thức thuốc BVTV. 7.300 d) Thẩm định phục vụ cấp giấy đăng ký thuốc BVTV (mỗi dạng bổ sung). 2.000 e) Thẩm định phục vụ cấp giấy tái đăng ký thuốc BVTV và gia hạn giấy đăng ký. 2.000 f) Thẩm định phục vụ cấp giấy đăng ký đặc cách thuốc BVTV. 2.000 g) Thẩm định phục vụ cấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói thuốc BVTV. 800 2 Kiểm định chất lượng thuốc BVTV (không bao gồm thuốc BVTV xuất nhập khẩu): a) Phân tích định lượng thuốc BVTV. 250 /1 hoạt chất (hoặc 1 tạp chất) b) Phân tích định tính thuốc BVTV. 450 /1 hoạt chất c) Phân tích cả định tính và định lượng thuốc BVTV. 600 /1 hoạt chất d) Xác định tính chất lý hoá: - Tỷ suất lơ lửng hoặc độ bền trong bảo quản. 200 /1 chỉ tiêu - Các tính chất khác. 50 /1 chỉ tiêu 3 Đăng ký kiểm tra, lấy mẫu, kiểm định chất lượng thuốc BVTV xuất nhập khẩu. 0,05% giá trị lô hàng (Tối thiểu 300, tối đa 10.000) 4 Kiểm định dư lượng thuốc BVTV: a) 1 chỉ tiêu/1 mẫu. 300 b) Chỉ tiêu thứ 2 trở đi (cùng 1 nhóm thuốc)/1 mẫu. 150 / 1 chỉ tiêu 5 Khảo nghiệm thuốc BVTV mới: - Diện hẹp (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng, 3-5 công thức, 3-4 lần nhắc lại, diện tích ô 25-50 m 2 ). 11.000 - Diện rộng (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng, tối đa 4 công thức, diện tích ô tối thiểu 300 m 2 ). 9.000 - Xác định thời gian cách ly (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng/1 vụ) trên diện rộng. 9.000 2. Kiểm dịch thực vật (KDTV): a) Lô hàng có khối lượng nhỏ: STT Chỉ tiêu Phí kiểm dịch (1.000 đồng) 1 Lô hàng thương phẩm: < 1 kg 10 1 - 10 kg 30 > 10 kg Theo mục b 2 Lô hàng dùng làm giống: Ê 1 kg 90 > 1 kg Theo mục b 3 Đối với lô hàng là cây giống, cành ghép, mắt ghép, hom giống: Ê 10 cá thể 15 11 - 100 cá thể 40 101 - 1.000 cá thể 80 > 1.000 cá thể 150 Ghi chú: - Lô hàng giống dùng cho nghiên cứu khoa học kỹ thuật được miễn bao gồm những trường hợp khối lượng: Ê 01 kg (hạt giống), Ê 10 cá thể (cành ghép, mắt ghép, hom giống, củ giống) đối với 1 chủng loại giống cho 1 lần nhập, xuất khẩu. - Lô hàng có khối lượng nhỏ Ê 0,1 kg (hạt giống), Ê 10 cá thể (cành ghép, mắt ghép, hom giống, củ giống bao gồm nhiều chủng loại giống khác nhau được tính phí KDTV tương đương với phí KDTV của 1 lô hàng. b) Lô hàng có khối lượng lớn: Trọng lượng lô hàng (tấn, m 3 ) Mức thu (1.000 đồng) Giấy tờ Kiểm tra thu thập sinh vật gây hại Lấy mẫu Phân tích giám định Tổng cộng Côn trùng Nấm Tuyến trùng Cỏ dại Vi khuẩn < 1 10 8 10 30 5c0 40 30 100 278 1 - 5 10 10 15 30 50 40 30 100 285 6 -10 10 12 20 30 50 40 30 100 292 11 - 15 10 14 25 30 50 40 30 100 299 16 - 20 10 16 30 30 50 40 30 100 306 21 - 25 10 18 35 30 50 40 30 100 313 26 - 30 10 20 40 30 50 40 30 100 320 31 - 35 10 22 45 30 50 40 30 100 327 36 - 40 10 24 50 30 50 40 30 100 334 41 - 45 10 26 55 30 50 40 30 100 341 46 - 50 10 28 60 30 50 40 30 100 348 51 - 60 10 35 70 30 50 40 30 100 365 61 - 70 10 40 75 30 50 40 30 100 375 71 - 80 10 45 80 30 50 40 30 100 385 81 - 90 10 50 85 30 50 40 30 100 395 91 - 100 10 55 90 30 50 40 30 100 405 101 - 120 10 60 100 30 50 40 30 100 420 121 - 140 10 65 105 30 50 40 30 100 430 141 - 160 10 70 110 30 50 40 30 100 440 161 - 180 10 75 115 30 50 40 30 100 450 181 - 200 10 80 120 30 50 40 30 100 460 201 - 230 10 90 130 30 50 40 30 100 480 231 - 260 10 95 135 30 50 40 30 100 490 261 - 290 10 100 140 30 50 40 30 100 500 291 - 320 10 105 145 30 50 40 30 100 510 321 - 350 10 110 150 30 50 40 30 100 520 351 - 400 10 115 155 30 50 40 30 100 530 401 - 450 10 120 160 30 50 40 30 100 540 451 - 500 10 125 165 30 50 40 30 100 550 Ghi chú: Trong biểu trên, các mức thu được hiểu như sau: - Các mức thu chưa bao gồm chi phí đi đến địa điểm lấy mẫu, kiểm tra vật thể thuộc diện kiểm dịch thực vật. - Thực tế phân tích, giám định chỉ tiêu nào thì thu phí theo chỉ tiêu đó. - Gieo trồng, theo dõi, kiểm tra, kiểm dịch giống cây trồng nhập khẩu trong vườn ươm theo mức thực chi. c) Trường hợp pháp luật quy định không làm thủ tục kiểm dịch thực vật xuất khẩu thì không thu phí kiểm dịch thực vật. Trường hợp khách hàng có yêu cầu kiểm dịch thực vật xuất khẩu hoặc thực vật xuất khẩu phải thực hiện kiểm dịch theo các điều ước quốc tế mà Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam đã ký kết hoặc tham gia thì việc thu phí kiểm dịch thực vật xuất khẩu được thực hiện theo quy định tại mục này. d) Lô hàng có khối lượng trên 500 (tấn, m 3 ) được phân lô theo hầm tầu, kho để kiểm dịch và tính phí kiểm dịch, hoặc cộng thêm phí kiểm dịch phần còn lại (phí giấy tờ đối với cả lô hàng không đổi) với phí kiểm dịch của lô 500 (tấn, m 3 ). e) Phí giám sát khử trùng vật thể thuộc diện kiểm dịch thực vật được tính bằng 50% mức thu theo mục này.",
+          "html_id": "loai_1",
+          "content": "BỘ TÀI CHÍNH ******** CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ******** Số: 110/2003/TT-BTC Hà Nội, ngày 17 tháng 11 năm 2003\nBỘ TÀI CHÍNH ********\nCỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc ********\nSố: 110/2003/TT-BTC\nHà Nội, ngày 17 tháng 11 năm 2003\nTHÔNG TƯ\nTHÔNG TƯ\nCỦA BỘ TÀI CHÍNH SỐ 110/2003/TT-BTC NGÀY 17 THÁNG 11 NĂM 2003 QUY ĐỊNH CHẾ ĐỘ THU, NỘP VÀ QUẢN LÝ SỬ DỤNG PHÍ, LỆ PHÍ BẢO VỆ, KIỂM DỊCH THỰC VẬT VÀ QUẢN LÝ THUỐC BẢO VỆ THỰC VẬT\nCăn cứ Pháp lệnh phí và lệ phí và Nghị định số 57/2002/NĐ-CP ngày 3/6/2002 của Chính phủ quy định chi tiết thi hành Pháp lệnh phí và lệ phí và các văn bản hướng dẫn thi hành; Căn cứ Pháp lệnh bảo vệ và kiểm dịch thực vật và Nghị định số 58/2002/NĐ-CP ngày 3/6/2002 của Chính phủ ban hành Điều lệ bảo vệ thực vật, Điều lệ kiểm dịch thực vật và Điều lệ quản lý thuốc bảo vệ thực vật; Sau khi thống nhất ý kiến với Bộ Nông nghiệp và Phát triển nông thôn, Bộ Tài chính quy định chế độ thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật như sau:",
+          "children": [
+            {
+              "type": "section",
+              "title": "I. ĐỐI TƯỢNG VÀ MỨC THU:",
+              "html_id": "muc_1",
+              "content": "1. Các tổ chức, cá nhân (không phân biệt trong nước hay nước ngoài) khi được cơ quan quản lý nhà nước có thẩm quyền thực hiện các công việc về bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật (dưới đây gọi chung là bảo vệ thực vật) thì phải nộp phí, lệ phí theo quy định tại Thông tư này.\n1. Các tổ chức, cá nhân (không phân biệt trong nước hay nước ngoài) khi được cơ quan quản lý nhà nước có thẩm quyền thực hiện các công việc về bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật (dưới đây gọi chung là bảo vệ thực vật) thì phải nộp phí, lệ phí theo quy định tại Thông tư này.\n2. Mức thu phí, lệ phí bảo vệ thực vật được quy định cụ thể tại Biểu mức thu ban hành kèm theo Thông tư này.\n2. Mức thu phí, lệ phí bảo vệ thực vật được quy định cụ thể tại Biểu mức thu ban hành kèm theo Thông tư này."
+            },
+            {
+              "type": "section",
+              "title": "II. TỔ CHỨC THU, NỘP VÀ QUẢN LÝ SỬ DỤNG PHÍ, LỆ PHÍ:",
+              "html_id": "muc_2",
+              "content": "1. Phí, lệ phí bảo vệ thực vật là khoản thu thuộc ngân sách nhà nước.\n1. Phí, lệ phí bảo vệ thực vật là khoản thu thuộc ngân sách nhà nước.\n2. Cơ quan thu phí, lệ phí bảo vệ thực vật có trách nhiệm:\n2. Cơ quan thu phí, lệ phí bảo vệ thực vật có trách nhiệm:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Tổ chức thu, nộp phí, lệ phí bảo vệ thực vật theo đúng quy định tại Thông tư này. Niêm yết hoặc thông báo công khai mức thu phí, lệ phí tại địa điểm thu phí, lệ phí. Khi thu tiền phí, lệ phí phải lập và cấp biên lai thu cho đối tượng nộp phí, lệ phí theo quy định hiện hành của Bộ Tài chính về phát hành, quản lý, sử dụng ấn chỉ thuế."
+                },
+                {
+                  "type": "point",
+                  "title": "b) Mở tài khoản \"tạm giữ tiền phí, lệ phí\" tại Kho bạc Nhà nước nơi cơ quan thu đóng trụ sở để theo dõi, quản lý tiền phí, lệ phí. Định kỳ hàng ngày hoặc chậm nhất 10 ngày một lần phải gửi số tiền phí, lệ phí đã thu được vào tài khoản tạm giữ tiền phí, lệ phí để quản lý theo chế độ hiện hành."
+                },
+                {
+                  "type": "point",
+                  "title": "c) Mở sổ sách kế toán để theo dõi, phản ánh việc thu, nộp và quản lý, sử dụng số tiền phí, lệ phí bảo vệ thực vật theo chế độ kế toán đơn vị hành chính sự nghiệp hiện hành."
+                },
+                {
+                  "type": "point",
+                  "title": "d) Đăng ký, kê khai, thu, nộp phí, lệ phí bảo vệ thực vật với cơ quan Thuế trực tiếp quản lý theo đúng quy định tại Thông tư số 63/2002/TT-BTC ngày 24/7/2002 của Bộ Tài chính hướng dẫn thực hiện các quy định pháp luật về phí và lệ phí."
+                },
+                {
+                  "type": "point",
+                  "title": "e) Thực hiện chế độ công khai tài chính theo quy định của pháp luật."
+                },
+                {
+                  "type": "clause",
+                  "title": "3",
+                  "content": "Tiền thu phí, lệ phí bảo vệ thực vật được quản lý sử dụng như sau:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Cơ quan thu phí, lệ phí bảo vệ thực vật được trích để lại tiền thu phí, lệ phí trước khi nộp vào ngân sách nhà nước theo tỷ lệ (%) trên tổng số tiền phí, lệ phí thực thu được như sau:",
+                      "content": "- Lệ phí cấp giấy phép, giấy chứng nhận nhập khẩu, sản xuất, kinh doanh thuốc bảo vệ thực vật và hành nghề xông hơi khử trùng được để lại: 20% (hai mươi phần trăm).\n- Phí thẩm định, kiểm định, khảo nghiệm thuốc bảo vệ thực vật và kiểm dịch thực vật được để lại: 80% (tám mươi phần trăm)."
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Nộp ngân sách nhà nước phần tiền phí, lệ phí còn lại (tổng số tiền phí, lệ phí thực thu được, trừ số đã để lại theo tỷ lệ quy định tại tiết a điểm này), gồm:",
+                      "content": "- Lệ phí cấp giấy phép, giấy chứng nhận nhập khẩu, sản xuất, kinh doanh thuốc bảo vệ thực vật và hành nghề xông hơi khử trùng phải nộp ngân sách: 80% (tám mươi phần trăm).\n- Phí thẩm định, kiểm định, khảo nghiệm thuốc bảo vệ thực vật và kiểm dịch thực vật phải nộp ngân sách: 20% (hai mươi phần trăm)."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "4",
+                  "content": "Cơ quan thu phí, lệ phí bảo vệ thực vật được sử dụng số tiền để lại theo tỷ lệ (%) quy định tại tiết a, điểm 3 mục này để chi phí cho việc thu phí, lệ phí bảo vệ thực vật theo dự toán được cấp có thẩm quyền phê duyệt với nội dung chi cụ thể sau đây:",
+                  "children": [
+                    {
+                      "type": "point",
+                      "title": "a) Chi trả các khoản tiền lương hoặc tiền công, các khoản phụ cấp, các khoản chi bồi dưỡng độc hại, làm việc thêm giờ, ngoài giờ, các khoản đóng góp theo tiền lương, tiền công cho lao động (kể cả lao động thuê ngoài) phục vụ việc thu phí, lệ phí theo chế độ hiện hành."
+                    },
+                    {
+                      "type": "point",
+                      "title": "b) Chi trang bị đồng phục hoặc bảo hộ lao động cho lao động thực hiện việc thu phí, lệ phí theo chế độ quy định (nếu có)."
+                    },
+                    {
+                      "type": "point",
+                      "title": "c) Chi phí phục vụ cho việc thu phí, lệ phí như: vật tư văn phòng, điện thoại, điện, nước, công tác phí, công vụ phí; in (mua) tờ khai, giấy phép, các loại ấn chỉ khác theo tiêu chuẩn, định mức hiện hành."
+                    },
+                    {
+                      "type": "point",
+                      "title": "d) Chi sửa chữa thường xuyên, sửa chữa lớn tài sản, máy móc, thiết bị phục vụ cho việc thu phí, lệ phí."
+                    },
+                    {
+                      "type": "point",
+                      "title": "e) Chi hội nghị, hội thảo, tập huấn nghiệp vụ, tuyên truyền quảng cáo phục vụ việc thu phí, lệ phí."
+                    },
+                    {
+                      "type": "point",
+                      "title": "f) Chi mua sắm vật tư, nguyên liệu, thiết bị, công cụ làm việc và các khoản chi khác theo dự toán được cơ quan có thẩm quyền phê duyệt."
+                    },
+                    {
+                      "type": "point",
+                      "title": "g) Trích quỹ khen thưởng, quỹ phúc lợi cho cán bộ, nhân viên trực tiếp thu phí, lệ phí trong đơn vị. Mức trích lập 2 (hai) quỹ khen thưởng và quỹ phúc lợi bình quân một năm, một người tối đa không quá 3 (ba) tháng lương thực hiện nếu số thu năm nay cao hơn năm trước và bằng 2 (hai) tháng lương thực hiện nếu số thu năm nay thấp hơn hoặc bằng năm trước.",
+                      "content": "Cơ quan thu phí, lệ phí bảo vệ thực vật phải quản lý, sử dụng số tiền phí, lệ phí được để lại nêu trên đúng mục đích, có chứng từ hợp pháp theo quy định.\nĐịnh kỳ theo quy định của Cục Bảo vệ thực vật, các cơ quan thu phí, lệ phí bảo vệ thực vật trực thuộc căn cứ vào dự toán được cấp có thẩm quyền phê duyệt hàng năm (chia theo từng tháng, quý), nếu số tiền được trích để lại theo tỷ lệ quy định trên đây lớn hơn số được chi theo dự toán được duyệt thì phải nộp số chênh lệch vào tài khoản của Cục Bảo vệ thực vật để Cục thực hiện điều hoà cho các đơn vị trực thuộc không đủ nguồn chi bảo đảm hoạt động.\nCục Bảo vệ thực vật được mở thêm tài khoản tiền gửi tại Kho bạc Nhà nước nơi đóng trụ sở để điều hoà tiền phí, lệ phí giữa các đơn vị trong nội bộ. Số dư tài khoản cuối năm được chuyển sang năm sau."
+                    }
+                  ]
+                },
+                {
+                  "type": "clause",
+                  "title": "5",
+                  "content": "Tổng số tiền phí, lệ phí thực thu được, sau khi trừ số được trích để lại trang trải cho việc thu phí, lệ phí theo tỷ lệ % quy định, số tiền còn lại cơ quan thu phí, lệ phí phải trực tiếp nộp vào ngân sách nhà nước theo chương, loại, khoản tương ứng, mục 033 mục lục ngân sách nhà nước hiện hành (cơ quan thu thuộc Trung ương quản lý thì nộp vào ngân sách trung ương, cơ quan thu thuộc địa phương quản lý thì nộp vào ngân sách địa phương)."
+                },
+                {
+                  "type": "clause",
+                  "title": "6",
+                  "content": "Hàng năm, cơ quan thu phí, lệ phí bảo vệ thực vật phải lập dự toán và quyết toán thu - chi tiền phí, lệ phí gửi cơ quan quản lý ngành cấp trên, cơ quan Tài chính, cơ quan Thuế cùng cấp, Kho bạc Nhà nước nơi giao dịch. Việc quyết toán phí, lệ phí bảo vệ thực vật thực hiện cùng thời gian với việc quyết toán ngân sách nhà nước."
+                }
+              ]
+            },
+            {
+              "type": "section",
+              "title": "III. TỔ CHỨC THỰC HIỆN:",
+              "html_id": "muc_3",
+              "content": "1. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng Công báo; Bãi bỏ Quyết định số 22/2000/QĐ-BTC ngày 21/2/2000 của Bộ trưởng Bộ Tài chính ban hành mức thu phí, lệ phí bảo vệ và kiểm dịch thực vật, Công văn số 6673 TC/HCSN ngày 30/12/1999 của Bộ Tài chính về việc quản lý và sử dụng phí, lệ phí bảo vệ và kiểm dịch thực vật và các văn bản quy định về phí, lệ phí bảo vệ thực vật khác trái với Thông tư này.\n1. Thông tư này có hiệu lực thi hành sau 15 ngày kể từ ngày đăng Công báo; Bãi bỏ Quyết định số 22/2000/QĐ-BTC ngày 21/2/2000 của Bộ trưởng Bộ Tài chính ban hành mức thu phí, lệ phí bảo vệ và kiểm dịch thực vật, Công văn số 6673 TC/HCSN ngày 30/12/1999 của Bộ Tài chính về việc quản lý và sử dụng phí, lệ phí bảo vệ và kiểm dịch thực vật và các văn bản quy định về phí, lệ phí bảo vệ thực vật khác trái với Thông tư này.\n2. Các cơ quan quản lý nhà nước về bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật có thẩm quyền thực hiện thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ thực vật theo quy định tại Thông tư này.\n2. Các cơ quan quản lý nhà nước về bảo vệ, kiểm dịch thực vật và quản lý thuốc bảo vệ thực vật có thẩm quyền thực hiện thu, nộp và quản lý sử dụng phí, lệ phí bảo vệ thực vật theo quy định tại Thông tư này.\n3. Trong quá trình thực hiện nếu có vướng mắc, đề nghị các tổ chức, cá nhân phản ảnh kịp thời về Bộ Tài chính để nghiên cứu giải quyết.\n3. Trong quá trình thực hiện nếu có vướng mắc, đề nghị các tổ chức, cá nhân phản ảnh kịp thời về Bộ Tài chính để nghiên cứu giải quyết.\nTrương Chí Trung (Đã ký)\nTrương Chí Trung\n(Đã ký)"
+            }
+          ]
+        },
+        {
+          "type": "chapter",
+          "title": "BIỂU MỨC THU PHÍ, LỆ PHÍ BẢO VỆ, KIỂM DỊCH THỰC VẬT VÀ QUẢN LÝ THUỐC BẢO VỆ THỰC VẬT (Ban hành kèm theo Thông tư số 110/2003/TT-BTC ngày 17 tháng 11 năm 2003 của Bộ Tài chính)",
+          "html_id": "chuong_pl_1",
+          "content": "I- LỆ PHÍ CẤP GIẤY PHÉP, GIẤY CHỨNG NHẬN NHẬP KHẨU, SẢN XUẤT, KINH DOANH THUỐC BẢO VỆ THỰC VẬT (BVTV) VÀ HÀNH NGHỀ XÔNG HƠI KHỬ TRÙNG:\nSTT Chỉ tiêu Mức thu (1.000 đồng/giấy) 1 Cấp giấy phép khảo nghiệm thuốc BVTV diện hẹp. 200 2 Cấp giấy phép khảo nghiệm thuốc BVTV diện rộng. 200 3 Cấp giấy đăng ký chính thức thuốc BVTV. 200 4 Cấp giấy đăng ký bổ sung thuốc BVTV (mỗi dạng bổ sung). 200 5 Cấp giấy tái đăng ký thuốc BVTV và gia hạn giấy đăng ký. 200 6 Cấp giấy phép nhập khẩu thuốc và nguyên liệu làm thuốc BVTV (đối với thuốc hạn chế sử dụng, thuốc ngoài danh mục). 200 7 Đổi giấy phép khảo nghiệm, giấy đăng ký thuốc BVTV. 200 8 Cấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói thuốc BVTV. 200 9 Cấp chứng chỉ hành nghề buôn bán thuốc BVTV. 200 10 Cấp chứng chỉ hành nghề xông hơi, khử trùng. 200 11 Cấp giấy đăng ký đặc cách thuốc BVTV. 200\nSTT\nChỉ tiêu\nMức thu\n(1.000 đồng/giấy)\n1\nCấp giấy phép khảo nghiệm thuốc BVTV diện hẹp.\n200\n2\nCấp giấy phép khảo nghiệm thuốc BVTV diện rộng.\n200\n3\nCấp giấy đăng ký chính thức thuốc BVTV.\n200\n4\nCấp giấy đăng ký bổ sung thuốc BVTV (mỗi dạng bổ sung).\n200\n5\nCấp giấy tái đăng ký thuốc BVTV và gia hạn giấy đăng ký.\n200\n6\nCấp giấy phép nhập khẩu thuốc và nguyên liệu làm thuốc BVTV (đối với thuốc hạn chế sử dụng, thuốc ngoài danh mục).\n200\n7\nĐổi giấy phép khảo nghiệm, giấy đăng ký thuốc BVTV.\n200\n8\nCấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói thuốc BVTV.\n200\n9\nCấp chứng chỉ hành nghề buôn bán thuốc BVTV.\n200\n10\nCấp chứng chỉ hành nghề xông hơi, khử trùng.\n200\n11\nCấp giấy đăng ký đặc cách thuốc BVTV.\n200\nII- PHÍ THẨM ĐỊNH, KIỂM ĐỊNH, KHẢO NGHIỆM THUỐC BẢO VỆ THỰC VẬT (BVTV) VÀ KIỂM DỊCH THỰC VẬT:\n1. Phí thẩm định, kiểm định thuốc bảo vệ thực vật:\n1. Phí thẩm định, kiểm định thuốc bảo vệ thực vật:\nSTT Chỉ tiêu Mức thu (1.000 đồng/lần) a b c 1 Thẩm định kinh doanh thương mại có điều kiện thuộc lĩnh vực nông nghiệp: a) Thẩm định phục vụ cấp giấy phép khảo nghiệm thuốc BVTV diện hẹp. 2.000 b) Thẩm định phục vụ cấp giấy phép khảo nghiệm thuốc BVTV diện rộng. 2.800 c) Thẩm định phục vụ cấp giấy đăng ký chính thức thuốc BVTV. 7.300 d) Thẩm định phục vụ cấp giấy đăng ký thuốc BVTV (mỗi dạng bổ sung). 2.000 e) Thẩm định phục vụ cấp giấy tái đăng ký thuốc BVTV và gia hạn giấy đăng ký. 2.000 f) Thẩm định phục vụ cấp giấy đăng ký đặc cách thuốc BVTV. 2.000 g) Thẩm định phục vụ cấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói thuốc BVTV. 800 2 Kiểm định chất lượng thuốc BVTV (không bao gồm thuốc BVTV xuất nhập khẩu): a) Phân tích định lượng thuốc BVTV. 250 /1 hoạt chất (hoặc 1 tạp chất) b) Phân tích định tính thuốc BVTV. 450 /1 hoạt chất c) Phân tích cả định tính và định lượng thuốc BVTV. 600 /1 hoạt chất d) Xác định tính chất lý hoá: - Tỷ suất lơ lửng hoặc độ bền trong bảo quản. 200 /1 chỉ tiêu - Các tính chất khác. 50 /1 chỉ tiêu 3 Đăng ký kiểm tra, lấy mẫu, kiểm định chất lượng thuốc BVTV xuất nhập khẩu. 0,05% giá trị lô hàng (Tối thiểu 300, tối đa 10.000) 4 Kiểm định dư lượng thuốc BVTV: a) 1 chỉ tiêu/1 mẫu. 300 b) Chỉ tiêu thứ 2 trở đi (cùng 1 nhóm thuốc)/1 mẫu. 150 / 1 chỉ tiêu 5 Khảo nghiệm thuốc BVTV mới: - Diện hẹp (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng, 3-5 công thức, 3-4 lần nhắc lại, diện tích ô 25-50 m 2 ). 11.000 - Diện rộng (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng, tối đa 4 công thức, diện tích ô tối thiểu 300 m 2 ). 9.000 - Xác định thời gian cách ly (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng/1 vụ) trên diện rộng. 9.000\nSTT\nChỉ tiêu\nMức thu\n(1.000 đồng/lần)\na\nb\nc\n1\nThẩm định kinh doanh thương mại có điều kiện thuộc lĩnh vực nông nghiệp:",
+          "children": [
+            {
+              "type": "point",
+              "title": "a) Thẩm định phục vụ cấp giấy phép khảo nghiệm thuốc BVTV diện hẹp.",
+              "content": "2.000"
+            },
+            {
+              "type": "point",
+              "title": "b) Thẩm định phục vụ cấp giấy phép khảo nghiệm thuốc BVTV diện rộng.",
+              "content": "2.800"
+            },
+            {
+              "type": "point",
+              "title": "c) Thẩm định phục vụ cấp giấy đăng ký chính thức thuốc BVTV.",
+              "content": "7.300"
+            },
+            {
+              "type": "point",
+              "title": "d) Thẩm định phục vụ cấp giấy đăng ký thuốc BVTV (mỗi dạng bổ sung).",
+              "content": "2.000"
+            },
+            {
+              "type": "point",
+              "title": "e) Thẩm định phục vụ cấp giấy tái đăng ký thuốc BVTV và gia hạn giấy đăng ký.",
+              "content": "2.000"
+            },
+            {
+              "type": "point",
+              "title": "f) Thẩm định phục vụ cấp giấy đăng ký đặc cách thuốc BVTV.",
+              "content": "2.000"
+            },
+            {
+              "type": "point",
+              "title": "g) Thẩm định phục vụ cấp chứng chỉ hành nghề sản xuất, gia công, sang chai, đóng gói thuốc BVTV.",
+              "content": "800\n2\nKiểm định chất lượng thuốc BVTV (không bao gồm thuốc BVTV xuất nhập khẩu):"
+            },
+            {
+              "type": "point",
+              "title": "a) Phân tích định lượng thuốc BVTV."
+            },
+            {
+              "type": "clause",
+              "title": "250",
+              "content": "/1 hoạt chất\n(hoặc 1 tạp chất)",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "b) Phân tích định tính thuốc BVTV."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "450",
+              "content": "/1 hoạt chất",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "c) Phân tích cả định tính và định lượng thuốc BVTV."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "600",
+              "content": "/1 hoạt chất",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "d) Xác định tính chất lý hoá:",
+                  "content": "- Tỷ suất lơ lửng hoặc độ bền trong bảo quản."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "200",
+              "content": "/1 chỉ tiêu\n- Các tính chất khác."
+            },
+            {
+              "type": "clause",
+              "title": "50",
+              "content": "/1 chỉ tiêu\n3\nĐăng ký kiểm tra, lấy mẫu, kiểm định chất lượng thuốc BVTV xuất nhập khẩu.\n0,05% giá trị lô hàng (Tối thiểu 300, tối đa 10.000)\n4\nKiểm định dư lượng thuốc BVTV:",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) 1 chỉ tiêu/1 mẫu.",
+                  "content": "300"
+                },
+                {
+                  "type": "point",
+                  "title": "b) Chỉ tiêu thứ 2 trở đi (cùng 1 nhóm thuốc)/1 mẫu."
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "150",
+              "content": "/ 1 chỉ tiêu\n5\nKhảo nghiệm thuốc BVTV mới:\n- Diện hẹp (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng, 3-5 công thức, 3-4 lần nhắc lại, diện tích ô 25-50 m 2 ).\n11.000\n- Diện rộng (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng, tối đa 4 công thức, diện tích ô tối thiểu 300 m 2 ).\n9.000\n- Xác định thời gian cách ly (1 loại thuốc, 1 loại dịch hại, 1 địa điểm, 1 loại cây trồng/1 vụ) trên diện rộng.\n9.000"
+            },
+            {
+              "type": "clause",
+              "title": "2",
+              "content": "Kiểm dịch thực vật (KDTV):",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "a) Lô hàng có khối lượng nhỏ:",
+                  "content": "STT Chỉ tiêu Phí kiểm dịch (1.000 đồng) 1 Lô hàng thương phẩm: < 1 kg 10 1 - 10 kg 30 > 10 kg Theo mục b 2 Lô hàng dùng làm giống: Ê 1 kg 90 > 1 kg Theo mục b 3 Đối với lô hàng là cây giống, cành ghép, mắt ghép, hom giống: Ê 10 cá thể 15 11 - 100 cá thể 40 101 - 1.000 cá thể 80 > 1.000 cá thể 150\nSTT\nChỉ tiêu\nPhí kiểm dịch\n(1.000 đồng)\n1\nLô hàng thương phẩm: < 1 kg\n10"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "- 10 kg\n30\n> 10 kg\nTheo mục b\n2\nLô hàng dùng làm giống: Ê 1 kg\n90\n> 1 kg\nTheo mục b\n3\nĐối với lô hàng là cây giống, cành ghép, mắt ghép, hom giống:\nÊ 10 cá thể\n15"
+            },
+            {
+              "type": "clause",
+              "title": "11",
+              "content": "- 100 cá thể\n40"
+            },
+            {
+              "type": "clause",
+              "title": "101",
+              "content": "- 1.000 cá thể\n80\n> 1.000 cá thể\n150\nGhi chú: - Lô hàng giống dùng cho nghiên cứu khoa học kỹ thuật được miễn bao gồm những trường hợp khối lượng: Ê 01 kg (hạt giống), Ê 10 cá thể (cành ghép, mắt ghép, hom giống, củ giống) đối với 1 chủng loại giống cho 1 lần nhập, xuất khẩu.\n- Lô hàng có khối lượng nhỏ Ê 0,1 kg (hạt giống), Ê 10 cá thể (cành ghép, mắt ghép, hom giống, củ giống bao gồm nhiều chủng loại giống khác nhau được tính phí KDTV tương đương với phí KDTV của 1 lô hàng.",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "b) Lô hàng có khối lượng lớn:",
+                  "content": "Trọng lượng lô hàng (tấn, m 3 ) Mức thu (1.000 đồng) Giấy tờ Kiểm tra thu thập sinh vật gây hại Lấy mẫu Phân tích giám định Tổng cộng Côn trùng Nấm Tuyến trùng Cỏ dại Vi khuẩn < 1 10 8 10 30 5c0 40 30 100 278 1 - 5 10 10 15 30 50 40 30 100 285 6 -10 10 12 20 30 50 40 30 100 292 11 - 15 10 14 25 30 50 40 30 100 299 16 - 20 10 16 30 30 50 40 30 100 306 21 - 25 10 18 35 30 50 40 30 100 313 26 - 30 10 20 40 30 50 40 30 100 320 31 - 35 10 22 45 30 50 40 30 100 327 36 - 40 10 24 50 30 50 40 30 100 334 41 - 45 10 26 55 30 50 40 30 100 341 46 - 50 10 28 60 30 50 40 30 100 348 51 - 60 10 35 70 30 50 40 30 100 365 61 - 70 10 40 75 30 50 40 30 100 375 71 - 80 10 45 80 30 50 40 30 100 385 81 - 90 10 50 85 30 50 40 30 100 395 91 - 100 10 55 90 30 50 40 30 100 405 101 - 120 10 60 100 30 50 40 30 100 420 121 - 140 10 65 105 30 50 40 30 100 430 141 - 160 10 70 110 30 50 40 30 100 440 161 - 180 10 75 115 30 50 40 30 100 450 181 - 200 10 80 120 30 50 40 30 100 460 201 - 230 10 90 130 30 50 40 30 100 480 231 - 260 10 95 135 30 50 40 30 100 490 261 - 290 10 100 140 30 50 40 30 100 500 291 - 320 10 105 145 30 50 40 30 100 510 321 - 350 10 110 150 30 50 40 30 100 520 351 - 400 10 115 155 30 50 40 30 100 530 401 - 450 10 120 160 30 50 40 30 100 540 451 - 500 10 125 165 30 50 40 30 100 550\nTrọng lượng\nlô hàng\n(tấn, m 3 )\nMức thu (1.000 đồng)\nGiấy tờ\nKiểm tra thu thập sinh vật gây hại\nLấy mẫu\nPhân tích giám định\nTổng cộng\nCôn trùng\nNấm\nTuyến trùng\nCỏ dại\nVi khuẩn\n< 1\n10\n8\n10\n30\n5c0\n40\n30\n100\n278"
+                }
+              ]
+            },
+            {
+              "type": "clause",
+              "title": "1",
+              "content": "- 5\n10\n10\n15\n30\n50\n40\n30\n100\n285"
+            },
+            {
+              "type": "clause",
+              "title": "6",
+              "content": "-10\n10\n12\n20\n30\n50\n40\n30\n100\n292"
+            },
+            {
+              "type": "clause",
+              "title": "11",
+              "content": "- 15\n10\n14\n25\n30\n50\n40\n30\n100\n299"
+            },
+            {
+              "type": "clause",
+              "title": "16",
+              "content": "- 20\n10\n16\n30\n30\n50\n40\n30\n100\n306"
+            },
+            {
+              "type": "clause",
+              "title": "21",
+              "content": "- 25\n10\n18\n35\n30\n50\n40\n30\n100\n313"
+            },
+            {
+              "type": "clause",
+              "title": "26",
+              "content": "- 30\n10\n20\n40\n30\n50\n40\n30\n100\n320"
+            },
+            {
+              "type": "clause",
+              "title": "31",
+              "content": "- 35\n10\n22\n45\n30\n50\n40\n30\n100\n327"
+            },
+            {
+              "type": "clause",
+              "title": "36",
+              "content": "- 40\n10\n24\n50\n30\n50\n40\n30\n100\n334"
+            },
+            {
+              "type": "clause",
+              "title": "41",
+              "content": "- 45\n10\n26\n55\n30\n50\n40\n30\n100\n341"
+            },
+            {
+              "type": "clause",
+              "title": "46",
+              "content": "- 50\n10\n28\n60\n30\n50\n40\n30\n100\n348"
+            },
+            {
+              "type": "clause",
+              "title": "51",
+              "content": "- 60\n10\n35\n70\n30\n50\n40\n30\n100\n365"
+            },
+            {
+              "type": "clause",
+              "title": "61",
+              "content": "- 70\n10\n40\n75\n30\n50\n40\n30\n100\n375"
+            },
+            {
+              "type": "clause",
+              "title": "71",
+              "content": "- 80\n10\n45\n80\n30\n50\n40\n30\n100\n385"
+            },
+            {
+              "type": "clause",
+              "title": "81",
+              "content": "- 90\n10\n50\n85\n30\n50\n40\n30\n100\n395"
+            },
+            {
+              "type": "clause",
+              "title": "91",
+              "content": "- 100\n10\n55\n90\n30\n50\n40\n30\n100\n405"
+            },
+            {
+              "type": "clause",
+              "title": "101",
+              "content": "- 120\n10\n60\n100\n30\n50\n40\n30\n100\n420"
+            },
+            {
+              "type": "clause",
+              "title": "121",
+              "content": "- 140\n10\n65\n105\n30\n50\n40\n30\n100\n430"
+            },
+            {
+              "type": "clause",
+              "title": "141",
+              "content": "- 160\n10\n70\n110\n30\n50\n40\n30\n100\n440"
+            },
+            {
+              "type": "clause",
+              "title": "161",
+              "content": "- 180\n10\n75\n115\n30\n50\n40\n30\n100\n450"
+            },
+            {
+              "type": "clause",
+              "title": "181",
+              "content": "- 200\n10\n80\n120\n30\n50\n40\n30\n100\n460"
+            },
+            {
+              "type": "clause",
+              "title": "201",
+              "content": "- 230\n10\n90\n130\n30\n50\n40\n30\n100\n480"
+            },
+            {
+              "type": "clause",
+              "title": "231",
+              "content": "- 260\n10\n95\n135\n30\n50\n40\n30\n100\n490"
+            },
+            {
+              "type": "clause",
+              "title": "261",
+              "content": "- 290\n10\n100\n140\n30\n50\n40\n30\n100\n500"
+            },
+            {
+              "type": "clause",
+              "title": "291",
+              "content": "- 320\n10\n105\n145\n30\n50\n40\n30\n100\n510"
+            },
+            {
+              "type": "clause",
+              "title": "321",
+              "content": "- 350\n10\n110\n150\n30\n50\n40\n30\n100\n520"
+            },
+            {
+              "type": "clause",
+              "title": "351",
+              "content": "- 400\n10\n115\n155\n30\n50\n40\n30\n100\n530"
+            },
+            {
+              "type": "clause",
+              "title": "401",
+              "content": "- 450\n10\n120\n160\n30\n50\n40\n30\n100\n540"
+            },
+            {
+              "type": "clause",
+              "title": "451",
+              "content": "- 500\n10\n125\n165\n30\n50\n40\n30\n100\n550\nGhi chú: Trong biểu trên, các mức thu được hiểu như sau:\n- Các mức thu chưa bao gồm chi phí đi đến địa điểm lấy mẫu, kiểm tra vật thể thuộc diện kiểm dịch thực vật.\n- Thực tế phân tích, giám định chỉ tiêu nào thì thu phí theo chỉ tiêu đó.\n- Gieo trồng, theo dõi, kiểm tra, kiểm dịch giống cây trồng nhập khẩu trong vườn ươm theo mức thực chi.",
+              "children": [
+                {
+                  "type": "point",
+                  "title": "c) Trường hợp pháp luật quy định không làm thủ tục kiểm dịch thực vật xuất khẩu thì không thu phí kiểm dịch thực vật. Trường hợp khách hàng có yêu cầu kiểm dịch thực vật xuất khẩu hoặc thực vật xuất khẩu phải thực hiện kiểm dịch theo các điều ước quốc tế mà Nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam đã ký kết hoặc tham gia thì việc thu phí kiểm dịch thực vật xuất khẩu được thực hiện theo quy định tại mục này."
+                },
+                {
+                  "type": "point",
+                  "title": "d) Lô hàng có khối lượng trên 500 (tấn, m 3 ) được phân lô theo hầm tầu, kho để kiểm dịch và tính phí kiểm dịch, hoặc cộng thêm phí kiểm dịch phần còn lại (phí giấy tờ đối với cả lô hàng không đổi) với phí kiểm dịch của lô 500 (tấn, m 3 )."
+                },
+                {
+                  "type": "point",
+                  "title": "e) Phí giám sát khử trùng vật thể thuộc diện kiểm dịch thực vật được tính bằng 50% mức thu theo mục này."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "metadata": {
+      "recipients": [],
+      "signers": []
+    },
+    "attachments": []
+  }
+}

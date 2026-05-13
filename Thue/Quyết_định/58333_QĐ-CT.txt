@@ -1,0 +1,935 @@
+TỔNG
+  CỤC THUẾ
+
+CỤC THUẾ TP HÀ NỘI
+
+-------
+
+CỘNG
+  HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM
+
+Độc lập - Tự do - Hạnh phúc
+
+---------------
+
+Số:
+
+58333
+
+/
+
+QĐ-
+
+CT
+
+Hà
+  Nội, ngày
+
+11
+
+tháng
+
+09
+
+năm
+
+2015
+
+QUYẾT ĐỊNH
+
+VỀ
+VIỆC TRIỂN KHAI THÍ ĐIỂM HÓA ĐƠN ĐIỆN TỬ CÓ XÁC THỰC CỦA CƠ QUAN THUẾ
+
+CỤC TRƯỞNG CỤC THUẾ
+
+C
+
+ă
+
+n cứ
+Luật Quản lý thuế, Luật sửa
+
+đổ
+
+i bổ sun
+
+g
+
+một s
+
+ố
+
+điều của Luật Qu
+
+ả
+
+n lý thu
+
+ế,
+
+Luật thu
+
+ế
+
+và các v
+
+ă
+
+n bản hướ
+
+ng
+
+dẫn thi hành;
+
+Căn c
+
+ứ
+
+Quyết định s
+
+ố
+
+115/2009/QĐ-TTg n
+
+gày
+
+28/9/2009 c
+
+ủ
+
+a Thủ tướn
+
+g
+
+Chính phủ quy định chức
+
+năng
+
+, nhiệm vụ, quy
+
+ề
+
+n hạn và c
+
+ơ
+
+c
+
+ấ
+
+u
+t
+
+ổ
+
+ch
+
+ứ
+
+c của Tổn
+
+g
+
+cục Thuế trực thuộc Bộ Tài chính;
+
+C
+
+ă
+
+n c
+
+ứ
+
+Qu
+
+yế
+
+t định s
+
+ố
+
+106/QĐ-BTC n
+
+g
+
+à
+
+y
+
+14/01 /2010
+của Bộ trư
+
+ở
+
+n
+
+g
+
+Bộ T
+
+à
+
+i chính quy định chức năn
+
+g
+
+, nhiệm vụ, quyền
+hạn và cơ c
+
+ấ
+
+u tổ chức của các Vụ, V
+
+ă
+
+n ph
+
+ò
+
+ng thuộc T
+
+ổ
+
+n
+
+g
+
+c
+
+ụ
+
+c Thu
+
+ế
+
+;
+
+Căn c
+
+ứ
+
+Quyết định số 108/QĐ-BTC n
+
+g
+
+ày 14/01/2010 của
+Bộ trưởng Bộ Tài chính quy định chức năn
+
+g
+
+, nhiệm
+vụ, quy
+
+ề
+
+n hạn và cơ cấu t
+
+ổ
+
+chức của Cục Thu
+
+ế
+
+trực thuộc T
+
+ổ
+
+n
+
+g
+
+cục Thuế;
+
+Căn c
+
+ứ
+
+Quyết định số 503/QĐ-TCT ngày 29/3/2010 c
+
+ủ
+
+a
+Tổn
+
+g
+
+cục
+
+trưởng Tổng
+
+cục
+Thu
+
+ế quy đị
+
+nh chức năn
+
+g
+
+,
+nhiệm vụ, qu
+
+yề
+
+n hạn và cơ c
+
+ấ
+
+u t
+
+ổ
+
+chức của Chi cục Thuế trực thuộc Cục
+Thuế và ch
+
+ứ
+
+c năng,
+
+nhiệm
+
+vụ của các
+
+Đ
+
+ội thuế thuộc Chi cục Thu
+
+ế
+
+;
+
+Căn c
+
+ứ
+
+Quy
+
+ế
+
+t định s
+
+ố
+
+1209/QĐ-BTC
+ngày 23/06/2015 của Bộ trưởng Bộ
+
+Tà
+
+i chính v
+
+ề
+
+việc
+
+t
+
+hí
+
+đ
+
+i
+
+ể
+
+m sử dụn
+
+g
+
+hóa
+
+đ
+
+ơn điện
+
+tử
+
+c
+
+ó
+
+mã xác thực của cơ quan
+
+thuế.
+
+C
+
+ă
+
+n c
+
+ứ
+C
+
+ôn
+
+g
+
+văn s
+
+ố
+
+343
+
+5
+
+/TCT-CNTT n
+
+g
+
+ày 24/08/2015 về việc triển khai h
+
+óa đơ
+
+n
+
+đ
+
+iện
+
+t
+
+ử c
+
+ó
+
+mã xác
+thực c
+
+ủ
+
+a
+
+cơ
+
+quan thuế
+
+.
+
+Theo đề n
+
+g
+
+hị
+
+củ
+
+a Tr
+
+ưởng
+
+Phòn
+
+g
+
+Tin học và Ph
+
+ò
+
+ng Kiểm
+tra thu
+
+ế
+
+s
+
+ố
+
+2
+
+.
+
+QUYẾT ĐỊNH:
+
+Điều 1.
+
+Thực hiện thí điểm sử dụng hóa đơn điện tử có mã xác thực của
+cơ quan thuế cho 6 doanh nghiệp
+
+(theo danh sách đính kèm);
+
+Điều 2.
+
+Cốc doanh nghiệp thực hiện thí điểm sử dụng hóa đơn điện tử có
+mã xác thực của cơ quan thuế, thực hiện phát hành, sử dụng hóa đơn xác thực có
+giá trị theo quy định tại Quyết định số 1209/QĐ-BTC ngày 23/06/2015 của Bộ trưởng
+Bộ Tài chính quy định về việc thí điểm sử dụng hóa đơn điện tử có mã xác thực
+của cơ quan thuế:
+
+Điều 3.
+
+Quyết định này có hiệu lực thi hành kể từ ngày ký: Trưởng Phòng
+Tin học; Trưởng Phòng Kiểm tra số 2; Chi cục Trưởng Chi cục Thuế quận Hai Bà
+Trưng; Chi cục Trưởng Chi cục Thuế quận Cầu Giấy và các doanh nghiệp có tên trong
+danh sách đính kèm tại Điều 1 chịu trách nhiệm thi hành quyết định này./.
+
+N
+
+ơ
+
+i nhận:
+
+-
+
+Như
+
+Đ
+
+i
+
+ề
+
+u 3;
+
+-
+
+Lãnh đạo Cục
+
+(
+
+đ
+
+ể
+
+báo c
+
+á
+
+o);
+
+- W
+
+ebs
+
+it
+
+e C
+
+ục
+
+Thuế
+
+;
+
+-
+
+Lưu VT, Ktra2, TH (02);
+
+KT. CỤC TRƯỞNG
+
+PHÓ CỤC TRƯỞNG
+
+Viên Viết Hùng
+
+DANH
+SÁCH DOANH NGHIỆP TRIỂN KHAI THÍ ĐIỂM HỆ THỐNG HÓA ĐƠN ĐIỆN TỬ CÓ MÃ XÁC THỰC
+CỦA CƠ QUAN THUẾ
+
+(Ban hành k
+
+èm th
+
+e
+
+o Qu
+
+yết
+định số
+
+/QĐ-CT
+ngà
+
+y
+
+/09/20
+
+1
+
+5
+
+của Cục
+
+thu
+
+ế
+
+TP
+
+H
+
+à Nội)
+
+TT
+
+M
+
+ST
+
+T
+
+ên
+  doanh nghiệp
+
+Đị
+
+a
+
+chỉ doanh
+
+ngh
+
+iệp
+
+Ghi
+  chú
+
+1
+
+0100109956
+
+Côn
+
+g t
+
+y c
+
+ổ
+
+ph
+
+ầ
+
+n
+
+t
+
+ruy
+
+ề
+
+n hình
+
+cá
+
+p H
+
+à
+
+Nội
+
+S
+
+ố
+
+30 Trung Liệt
+
+,
+
+Quận Đ
+
+ố
+
+ng
+
+Đ
+
+a
+
+,
+
+TP Hà Nội
+
+2
+
+0101300842
+
+Công ty
+
+TNH
+
+H
+
+phát tri
+
+ể
+
+n công nghệ Th
+
+á
+
+i Sơn
+
+S
+
+ố 99B tổ
+
+7
+
+0
+
+H
+
+ồ
+
+Quỳnh, phường Thanh Nh
+
+à
+
+,
+  Quận Hai B
+
+à
+
+Trưng
+
+,
+
+Tp
+
+H
+
+à Nội
+
+3
+
+0105926285
+
+C
+
+ô
+
+ng
+
+t
+
+y
+
+TNHH 1
+
+thà
+
+n
+
+h viên TC
+
+T
+
+Tru
+
+y
+
+ền h
+
+ì
+
+nh Cáp
+
+S
+
+ố
+
+844 đường
+  La Thành, Qu
+
+ậ
+
+n B
+
+a Đì
+
+nh
+
+,
+
+TP
+
+Hà
+
+Nội
+
+4
+
+010653
+
+8
+
+422
+
+C
+
+ông ty
+
+TNH
+
+H
+
+Bkav Online
+
+P401 tầng
+
+4
+
+tò
+
+a
+  nh
+
+à HH1
+
+khu
+
+D
+
+T Yên
+
+H
+
+òa
+
+,
+
+Quận Cầu Gi
+
+ấ
+
+y
+
+,
+
+Tp Hà Nội
+
+5
+
+0311609355-001
+
+Chi nh
+
+á
+
+nh Côn
+
+g
+  t
+
+y
+
+Cổ
+
+ph
+
+ầ
+
+n Bán l
+
+ẻ
+
+kỹ thuật số FPT tại Hà Nội
+
+T
+
+òa
+
+nh
+
+à
+
+FPT
+
+C
+
+ầu Giấy
+
+, đ
+
+ường Du
+
+y
+
+Tân
+
+,
+
+Quận Cầu Gi
+
+ấ
+
+y, Hà Nội
+
+6
+
+0104232968
+
+Công ty TN
+
+HH
+
+hệ
+
+thố
+
+ng thông
+
+t
+
+in Ng
+
+â
+
+n hàng t
+
+à
+
+i chính
+
+FP
+
+T
+
+T
+
+ầ
+
+ng 22
+
+tòa
+
+nhà Kca
+
+n
+
+gnam
+
+L
+
+a
+
+nd
+
+mark72,
+
+E
+
+6 Ph
+
+ạ
+
+m
+
+H
+
+ùng
+
+, Q
+
+uận Nam Từ
+
+L
+
+iêm, T
+
+P
+
+H
+
+à
+
+Nội
