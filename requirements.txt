@@ -1,0 +1,53 @@
+# ============================================================
+# RAG Legal Form Retrieval System — Requirements
+# Python >= 3.10
+# ============================================================
+
+# ── PDF Parsing & Manipulation ──────────────────────────────
+PyMuPDF>=1.23.0            # fitz: đọc/tách trang PDF (parsetest2_1.py)
+pdfplumber>=0.10.0         # Trích xuất bảng, TOC từ PDF
+pdfkit>=1.0.0              # Xuất HTML sang PDF (ngoaile.py) — cần wkhtmltopdf
+
+# ── Word / Office ───────────────────────────────────────────
+python-docx>=1.1.0         # Đọc bảng từ file .docx (parsetable.py)
+docx2pdf>=0.1.8            # Chuyển đổi .docx → .pdf (Windows only)
+pywin32>=306               # COM Automation — printer bypass (Windows only)
+
+# ── Web Crawling ─────────────────────────────────────────────
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# ── Vector Database & Embeddings ─────────────────────────────
+chromadb>=0.5.0
+sentence-transformers>=3.0.0   # BAAI/bge-m3 + BAAI/bge-reranker-v2-m3
+
+# ── ML / GPU ─────────────────────────────────────────────────
+torch>=2.1.0               # CUDA support tuỳ phần cứng, xem note bên dưới
+numpy>=1.26.0
+
+# ── BM25 & Vietnamese NLP ───────────────────────────────────
+rank-bm25>=0.2.2
+pyvi>=0.1.1                # Vietnamese tokenizer
+
+# ── Text / Filename Utilities ────────────────────────────────
+Unidecode>=1.3.8
+
+# ── OCR (Tùy chọn — chỉ cần khi ENABLE_OCR_FALLBACK = True) ─
+# pytesseract>=0.3.10
+# Pillow>=10.0.0
+
+# ============================================================
+# GHI CHÚ CÀI ĐẶT
+# ============================================================
+# 1. Cài PyTorch với CUDA (GPU RTX 40xx):
+#    pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# 2. pdfkit yêu cầu wkhtmltopdf được cài ngoài Python:
+#    Windows: https://wkhtmltopdf.org/downloads.html
+#    Ubuntu:  sudo apt-get install wkhtmltopdf
+#
+# 3. docx2pdf + pywin32 chỉ hoạt động trên Windows (cần Microsoft Word).
+#
+# 4. Ollama (dùng model gemma2:9b) chạy local, KHÔNG cài qua pip:
+#    https://ollama.com/ → sau đó: ollama pull gemma2:9b
+# ============================================================
